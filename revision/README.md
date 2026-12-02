@@ -24121,3 +24121,9 @@ Revisión de 9916–9920 sobre NGINX, GeoJSON, reglamentos de la UE, CVS y plazo
 Revisión de 9921–9925 sobre sujeción al ordenamiento, aislamiento SQL, conservación de datos, firmeza administrativa y SJF. Véase el [registro 1924](cambios-lote-1924.json). Queda pendiente el cotejo con la academia.
 
 **9.920 con revisión registrada**, incluidas 150 pendientes, y **2.203 sin revisar**.
+
+## Lote 1925 — 2 de diciembre de 2026
+
+Revisión de 9926–9930 sobre pobreza energética, Android, Cortana, configuración de servicios y el informe del CGPJ. Véase el [registro 1925](cambios-lote-1925.json). Queda pendiente el cotejo con la academia.
+
+**9.925 con revisión registrada**, incluidas 150 pendientes, y **2.198 sin revisar**.
