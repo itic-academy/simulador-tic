@@ -24301,3 +24301,9 @@ Revisión de 10066–10070 sobre pruebas unitarias, WYSIWYG, preproducción, com
 Revisión de 10071–10075 sobre presupuestos, gobernanza del Sistema Nacional de Empleo, servicios compartidos del plan 2015–2020, idoneidad de directores generales y apoyo al emprendimiento. Véase el [registro 1954](cambios-lote-1954.json). Queda pendiente el cotejo con la academia.
 
 **10.070 con revisión registrada**, incluidas 150 pendientes, y **2.053 sin revisar**.
+
+## Lote 1955 — 2 de diciembre de 2026
+
+Revisión de 10076–10080 sobre protección de datos, el plan de digitalización 2021–2025, administración de bases de datos, rentabilidad de inversiones y protección jurídica del software. Véase el [registro 1955](cambios-lote-1955.json). Queda pendiente el cotejo con la academia.
+
+**10.075 con revisión registrada**, incluidas 150 pendientes, y **2.048 sin revisar**.
