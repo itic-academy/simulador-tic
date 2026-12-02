@@ -24109,3 +24109,9 @@ Revisión de 9906–9910 sobre geometría en SIG, PON, servidores blade, gestió
 Revisión de 9911–9915 sobre WCAG 2.1, LOPDGDD, líneas base, SIGPAC y CIRCABC. Véase el [registro 1922](cambios-lote-1922.json). Queda pendiente el cotejo con la academia.
 
 **9.910 con revisión registrada**, incluidas 150 pendientes, y **2.213 sin revisar**.
+
+## Lote 1923 — 2 de diciembre de 2026
+
+Revisión de 9916–9920 sobre NGINX, GeoJSON, reglamentos de la UE, CVS y plazos de pago. Véase el [registro 1923](cambios-lote-1923.json). Queda pendiente el cotejo con la academia.
+
+**9.915 con revisión registrada**, incluidas 150 pendientes, y **2.208 sin revisar**.
