@@ -24259,3 +24259,9 @@ Revisión de 10031–10035 sobre interfaces, Git, presentación, DAFO y diseño 
 Revisión de 10036–10040 sobre GitLab CI/CD, prototipos, DFD, configuración y portabilidad. Véase el [registro 1947](cambios-lote-1947.json). Queda pendiente el cotejo con la academia.
 
 **10.035 con revisión registrada**, incluidas 150 pendientes, y **2.088 sin revisar**.
+
+## Lote 1948 — 2 de diciembre de 2026
+
+Revisión de 10041–10045 sobre normalización, MÉTRICA v3, calidad en la AGE y Liferay. Véase el [registro 1948](cambios-lote-1948.json). Queda pendiente el cotejo con la academia.
+
+**10.040 con revisión registrada**, incluidas 150 pendientes, y **2.083 sin revisar**.
