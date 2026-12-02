@@ -24169,3 +24169,9 @@ Revisión de 9956–9960 sobre categorías EER, EUPL, despliegue UML, conformida
 Revisión de 9961–9965 sobre CDMA, Java EE 7, Delphi, S/MIME y prescripciones técnicas. Véase el [registro 1932](cambios-lote-1932.json). Queda pendiente el cotejo con la academia.
 
 **9.960 con revisión registrada**, incluidas 150 pendientes, y **2.163 sin revisar**.
+
+## Lote 1933 — 2 de diciembre de 2026
+
+Revisión de 9966–9970 sobre DNIe, flujos de datos, WCAG, interoperabilidad semántica y UBL. Véase el [registro 1933](cambios-lote-1933.json). Queda pendiente el cotejo con la academia.
+
+**9.965 con revisión registrada**, incluidas 150 pendientes, y **2.158 sin revisar**.
