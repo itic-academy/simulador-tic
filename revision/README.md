@@ -24331,3 +24331,9 @@ Revisión de 10091–10095 sobre métodos de clase, cohesión, acoplamiento, pr�
 Revisión de 10096–10100 sobre ITIL v3, SPARQL, TCP, UIT-T X.32 y suplantación de la dirección IP de origen. Véase el [registro 1959](cambios-lote-1959.json). Queda pendiente el cotejo con la academia.
 
 **10.095 con revisión registrada**, incluidas 150 pendientes, y **2.028 sin revisar**.
+
+## Lote 1960 — 2 de diciembre de 2026
+
+Revisión de 10101–10105 sobre accesibilidad web, entidades locales, control de Delegaciones y Subdelegaciones, fin de la vía administrativa y longevidad en las pensiones. Véase el [registro 1960](cambios-lote-1960.json). Queda pendiente el cotejo con la academia.
+
+**10.100 con revisión registrada**, incluidas 150 pendientes, y **2.023 sin revisar**.
