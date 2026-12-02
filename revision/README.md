@@ -24229,3 +24229,9 @@ Revisión de 10006–10010 sobre PAGe, protección contra clickjacking, circunsc
 Revisión de 10011–10015 sobre SaaS, difusión IPv4, IANA, Teams y RACI. Véase el [registro 1942](cambios-lote-1942.json). Queda pendiente el cotejo con la academia.
 
 **10.010 con revisión registrada**, incluidas 150 pendientes, y **2.113 sin revisar**.
+
+## Lote 1943 — 2 de diciembre de 2026
+
+Revisión de 10016–10020 sobre OLAP, intercambio en Linux, transacciones Oracle, BIM y herencia en C#. Véase el [registro 1943](cambios-lote-1943.json). Queda pendiente el cotejo con la academia.
+
+**10.015 con revisión registrada**, incluidas 150 pendientes, y **2.108 sin revisar**.
