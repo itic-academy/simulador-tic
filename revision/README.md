@@ -24187,3 +24187,9 @@ Revisión de 9971–9975 sobre replicación, SMTP, licencias en la LCSP, LDAP y 
 Revisión de 9976–9980 sobre JavaFX, cookies, metabuscadores, HTTP HEAD y ADSL. Véase el [registro 1935](cambios-lote-1935.json). Queda pendiente el cotejo con la academia.
 
 **9.975 con revisión registrada**, incluidas 150 pendientes, y **2.148 sin revisar**.
+
+## Lote 1936 — 2 de diciembre de 2026
+
+Revisión de 9981–9985 sobre WebDAV, HTTP HEAD, IMAP, SMTP y DNS. Véase el [registro 1936](cambios-lote-1936.json). Queda pendiente el cotejo con la academia.
+
+**9.980 con revisión registrada**, incluidas 150 pendientes, y **2.143 sin revisar**.

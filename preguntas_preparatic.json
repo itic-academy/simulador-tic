@@ -508534,7 +508534,7 @@
       "id": 9981,
       "bloque": 0,
       "tema": 0,
-      "texto": "WebDAV (RFC 4918) son un conjunto de extensiones para el protocolo HTTP, entre ellos, el método PROPPATCH que sirve para:",
+      "texto": "¿Qué hace el método PROPPATCH de WebDAV?",
       "opciones": [
         "Crear colecciones.",
         "Recuperar propiedades, almacenadas como XML, desde un recurso.",
@@ -508542,13 +508542,36 @@
         "Desbloquear un recurso."
       ],
       "respuesta_correcta": 2,
-      "comentarios": ""
+      "comentarios": "Establece o elimina propiedades de un recurso. El servidor aplica las instrucciones de forma atómica.",
+      "clasificacion": {
+        "A1": [
+          "A1-116"
+        ],
+        "A2": [
+          "A2-IV-11"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-02",
+        "fuentes": [
+          {
+            "url": "https://www.rfc-editor.org/rfc/rfc4918",
+            "referencia": "RFC 4918, §9.2"
+          }
+        ],
+        "observaciones": "Establece o elimina propiedades de un recurso. El servidor aplica las instrucciones de forma atómica."
+      }
     },
     {
       "id": 9982,
       "bloque": 0,
       "tema": 0,
-      "texto": "¿Qué método de HTTP se debe utilizar para comprobar la validez de una página sin que la llamada retorne el cuerpo del mensaje?",
+      "texto": "¿Qué método HTTP permite consultar los metadatos de un recurso sin recibir el contenido de la respuesta?",
       "opciones": [
         "GET",
         "HEAD",
@@ -508556,27 +508579,73 @@
         "SERVICE"
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "HEAD solicita los metadatos de la representación. El servidor no envía contenido en la respuesta.",
+      "clasificacion": {
+        "A1": [
+          "A1-116"
+        ],
+        "A2": [
+          "A2-IV-11"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-02",
+        "fuentes": [
+          {
+            "url": "https://www.rfc-editor.org/rfc/rfc9110",
+            "referencia": "RFC 9110, §9.3.2"
+          }
+        ],
+        "observaciones": "HEAD solicita los metadatos de la representación. El servidor no envía contenido en la respuesta."
+      }
     },
     {
       "id": 9983,
       "bloque": 0,
       "tema": 0,
-      "texto": "Existen varias formas de acceder al servicio de correo electrónico:",
+      "texto": "¿Qué protocolo permite que un cliente de correo consulte y gestione mensajes conservados en el servidor?",
       "opciones": [
-        "Básicamente dos, a través de webmail o a través de programas de correo electrónico especializado.",
-        "Básicamente dos, a través de webmail o a través de programas denominados P2P (Peer To Peer).",
-        "El correo electrónico es en todo caso un servicio de pago.",
-        "Ninguna de las anteriores es correcta."
+        "IMAP.",
+        "SMTP.",
+        "DNS.",
+        "NTP."
       ],
       "respuesta_correcta": 0,
-      "comentarios": ""
+      "comentarios": "IMAP permite acceder a buzones remotos y gestionar sus mensajes desde un cliente de correo.",
+      "clasificacion": {
+        "A1": [
+          "A1-116"
+        ],
+        "A2": [
+          "A2-IV-11"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-02",
+        "fuentes": [
+          {
+            "url": "https://www.rfc-editor.org/rfc/rfc9051",
+            "referencia": "RFC 9051, §1"
+          }
+        ],
+        "observaciones": "IMAP permite acceder a buzones remotos y gestionar sus mensajes desde un cliente de correo."
+      }
     },
     {
       "id": 9984,
       "bloque": 0,
       "tema": 0,
-      "texto": "El puerto reservado para el protocolo SMTP es:",
+      "texto": "¿Qué puerto TCP se utiliza para la recepción de correo SMTP entre servidores?",
       "opciones": [
         "80",
         "25",
@@ -508584,21 +508653,67 @@
         "69"
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "Los servidores SMTP que reciben correo para su entrega escuchan en el puerto TCP 25.",
+      "clasificacion": {
+        "A1": [
+          "A1-116"
+        ],
+        "A2": [
+          "A2-IV-11"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-02",
+        "fuentes": [
+          {
+            "url": "https://www.rfc-editor.org/rfc/rfc5321",
+            "referencia": "RFC 5321, §4.5.4.2"
+          }
+        ],
+        "observaciones": "Los servidores SMTP que reciben correo para su entrega escuchan en el puerto TCP 25."
+      }
     },
     {
       "id": 9985,
       "bloque": 0,
       "tema": 0,
-      "texto": "Indique cuál de los siguientes NO se corresponde con un tipo de registro de recurso del Sistema de Nombres de Dominio (DNS «Domain Name System»):",
+      "texto": "¿Qué campo de un registro DNS indica durante cuánto tiempo puede mantenerse en caché?",
       "opciones": [
-        "HINFO «Host Information».",
-        "SOA «Start Of Authority».",
-        "TTL «Time-To-Live».",
-        "WKS «Well-Know-Services»."
+        "TYPE.",
+        "CLASS.",
+        "TTL.",
+        "RDLENGTH."
       ],
       "respuesta_correcta": 2,
-      "comentarios": ""
+      "comentarios": "TTL expresa en segundos cuánto tiempo puede mantenerse el registro en caché antes de consultar nuevamente la fuente.",
+      "clasificacion": {
+        "A1": [
+          "A1-116"
+        ],
+        "A2": [
+          "A2-IV-11"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-02",
+        "fuentes": [
+          {
+            "url": "https://www.rfc-editor.org/rfc/rfc1035",
+            "referencia": "RFC 1035, §3.2.1"
+          }
+        ],
+        "observaciones": "TTL expresa en segundos cuánto tiempo puede mantenerse el registro en caché antes de consultar nuevamente la fuente."
+      }
     },
     {
       "id": 9986,
