@@ -24145,3 +24145,9 @@ Revisión de 9936–9940 sobre DESI 2022, Política Industrial España 2030 y la
 Revisión de 9941–9945 sobre España Digital, VAB del sector TIC, Puesto de Trabajo Inteligente y DESI 2022. Véase el [registro 1928](cambios-lote-1928.json). Queda pendiente el cotejo con la academia.
 
 **9.940 con revisión registrada**, incluidas 150 pendientes, y **2.183 sin revisar**.
+
+## Lote 1929 — 2 de diciembre de 2026
+
+Revisión de 9946–9950 sobre airdrops, robótica empresarial, personal interino, confidencialidad y DESI 2020. Véase el [registro 1929](cambios-lote-1929.json). Queda pendiente el cotejo con la academia.
+
+**9.945 con revisión registrada**, incluidas 150 pendientes, y **2.178 sin revisar**.
