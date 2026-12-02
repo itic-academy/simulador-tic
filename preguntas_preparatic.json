@@ -514405,21 +514405,45 @@
       "id": 10141,
       "bloque": 0,
       "tema": 0,
-      "texto": "Los Sistemas Operativos Monolíticos tienen la estructura de los primeros sistemas operativos constituidos fundamentalmente por un solo programa compuesto de un conjunto de rutinas entrelazadas de tal forma que cada una puede llamar a cualquier otra. Señale la respuesta FALSA respecto a las características fundamentales de este tipo de estructura:",
+      "texto": "En Linux, ¿qué afirmación describe la organización del núcleo y sus módulos?",
       "opciones": [
-        "Construcción del programa final a base de módulos compilados separadamente que se unen a través del enlazador (linker).",
-        "Buena definición de parámetros de enlace entre las distintas rutinas existentes, lo que puede provocar mucho acoplamiento.",
-        "Tienen protecciones y privilegios en las rutinas para manejar diferentes aspectos de los recursos del ordenador, como memoria, disco, etc.",
-        "Generalmente están hechos a medida, por lo que son eficientes y rápidos en su ejecución y gestión, pero por lo mismo carecen de flexibilidad para soportar diferentes ambientes de trabajo o tipos de aplicaciones."
+        "El núcleo admite módulos que se pueden compilar por separado y cargar en él.",
+        "Todos los módulos se ejecutan como procesos de usuario.",
+        "Los módulos solo pueden compilarse junto con el núcleo.",
+        "Los módulos se cargan como bibliotecas de cada aplicación."
       ],
-      "respuesta_correcta": 2,
-      "comentarios": ""
+      "respuesta_correcta": 0,
+      "comentarios": "Linux admite construir módulos fuera del árbol de fuentes del núcleo mediante kbuild y cargarlos en el núcleo.",
+      "clasificacion": {
+        "A1": [
+          "A1-59",
+          "A1-60"
+        ],
+        "A2": [
+          "A2-II-2"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-03",
+        "fuentes": [
+          {
+            "url": "https://docs.kernel.org/kbuild/modules.html",
+            "referencia": "Linux Kernel Documentation, Building External Modules"
+          }
+        ],
+        "observaciones": "Linux admite construir módulos fuera del árbol de fuentes del núcleo mediante kbuild y cargarlos en el núcleo."
+      }
     },
     {
       "id": 10142,
       "bloque": 0,
       "tema": 0,
-      "texto": "¿A partir de que versión del sistema operativo Android se incorporan las Notification Dots (puntos de notificación)?",
+      "texto": "¿En qué versión de Android aparecieron los puntos de notificación en los lanzadores compatibles?",
       "opciones": [
         "Desde la 7.0",
         "Desde la 8.0",
@@ -514427,49 +514451,141 @@
         "Desde la 10.0"
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "Android 8.0, nivel de API 26, introdujo los puntos de notificación sobre los iconos en lanzadores compatibles.",
+      "clasificacion": {
+        "A1": [
+          "A1-62"
+        ],
+        "A2": [
+          "A2-II-2"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-03",
+        "fuentes": [
+          {
+            "url": "https://developer.android.com/develop/ui/views/notifications/badges",
+            "referencia": "Android Developers, Modify a notification badge"
+          }
+        ],
+        "observaciones": "Android 8.0, nivel de API 26, introdujo los puntos de notificación sobre los iconos en lanzadores compatibles."
+      }
     },
     {
       "id": 10143,
       "bloque": 0,
       "tema": 0,
-      "texto": "En el modelo lógico relacional, ¿qué afirmación es cierta?",
+      "texto": "En PostgreSQL, ¿qué exige la declaración PRIMARY KEY a las columnas que forman la clave?",
       "opciones": [
-        "La clave candidata es la clave que el analista escoge entre todas las claves primarias y a las que no escoge se las denomina claves alternativas.",
-        "La clave alternativa es la clave primaria pero que puede tomar valores nulos.",
-        "La clave primaria tiene menos atributos que la clave candidata.",
-        "La clave primaria es la clave que el analista escoge entre todas las claves candidatas y no puede adoptar bajo ninguna circunstancia el valor nulo."
+        "Solo que tengan un valor predeterminado.",
+        "Que cada columna sea única por separado aunque la clave sea compuesta.",
+        "Que puedan admitir nulos si existe un índice.",
+        "Que la combinación de valores sea única y que ninguna de las columnas admita nulos."
       ],
       "respuesta_correcta": 3,
-      "comentarios": ""
+      "comentarios": "Una clave primaria exige unicidad de la combinación completa y ausencia de nulos en cada columna que la integra.",
+      "clasificacion": {
+        "A1": [
+          "A1-64"
+        ],
+        "A2": [
+          "A2-II-5"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-03",
+        "fuentes": [
+          {
+            "url": "https://www.postgresql.org/docs/18/ddl-constraints.html#DDL-CONSTRAINTS-PRIMARY-KEYS",
+            "referencia": "PostgreSQL, restricciones de clave primaria"
+          }
+        ],
+        "observaciones": "Una clave primaria exige unicidad de la combinación completa y ausencia de nulos en cada columna que la integra."
+      }
     },
     {
       "id": 10144,
       "bloque": 0,
       "tema": 0,
-      "texto": "La tabla ESTUDIANTES(DNI#, Nombre, Apellido 1, Apellido 2, DNITutor, NombreTutor):",
+      "texto": "Una tabla tiene atributos atómicos y DNI es su única clave candidata. DNI determina todos los atributos y DNITutor determina NombreTutor, siendo ambos atributos ajenos a la clave. ¿Cuál es la forma normal más alta que cumple entre 1FN, 2FN y 3FN?",
       "opciones": [
-        "No está en primera forma normal.",
-        "Está en primera forma normal pero no en segunda forma normal.",
-        "Está en segunda forma normal pero no en tercera forma normal.",
-        "Está en tercera forma normal pero no en forma normal de Boyce Codd."
+        "Ninguna de las tres.",
+        "Primera forma normal.",
+        "Segunda forma normal.",
+        "Tercera forma normal."
       ],
       "respuesta_correcta": 2,
-      "comentarios": ""
+      "comentarios": "La clave simple impide dependencias parciales. La dependencia transitiva DNI → DNITutor → NombreTutor impide alcanzar la tercera forma normal.",
+      "clasificacion": {
+        "A1": [
+          "A1-64"
+        ],
+        "A2": [
+          "A2-III-4"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-03",
+        "fuentes": [
+          {
+            "url": "https://forum.thethirdmanifesto.com/wp-content/uploads/asgarosforum/987737/00-efc-further-normalization.pdf",
+            "referencia": "E. F. Codd, Further Normalization of the Data Base Relational Model"
+          }
+        ],
+        "observaciones": "La clave simple impide dependencias parciales. La dependencia transitiva DNI → DNITutor → NombreTutor impide alcanzar la tercera forma normal."
+      }
     },
     {
       "id": 10145,
       "bloque": 0,
       "tema": 0,
-      "texto": "Señale la afirmación falsa en relación a las redes neuronales:",
+      "texto": "¿Cómo se organizan las capas en un modelo Sequential de Keras?",
       "opciones": [
-        "Son un método de representación del conocimiento paramétrico",
-        "La unidad de representación de más alto nivel es la neurona",
-        "Las neuronas se conectan mediante arcos",
-        "Las neuronas se agrupan en capas"
+        "Como una pila lineal de capas, cada una con un tensor de entrada y uno de salida.",
+        "Como un conjunto de capas sin conexiones.",
+        "Como un árbol donde cada capa tiene varias salidas obligatorias.",
+        "Como un grafo que exige conexiones residuales."
       ],
-      "respuesta_correcta": 1,
-      "comentarios": ""
+      "respuesta_correcta": 0,
+      "comentarios": "Sequential encadena las capas en orden. La salida de cada capa se usa como entrada de la siguiente.",
+      "clasificacion": {
+        "A1": [
+          "A1-70"
+        ],
+        "A2": [
+          "A2-III-5"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-03",
+        "fuentes": [
+          {
+            "url": "https://www.tensorflow.org/guide/keras/sequential_model",
+            "referencia": "TensorFlow, The Sequential model"
+          }
+        ],
+        "observaciones": "Sequential encadena las capas en orden. La salida de cada capa se usa como entrada de la siguiente."
+      }
     },
     {
       "id": 10146,

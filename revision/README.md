@@ -24379,3 +24379,9 @@ Revisión de 10131–10135 sobre COBIT, ITIL 4, prioridad de incidencias, VLAN y
 Revisión de 10136–10140 sobre primitivas OSI, HSCSD, visibilidad en PHP, diseño físico de datos y copias incrementales. Véase el [registro 1967](cambios-lote-1967.json). Queda pendiente el cotejo con la academia.
 
 **10.135 con revisión registrada**, incluidas 150 pendientes, y **1.988 sin revisar**.
+
+## Lote 1968 — 3 de diciembre de 2026
+
+Revisión de 10141–10145 sobre módulos de Linux, notificaciones de Android, claves primarias, normalización y modelos secuenciales. Véase el [registro 1968](cambios-lote-1968.json). Queda pendiente el cotejo con la academia.
+
+**10.140 con revisión registrada**, incluidas 150 pendientes, y **1.983 sin revisar**.
