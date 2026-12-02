@@ -24199,3 +24199,9 @@ Revisión de 9981–9985 sobre WebDAV, HTTP HEAD, IMAP, SMTP y DNS. Véase el [r
 Revisión de 9986–9990 sobre Elasticsearch, IETF, puertos web, enlaces rastreables y FTP. Véase el [registro 1937](cambios-lote-1937.json). Queda pendiente el cotejo con la academia.
 
 **9.985 con revisión registrada**, incluidas 150 pendientes, y **2.138 sin revisar**.
+
+## Lote 1938 — 2 de diciembre de 2026
+
+Revisión de 9991–9995 sobre Icecast, FTP, registros glue, reposición y claves candidatas. Véase el [registro 1938](cambios-lote-1938.json). Queda pendiente el cotejo con la academia.
+
+**9.990 con revisión registrada**, incluidas 150 pendientes, y **2.133 sin revisar**.
