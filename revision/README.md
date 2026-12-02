@@ -24391,3 +24391,9 @@ Revisión de 10141–10145 sobre módulos de Linux, notificaciones de Android, c
 Revisión de 10146–10150 sobre cifrado híbrido, computación en la nube, ADSI, CERES y ElGamal. Véase el [registro 1969](cambios-lote-1969.json). Queda pendiente el cotejo con la academia.
 
 **10.145 con revisión registrada**, incluidas 150 pendientes, y **1.978 sin revisar**.
+
+## Lote 1970 — 3 de diciembre de 2026
+
+Revisión de 10151–10155 sobre nube privada, persistencia de entidades, RSA, cifrado simétrico y coherencia de caché. Véase el [registro 1970](cambios-lote-1970.json). Queda pendiente el cotejo con la academia.
+
+**10.150 con revisión registrada**, incluidas 150 pendientes, y **1.973 sin revisar**.
