@@ -24235,3 +24235,9 @@ Revisión de 10011–10015 sobre SaaS, difusión IPv4, IANA, Teams y RACI. Véas
 Revisión de 10016–10020 sobre OLAP, intercambio en Linux, transacciones Oracle, BIM y herencia en C#. Véase el [registro 1943](cambios-lote-1943.json). Queda pendiente el cotejo con la academia.
 
 **10.015 con revisión registrada**, incluidas 150 pendientes, y **2.108 sin revisar**.
+
+## Lote 1944 — 2 de diciembre de 2026
+
+Revisión de 10021–10025 sobre direcciones MAC, VLAN, servicios especiales, ultrasuplantación y audiencia. Véase el [registro 1944](cambios-lote-1944.json). Queda pendiente el cotejo con la academia.
+
+**10.020 con revisión registrada**, incluidas 150 pendientes, y **2.103 sin revisar**.
