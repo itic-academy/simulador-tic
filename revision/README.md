@@ -24367,3 +24367,9 @@ Revisión de 10121–10125 sobre JavaScript en el navegador, semántica y pragm�
 Revisión de 10126–10130 sobre diagramas de flujo de datos, fuzzing, suites ofimáticas, generalización y estrategia de servicios. Véase el [registro 1965](cambios-lote-1965.json). Queda pendiente el cotejo con la academia.
 
 **10.125 con revisión registrada**, incluidas 150 pendientes, y **1.998 sin revisar**.
+
+## Lote 1966 — 3 de diciembre de 2026
+
+Revisión de 10131–10135 sobre COBIT, ITIL 4, prioridad de incidencias, VLAN y puentes Ethernet. Véase el [registro 1966](cambios-lote-1966.json). Queda pendiente el cotejo con la academia.
+
+**10.130 con revisión registrada**, incluidas 150 pendientes, y **1.993 sin revisar**.
