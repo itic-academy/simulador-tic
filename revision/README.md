@@ -24247,3 +24247,9 @@ Revisión de 10021–10025 sobre direcciones MAC, VLAN, servicios especiales, ul
 Revisión de 10026–10030 sobre RUP, puntos de función, sesiones JAD, migración y diccionario de datos. Véase el [registro 1945](cambios-lote-1945.json). Queda pendiente el cotejo con la academia.
 
 **10.025 con revisión registrada**, incluidas 150 pendientes, y **2.098 sin revisar**.
+
+## Lote 1946 — 2 de diciembre de 2026
+
+Revisión de 10031–10035 sobre interfaces, Git, presentación, DAFO y diseño estructurado. Véase el [registro 1946](cambios-lote-1946.json). Queda pendiente el cotejo con la academia.
+
+**10.030 con revisión registrada**, incluidas 150 pendientes, y **2.093 sin revisar**.
