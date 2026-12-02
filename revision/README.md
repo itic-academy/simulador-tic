@@ -24373,3 +24373,9 @@ Revisión de 10126–10130 sobre diagramas de flujo de datos, fuzzing, suites of
 Revisión de 10131–10135 sobre COBIT, ITIL 4, prioridad de incidencias, VLAN y puentes Ethernet. Véase el [registro 1966](cambios-lote-1966.json). Queda pendiente el cotejo con la academia.
 
 **10.130 con revisión registrada**, incluidas 150 pendientes, y **1.993 sin revisar**.
+
+## Lote 1967 — 3 de diciembre de 2026
+
+Revisión de 10136–10140 sobre primitivas OSI, HSCSD, visibilidad en PHP, diseño físico de datos y copias incrementales. Véase el [registro 1967](cambios-lote-1967.json). Queda pendiente el cotejo con la academia.
+
+**10.135 con revisión registrada**, incluidas 150 pendientes, y **1.988 sin revisar**.
