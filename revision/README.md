@@ -24103,3 +24103,9 @@ Revisión de 9901–9905 sobre pruebas de carga, FTTH, ITIL 4, contingencia y ca
 Revisión de 9906–9910 sobre geometría en SIG, PON, servidores blade, gestión de problemas y GeoNetwork. Véase el [registro 1921](cambios-lote-1921.json). Queda pendiente el cotejo con la academia.
 
 **9.905 con revisión registrada**, incluidas 150 pendientes, y **2.218 sin revisar**.
+
+## Lote 1922 — 2 de diciembre de 2026
+
+Revisión de 9911–9915 sobre WCAG 2.1, LOPDGDD, líneas base, SIGPAC y CIRCABC. Véase el [registro 1922](cambios-lote-1922.json). Queda pendiente el cotejo con la academia.
+
+**9.910 con revisión registrada**, incluidas 150 pendientes, y **2.213 sin revisar**.
