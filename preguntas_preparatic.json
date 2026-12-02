@@ -508349,21 +508349,44 @@
       "id": 9976,
       "bloque": 0,
       "tema": 0,
-      "texto": "¿Cuál de las siguientes plataformas permite la implementación de aplicaciones ricas de internet (RIA)?",
+      "texto": "¿Qué tecnología de Oracle permitía históricamente distribuir aplicaciones ricas para su ejecución en el navegador o mediante Java Web Start?",
       "opciones": [
-        "Java RIA",
-        "Java EE",
-        "Java ME",
-        "Java FX"
+        "JDBC.",
+        "Java EE.",
+        "Java ME.",
+        "JavaFX 2."
       ],
       "respuesta_correcta": 3,
-      "comentarios": ""
+      "comentarios": "Oracle documentó ambos modos de despliegue para JavaFX 2.",
+      "clasificacion": {
+        "A1": [
+          "A1-67"
+        ],
+        "A2": [
+          "A2-III-10"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "historica",
+        "fecha": "2026-12-02",
+        "fuentes": [
+          {
+            "url": "https://docs.oracle.com/javafx/2/deployment/deploy_overview.htm",
+            "referencia": "Oracle, JavaFX 2 Application Execution Modes"
+          }
+        ],
+        "observaciones": "Oracle documentó ambos modos de despliegue para JavaFX 2."
+      }
     },
     {
       "id": 9977,
       "bloque": 0,
       "tema": 0,
-      "texto": "Las Cookies que emplea el protocolo HTTP se especifican en el RFC:",
+      "texto": "¿Qué RFC definió las cabeceras HTTP Cookie y Set-Cookie en 2011?",
       "opciones": [
         "6265",
         "8080",
@@ -508371,49 +508394,141 @@
         "1265"
       ],
       "respuesta_correcta": 0,
-      "comentarios": ""
+      "comentarios": "El RFC 6265 describe cómo el servidor envía cookies mediante Set-Cookie y cómo el cliente devuelve las aplicables mediante Cookie.",
+      "clasificacion": {
+        "A1": [
+          "A1-116"
+        ],
+        "A2": [
+          "A2-IV-11"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-02",
+        "fuentes": [
+          {
+            "url": "https://www.rfc-editor.org/rfc/rfc6265",
+            "referencia": "RFC 6265, §§4.1–4.2"
+          }
+        ],
+        "observaciones": "El RFC 6265 describe cómo el servidor envía cookies mediante Set-Cookie y cómo el cliente devuelve las aplicables mediante Cookie."
+      }
     },
     {
       "id": 9978,
       "bloque": 0,
       "tema": 0,
-      "texto": "Los tipos de motores de búsqueda que centran sus resultados en búsquedas que realizan sobre otros buscadores, obteniendo inicialmente un conjunto de resultados de otro buscador, y a continuación refinan esos resultados presentando una selección propia, se denominan:",
+      "texto": "¿Cómo se denomina un motor que envía una consulta a varios buscadores y combina sus resultados en una sola lista?",
       "opciones": [
-        "Metabuscadores.",
-        "Multibuscadores.",
-        "Directorios.",
-        "Spider o crawlers."
+        "Metabuscador.",
+        "Servidor DNS.",
+        "Directorio web.",
+        "Rastreador web."
       ],
       "respuesta_correcta": 0,
-      "comentarios": ""
+      "comentarios": "El metabuscador consulta otros buscadores y reúne los resultados. Puede filtrarlos y eliminar duplicados.",
+      "clasificacion": {
+        "A1": [
+          "A1-116"
+        ],
+        "A2": [
+          "A2-IV-11"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-02",
+        "fuentes": [
+          {
+            "url": "https://homes.cs.washington.edu/~etzioni/papers/metacrawler.pdf#page=1",
+            "referencia": "Selberg y Etzioni, Multi-Service Search and Comparison Using the MetaCrawler"
+          }
+        ],
+        "observaciones": "El metabuscador consulta otros buscadores y reúne los resultados. Puede filtrarlos y eliminar duplicados."
+      }
     },
     {
       "id": 9979,
       "bloque": 0,
       "tema": 0,
-      "texto": "En el protocolo HTTP, el método HEAD:",
+      "texto": "¿Qué distingue la respuesta a una solicitud HTTP HEAD de la respuesta a GET para el mismo recurso?",
       "opciones": [
-        "Es lo mismo que GET",
-        "Recupera el cuerpo o Body del mensaje",
-        "Las cabeceras no aparecen en GET pero sí en HEAD",
-        "Se utiliza normalmente para ver la existencia del documento o su longitud"
+        "Incluye siempre el contenido completo.",
+        "No puede incluir cabeceras.",
+        "Siempre devuelve un código 404.",
+        "No incluye contenido y puede comunicar metadatos mediante cabeceras."
       ],
       "respuesta_correcta": 3,
-      "comentarios": ""
+      "comentarios": "HEAD solicita los metadatos que enviaría GET, sin contenido en la respuesta. El servidor puede omitir algunos campos que solo calcula al generar el contenido.",
+      "clasificacion": {
+        "A1": [
+          "A1-116"
+        ],
+        "A2": [
+          "A2-IV-11"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-02",
+        "fuentes": [
+          {
+            "url": "https://www.rfc-editor.org/rfc/rfc9110#section-9.3.2",
+            "referencia": "RFC 9110, §9.3.2"
+          }
+        ],
+        "observaciones": "HEAD solicita los metadatos que enviaría GET, sin contenido en la respuesta. El servidor puede omitir algunos campos que solo calcula al generar el contenido."
+      }
     },
     {
       "id": 9980,
       "bloque": 0,
       "tema": 0,
-      "texto": "¿Cuál de las siguientes tecnologías no se puede utilizar actualmente para acceder a internet en España?",
+      "texto": "¿Qué medio físico define la recomendación G.992.1 para el tramo de acceso ADSL?",
       "opciones": [
-        "ADSL",
-        "Cable",
-        "Wi-Max",
-        "Ninguna de las respuestas es correcta"
+        "Un par metálico trenzado de dos hilos.",
+        "Fibra óptica monomodo.",
+        "Cable coaxial.",
+        "Un enlace de radio."
       ],
-      "respuesta_correcta": 3,
-      "comentarios": ""
+      "respuesta_correcta": 0,
+      "comentarios": "ADSL transmite sobre un par metálico trenzado, típicamente el par de cobre del bucle de abonado.",
+      "clasificacion": {
+        "A1": [
+          "A1-109"
+        ],
+        "A2": [
+          "A2-IV-8"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-02",
+        "fuentes": [
+          {
+            "url": "https://www.itu.int/rec/dologin_pub.asp?id=T-REC-G.992.1-199907-I%21%21PDF-E&lang=e&type=items#page=15",
+            "referencia": "UIT-T G.992.1, transceptores ADSL"
+          }
+        ],
+        "observaciones": "ADSL transmite sobre un par metálico trenzado, típicamente el par de cobre del bucle de abonado."
+      }
     },
     {
       "id": 9981,

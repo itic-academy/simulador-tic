@@ -24181,3 +24181,9 @@ Revisión de 9966–9970 sobre DNIe, flujos de datos, WCAG, interoperabilidad se
 Revisión de 9971–9975 sobre replicación, SMTP, licencias en la LCSP, LDAP y Java ME. Véase el [registro 1934](cambios-lote-1934.json). Queda pendiente el cotejo con la academia.
 
 **9.970 con revisión registrada**, incluidas 150 pendientes, y **2.153 sin revisar**.
+
+## Lote 1935 — 2 de diciembre de 2026
+
+Revisión de 9976–9980 sobre JavaFX, cookies, metabuscadores, HTTP HEAD y ADSL. Véase el [registro 1935](cambios-lote-1935.json). Queda pendiente el cotejo con la academia.
+
+**9.975 con revisión registrada**, incluidas 150 pendientes, y **2.148 sin revisar**.
