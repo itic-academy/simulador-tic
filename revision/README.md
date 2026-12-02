@@ -24361,3 +24361,9 @@ Revisión de 10116–10120 sobre bases de datos, ANSI/X3/SPARC, SQL embebido, la
 Revisión de 10121–10125 sobre JavaScript en el navegador, semántica y pragmática, fonología, Code and Fix y diagramas de flujo de datos. Véase el [registro 1964](cambios-lote-1964.json). Queda pendiente el cotejo con la academia.
 
 **10.120 con revisión registrada**, incluidas 150 pendientes, y **2.003 sin revisar**.
+
+## Lote 1965 — 3 de diciembre de 2026
+
+Revisión de 10126–10130 sobre diagramas de flujo de datos, fuzzing, suites ofimáticas, generalización y estrategia de servicios. Véase el [registro 1965](cambios-lote-1965.json). Queda pendiente el cotejo con la academia.
+
+**10.125 con revisión registrada**, incluidas 150 pendientes, y **1.998 sin revisar**.
