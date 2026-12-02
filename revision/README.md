@@ -24151,3 +24151,9 @@ Revisión de 9941–9945 sobre España Digital, VAB del sector TIC, Puesto de Tr
 Revisión de 9946–9950 sobre airdrops, robótica empresarial, personal interino, confidencialidad y DESI 2020. Véase el [registro 1929](cambios-lote-1929.json). Queda pendiente el cotejo con la academia.
 
 **9.945 con revisión registrada**, incluidas 150 pendientes, y **2.178 sin revisar**.
+
+## Lote 1930 — 2 de diciembre de 2026
+
+Revisión de 9951–9955 sobre clasificación empresarial, impacto de género, órganos superiores de la AGE, CETIC y puertos TCP y UDP. Véase el [registro 1930](cambios-lote-1930.json). Queda pendiente el cotejo con la academia.
+
+**9.950 con revisión registrada**, incluidas 150 pendientes, y **2.173 sin revisar**.
