@@ -24271,3 +24271,9 @@ Revisión de 10041–10045 sobre normalización, MÉTRICA v3, calidad en la AGE 
 Revisión de 10046–10050 sobre viabilidad, diseño modular, cierre de proyectos, UML y ESB. Véase el [registro 1949](cambios-lote-1949.json). Queda pendiente el cotejo con la academia.
 
 **10.045 con revisión registrada**, incluidas 150 pendientes, y **2.078 sin revisar**.
+
+## Lote 1950 — 2 de diciembre de 2026
+
+Revisión de 10051–10055 sobre PDCA, planificación, pruebas y diseño de datos. Véase el [registro 1950](cambios-lote-1950.json). Queda pendiente el cotejo con la academia.
+
+**10.050 con revisión registrada**, incluidas 150 pendientes, y **2.073 sin revisar**.
