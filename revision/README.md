@@ -24349,3 +24349,9 @@ Revisión de 10106–10110 sobre planificación del empleo, sellos electrónicos
 Revisión de 10111–10115 sobre huella digital, protección jurídica de programas, diseño universal, BMP y PostgreSQL. Véase el [registro 1962](cambios-lote-1962.json). Queda pendiente el cotejo con la academia.
 
 **10.110 con revisión registrada**, incluidas 150 pendientes, y **2.013 sin revisar**.
+
+## Lote 1963 — 2 de diciembre de 2026
+
+Revisión de 10116–10120 sobre bases de datos, ANSI/X3/SPARC, SQL embebido, la referencia this y Java ME. Véase el [registro 1963](cambios-lote-1963.json). Queda pendiente el cotejo con la academia.
+
+**10.115 con revisión registrada**, incluidas 150 pendientes, y **2.008 sin revisar**.
