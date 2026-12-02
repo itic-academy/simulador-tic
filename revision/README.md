@@ -24277,3 +24277,9 @@ Revisión de 10046–10050 sobre viabilidad, diseño modular, cierre de proyecto
 Revisión de 10051–10055 sobre PDCA, planificación, pruebas y diseño de datos. Véase el [registro 1950](cambios-lote-1950.json). Queda pendiente el cotejo con la academia.
 
 **10.050 con revisión registrada**, incluidas 150 pendientes, y **2.073 sin revisar**.
+
+## Lote 1951 — 2 de diciembre de 2026
+
+Revisión de 10056–10060 sobre puntos de función, EFQM, ITIL 2011, middleware y diagramas de secuencia. Véase el [registro 1951](cambios-lote-1951.json). Queda pendiente el cotejo con la academia.
+
+**10.055 con revisión registrada**, incluidas 150 pendientes, y **2.068 sin revisar**.
