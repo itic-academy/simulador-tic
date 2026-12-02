@@ -24211,3 +24211,9 @@ Revisión de 9991–9995 sobre Icecast, FTP, registros glue, reposición y clave
 Revisión de 9996–10000 sobre WordPress, Docker, EURES, IKEv2 y TREBEP. Véase el [registro 1939](cambios-lote-1939.json). Queda pendiente el cotejo con la academia.
 
 **9.995 con revisión registrada**, incluidas 150 pendientes, y **2.128 sin revisar**.
+
+## Lote 1940 — 2 de diciembre de 2026
+
+Revisión de 10001–10005 sobre diagramas de contexto, Scrum, concesión de servicios, viabilidad y RSS. Véase el [registro 1940](cambios-lote-1940.json). Queda pendiente el cotejo con la academia.
+
+**10.000 con revisión registrada**, incluidas 150 pendientes, y **2.123 sin revisar**.
