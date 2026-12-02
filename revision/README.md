@@ -24337,3 +24337,9 @@ Revisión de 10096–10100 sobre ITIL v3, SPARQL, TCP, UIT-T X.32 y suplantació
 Revisión de 10101–10105 sobre accesibilidad web, entidades locales, control de Delegaciones y Subdelegaciones, fin de la vía administrativa y longevidad en las pensiones. Véase el [registro 1960](cambios-lote-1960.json). Queda pendiente el cotejo con la academia.
 
 **10.100 con revisión registrada**, incluidas 150 pendientes, y **2.023 sin revisar**.
+
+## Lote 1961 — 2 de diciembre de 2026
+
+Revisión de 10106–10110 sobre planificación del empleo, sellos electrónicos, cuentas de la AEPD, digitalización de la justicia y derechos de explotación de programas. Véase el [registro 1961](cambios-lote-1961.json). Queda pendiente el cotejo con la academia.
+
+**10.105 con revisión registrada**, incluidas 150 pendientes, y **2.018 sin revisar**.
