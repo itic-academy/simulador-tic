@@ -24295,3 +24295,9 @@ Revisión de 10061–10065 sobre DFD, planificación estratégica, RUP, pruebas 
 Revisión de 10066–10070 sobre pruebas unitarias, WYSIWYG, preproducción, competencias autonómicas y recusación. Véase el [registro 1953](cambios-lote-1953.json). Queda pendiente el cotejo con la academia.
 
 **10.065 con revisión registrada**, incluidas 150 pendientes, y **2.058 sin revisar**.
+
+## Lote 1954 — 2 de diciembre de 2026
+
+Revisión de 10071–10075 sobre presupuestos, gobernanza del Sistema Nacional de Empleo, servicios compartidos del plan 2015–2020, idoneidad de directores generales y apoyo al emprendimiento. Véase el [registro 1954](cambios-lote-1954.json). Queda pendiente el cotejo con la academia.
+
+**10.070 con revisión registrada**, incluidas 150 pendientes, y **2.053 sin revisar**.
