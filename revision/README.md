@@ -24217,3 +24217,9 @@ Revisión de 9996–10000 sobre WordPress, Docker, EURES, IKEv2 y TREBEP. Véase
 Revisión de 10001–10005 sobre diagramas de contexto, Scrum, concesión de servicios, viabilidad y RSS. Véase el [registro 1940](cambios-lote-1940.json). Queda pendiente el cotejo con la academia.
 
 **10.000 con revisión registrada**, incluidas 150 pendientes, y **2.123 sin revisar**.
+
+## Lote 1941 — 2 de diciembre de 2026
+
+Revisión de 10006–10010 sobre PAGe, protección contra clickjacking, circunscripciones, elementos HTML personalizados y E/S USB. Véase el [registro 1941](cambios-lote-1941.json). Queda pendiente el cotejo con la academia.
+
+**10.005 con revisión registrada**, incluidas 150 pendientes, y **2.118 sin revisar**.
