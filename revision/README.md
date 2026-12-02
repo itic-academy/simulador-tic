@@ -24385,3 +24385,9 @@ Revisión de 10136–10140 sobre primitivas OSI, HSCSD, visibilidad en PHP, dise
 Revisión de 10141–10145 sobre módulos de Linux, notificaciones de Android, claves primarias, normalización y modelos secuenciales. Véase el [registro 1968](cambios-lote-1968.json). Queda pendiente el cotejo con la academia.
 
 **10.140 con revisión registrada**, incluidas 150 pendientes, y **1.983 sin revisar**.
+
+## Lote 1969 — 3 de diciembre de 2026
+
+Revisión de 10146–10150 sobre cifrado híbrido, computación en la nube, ADSI, CERES y ElGamal. Véase el [registro 1969](cambios-lote-1969.json). Queda pendiente el cotejo con la academia.
+
+**10.145 con revisión registrada**, incluidas 150 pendientes, y **1.978 sin revisar**.
