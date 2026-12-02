@@ -24163,3 +24163,9 @@ Revisión de 9951–9955 sobre clasificación empresarial, impacto de género, �
 Revisión de 9956–9960 sobre categorías EER, EUPL, despliegue UML, conformidad WCAG y vistas. Véase el [registro 1931](cambios-lote-1931.json). Queda pendiente el cotejo con la academia.
 
 **9.955 con revisión registrada**, incluidas 150 pendientes, y **2.168 sin revisar**.
+
+## Lote 1932 — 2 de diciembre de 2026
+
+Revisión de 9961–9965 sobre CDMA, Java EE 7, Delphi, S/MIME y prescripciones técnicas. Véase el [registro 1932](cambios-lote-1932.json). Queda pendiente el cotejo con la academia.
+
+**9.960 con revisión registrada**, incluidas 150 pendientes, y **2.163 sin revisar**.
