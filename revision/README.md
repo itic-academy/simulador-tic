@@ -24139,3 +24139,9 @@ Revisión de 9931–9935 sobre continuidad del negocio, prototipos, órganos sup
 Revisión de 9936–9940 sobre DESI 2022, Política Industrial España 2030 y la estrategia europea de Mercado Único Digital. Véase el [registro 1927](cambios-lote-1927.json). Queda pendiente el cotejo con la academia.
 
 **9.935 con revisión registrada**, incluidas 150 pendientes, y **2.188 sin revisar**.
+
+## Lote 1928 — 2 de diciembre de 2026
+
+Revisión de 9941–9945 sobre España Digital, VAB del sector TIC, Puesto de Trabajo Inteligente y DESI 2022. Véase el [registro 1928](cambios-lote-1928.json). Queda pendiente el cotejo con la academia.
+
+**9.940 con revisión registrada**, incluidas 150 pendientes, y **2.183 sin revisar**.
