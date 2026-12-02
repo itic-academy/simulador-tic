@@ -24313,3 +24313,9 @@ Revisión de 10076–10080 sobre protección de datos, el plan de digitalizació
 Revisión de 10081–10085 sobre Red SARA, ETSI, UIT, multiprogramación y fibras de Windows. Véase el [registro 1956](cambios-lote-1956.json). Queda pendiente el cotejo con la academia.
 
 **10.080 con revisión registrada**, incluidas 150 pendientes, y **2.043 sin revisar**.
+
+## Lote 1957 — 2 de diciembre de 2026
+
+Revisión de 10086–10090 sobre gestos de iPhone, XML, AES, JPEG 2000 y especialización en el modelo entidad-relación. Véase el [registro 1957](cambios-lote-1957.json). Queda pendiente el cotejo con la academia.
+
+**10.085 con revisión registrada**, incluidas 150 pendientes, y **2.038 sin revisar**.
