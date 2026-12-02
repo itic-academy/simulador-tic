@@ -24307,3 +24307,9 @@ Revisión de 10071–10075 sobre presupuestos, gobernanza del Sistema Nacional d
 Revisión de 10076–10080 sobre protección de datos, el plan de digitalización 2021–2025, administración de bases de datos, rentabilidad de inversiones y protección jurídica del software. Véase el [registro 1955](cambios-lote-1955.json). Queda pendiente el cotejo con la academia.
 
 **10.075 con revisión registrada**, incluidas 150 pendientes, y **2.048 sin revisar**.
+
+## Lote 1956 — 2 de diciembre de 2026
+
+Revisión de 10081–10085 sobre Red SARA, ETSI, UIT, multiprogramación y fibras de Windows. Véase el [registro 1956](cambios-lote-1956.json). Queda pendiente el cotejo con la academia.
+
+**10.080 con revisión registrada**, incluidas 150 pendientes, y **2.043 sin revisar**.
