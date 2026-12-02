@@ -24193,3 +24193,9 @@ Revisión de 9976–9980 sobre JavaFX, cookies, metabuscadores, HTTP HEAD y ADSL
 Revisión de 9981–9985 sobre WebDAV, HTTP HEAD, IMAP, SMTP y DNS. Véase el [registro 1936](cambios-lote-1936.json). Queda pendiente el cotejo con la academia.
 
 **9.980 con revisión registrada**, incluidas 150 pendientes, y **2.143 sin revisar**.
+
+## Lote 1937 — 2 de diciembre de 2026
+
+Revisión de 9986–9990 sobre Elasticsearch, IETF, puertos web, enlaces rastreables y FTP. Véase el [registro 1937](cambios-lote-1937.json). Queda pendiente el cotejo con la academia.
+
+**9.985 con revisión registrada**, incluidas 150 pendientes, y **2.138 sin revisar**.
