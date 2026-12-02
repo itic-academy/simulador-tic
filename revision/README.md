@@ -24253,3 +24253,9 @@ Revisión de 10026–10030 sobre RUP, puntos de función, sesiones JAD, migraci�
 Revisión de 10031–10035 sobre interfaces, Git, presentación, DAFO y diseño estructurado. Véase el [registro 1946](cambios-lote-1946.json). Queda pendiente el cotejo con la academia.
 
 **10.030 con revisión registrada**, incluidas 150 pendientes, y **2.093 sin revisar**.
+
+## Lote 1947 — 2 de diciembre de 2026
+
+Revisión de 10036–10040 sobre GitLab CI/CD, prototipos, DFD, configuración y portabilidad. Véase el [registro 1947](cambios-lote-1947.json). Queda pendiente el cotejo con la academia.
+
+**10.035 con revisión registrada**, incluidas 150 pendientes, y **2.088 sin revisar**.
