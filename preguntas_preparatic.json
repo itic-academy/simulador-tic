@@ -508167,21 +508167,44 @@
       "id": 9971,
       "bloque": 0,
       "tema": 0,
-      "texto": "En relación a la replicación remota, indica cuál de las siguientes afirmaciones es INCORRECTA:",
+      "texto": "¿Qué modalidad de replicación remota incorpora a la latencia de cada escritura la espera de confirmación del destino?",
       "opciones": [
-        "La replicación síncrona proporciona un RPO muy cercano a cero.",
-        "La replicación síncrona requiere un ancho de banda mayor que la replicación asíncrona.",
-        "Con replicación asíncrona puede haber pérdida de datos.",
-        "La replicación asíncrona es más dependiente de la latencia de la red que la replicación síncrona."
+        "Replicación asíncrona.",
+        "Copia de seguridad periódica.",
+        "Exportación manual.",
+        "Replicación síncrona."
       ],
       "respuesta_correcta": 3,
-      "comentarios": ""
+      "comentarios": "En la replicación síncrona se espera la confirmación remota antes de completar la escritura local. Por ello, la latencia del enlace afecta al tiempo de respuesta.",
+      "clasificacion": {
+        "A1": [
+          "A1-61"
+        ],
+        "A2": [
+          "A2-II-3"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-02",
+        "fuentes": [
+          {
+            "url": "https://www.ibm.com/docs/en/i/7.6.0?topic=criteria-distance-requirements",
+            "referencia": "IBM, Distance requirements"
+          }
+        ],
+        "observaciones": "En la replicación síncrona se espera la confirmación remota antes de completar la escritura local. Por ello, la latencia del enlace afecta al tiempo de respuesta."
+      }
     },
     {
       "id": 9972,
       "bloque": 0,
       "tema": 0,
-      "texto": "Entre los protocolos de correo electrónico más extendidos, se encuentra:",
+      "texto": "¿Qué protocolo se utiliza para transferir correo electrónico entre servidores?",
       "opciones": [
         "NTP.",
         "SMTP.",
@@ -508189,40 +508212,107 @@
         "FTP."
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "SMTP permite transferir mensajes de correo entre servidores. Los otros protocolos tienen funciones de sincronización, federación de identidad o transferencia de archivos.",
+      "clasificacion": {
+        "A1": [
+          "A1-116"
+        ],
+        "A2": [
+          "A2-IV-11"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-02",
+        "fuentes": [
+          {
+            "url": "https://www.rfc-editor.org/rfc/rfc5321",
+            "referencia": "RFC 5321, §2.1"
+          }
+        ],
+        "observaciones": "SMTP permite transferir mensajes de correo entre servidores. Los otros protocolos tienen funciones de sincronización, federación de identidad o transferencia de archivos."
+      }
     },
     {
       "id": 9973,
       "bloque": 0,
       "tema": 0,
-      "texto": "Según la Ley de Contratos del Sector Público, la adquisición de una licencia mediante la que se cede el derecho de uso de un programa de ordenador tiene la categoría de:",
+      "texto": "Según la LCSP, ¿cómo se califica un contrato cuyo único objeto es la cesión del derecho de uso de un programa estándar?",
       "opciones": [
         "Contrato de Suministros.",
         "Contrato de Arrendamiento.",
         "Contrato de Servicios."
       ],
       "respuesta_correcta": 0,
-      "comentarios": ""
+      "comentarios": "La cesión del derecho de uso se califica como suministro. La adquisición de programas desarrollados a medida se califica como servicio.",
+      "clasificacion": {
+        "A1": [
+          "A1-11"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-02",
+        "fuentes": [
+          {
+            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a16",
+            "referencia": "LCSP, art. 16.3.b"
+          }
+        ],
+        "observaciones": "La cesión del derecho de uso se califica como suministro. La adquisición de programas desarrollados a medida se califica como servicio."
+      }
     },
     {
       "id": 9974,
       "bloque": 0,
       "tema": 0,
-      "texto": "En el marco de los servicios de Directorio, señale cuál de las siguientes afirmaciones es cierta:",
+      "texto": "En LDAPv3, ¿qué condición debe cumplirse respecto al nombre distinguido (DN) al añadir una entrada no raíz?",
       "opciones": [
-        "El estándar X.500 define cuatro clases de objetos que pueden ser representados en el directorio y que se codifican utilizando la notación ASN.1.",
-        "El protocolo LDAP, para el acceso a directorios X.500, es una evolución de DAP, que soporta OSI y TCP/IP.",
-        "En su versión 2, LDAP incorpora la posibilidad de acceso anónimo y la de acceso cifrado.",
-        "La operación de añadir una entrada a un directorio, sólo requiere que el nombre distinguido (DN) de la entrada a añadir,no exista previamente en él."
+        "La entrada nueva debe tener un DN inexistente y su entrada padre debe existir.",
+        "El DN debe corresponder a una entrada existente.",
+        "La entrada padre debe crearse siempre después.",
+        "Solo puede añadirse una entrada en la raíz."
       ],
       "respuesta_correcta": 0,
-      "comentarios": ""
+      "comentarios": "LDAP Add exige que la entrada no exista y, para una entrada no raíz, que exista su superior inmediato. También se aplican los controles de acceso y las restricciones del esquema.",
+      "clasificacion": {
+        "A1": [
+          "A1-116"
+        ],
+        "A2": [
+          "A2-IV-11"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-02",
+        "fuentes": [
+          {
+            "url": "https://www.rfc-editor.org/rfc/rfc4511#section-4.7",
+            "referencia": "RFC 4511, §4.7"
+          }
+        ],
+        "observaciones": "LDAP Add exige que la entrada no exista y, para una entrada no raíz, que exista su superior inmediato. También se aplican los controles de acceso y las restricciones del esquema."
+      }
     },
     {
       "id": 9975,
       "bloque": 0,
       "tema": 0,
-      "texto": "JME es la plataforma dirigida al desarrollo de aplicaciones para dispositivos como teléfonos móviles o PDAs, y es el acrónimo de:",
+      "texto": "¿Qué significa ME en Java ME, plataforma orientada a dispositivos móviles y empotrados?",
       "opciones": [
         "Java Mobile Edition",
         "Java Micro Edition",
@@ -508230,7 +508320,30 @@
         "Java Mobile Enterprise"
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "Java ME significa Java Platform, Micro Edition. Está orientada a dispositivos como microcontroladores y teléfonos.",
+      "clasificacion": {
+        "A1": [
+          "A1-67"
+        ],
+        "A2": [
+          "A2-III-10"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-02",
+        "fuentes": [
+          {
+            "url": "https://www.oracle.com/java/technologies/javameoverview.html",
+            "referencia": "Oracle, Java Platform, Micro Edition"
+          }
+        ],
+        "observaciones": "Java ME significa Java Platform, Micro Edition. Está orientada a dispositivos como microcontroladores y teléfonos."
+      }
     },
     {
       "id": 9976,

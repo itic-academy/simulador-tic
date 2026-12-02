@@ -24175,3 +24175,9 @@ Revisión de 9961–9965 sobre CDMA, Java EE 7, Delphi, S/MIME y prescripciones 
 Revisión de 9966–9970 sobre DNIe, flujos de datos, WCAG, interoperabilidad semántica y UBL. Véase el [registro 1933](cambios-lote-1933.json). Queda pendiente el cotejo con la academia.
 
 **9.965 con revisión registrada**, incluidas 150 pendientes, y **2.158 sin revisar**.
+
+## Lote 1934 — 2 de diciembre de 2026
+
+Revisión de 9971–9975 sobre replicación, SMTP, licencias en la LCSP, LDAP y Java ME. Véase el [registro 1934](cambios-lote-1934.json). Queda pendiente el cotejo con la academia.
+
+**9.970 con revisión registrada**, incluidas 150 pendientes, y **2.153 sin revisar**.
