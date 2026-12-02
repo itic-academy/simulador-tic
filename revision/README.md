@@ -24223,3 +24223,9 @@ Revisión de 10001–10005 sobre diagramas de contexto, Scrum, concesión de ser
 Revisión de 10006–10010 sobre PAGe, protección contra clickjacking, circunscripciones, elementos HTML personalizados y E/S USB. Véase el [registro 1941](cambios-lote-1941.json). Queda pendiente el cotejo con la academia.
 
 **10.005 con revisión registrada**, incluidas 150 pendientes, y **2.118 sin revisar**.
+
+## Lote 1942 — 2 de diciembre de 2026
+
+Revisión de 10011–10015 sobre SaaS, difusión IPv4, IANA, Teams y RACI. Véase el [registro 1942](cambios-lote-1942.json). Queda pendiente el cotejo con la academia.
+
+**10.010 con revisión registrada**, incluidas 150 pendientes, y **2.113 sin revisar**.
