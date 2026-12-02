@@ -24115,3 +24115,9 @@ Revisión de 9911–9915 sobre WCAG 2.1, LOPDGDD, líneas base, SIGPAC y CIRCABC
 Revisión de 9916–9920 sobre NGINX, GeoJSON, reglamentos de la UE, CVS y plazos de pago. Véase el [registro 1923](cambios-lote-1923.json). Queda pendiente el cotejo con la academia.
 
 **9.915 con revisión registrada**, incluidas 150 pendientes, y **2.208 sin revisar**.
+
+## Lote 1924 — 2 de diciembre de 2026
+
+Revisión de 9921–9925 sobre sujeción al ordenamiento, aislamiento SQL, conservación de datos, firmeza administrativa y SJF. Véase el [registro 1924](cambios-lote-1924.json). Queda pendiente el cotejo con la academia.
+
+**9.920 con revisión registrada**, incluidas 150 pendientes, y **2.203 sin revisar**.
