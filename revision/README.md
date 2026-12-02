@@ -24355,3 +24355,9 @@ Revisión de 10111–10115 sobre huella digital, protección jurídica de progra
 Revisión de 10116–10120 sobre bases de datos, ANSI/X3/SPARC, SQL embebido, la referencia this y Java ME. Véase el [registro 1963](cambios-lote-1963.json). Queda pendiente el cotejo con la academia.
 
 **10.115 con revisión registrada**, incluidas 150 pendientes, y **2.008 sin revisar**.
+
+## Lote 1964 — 2 de diciembre de 2026
+
+Revisión de 10121–10125 sobre JavaScript en el navegador, semántica y pragmática, fonología, Code and Fix y diagramas de flujo de datos. Véase el [registro 1964](cambios-lote-1964.json). Queda pendiente el cotejo con la academia.
+
+**10.120 con revisión registrada**, incluidas 150 pendientes, y **2.003 sin revisar**.
