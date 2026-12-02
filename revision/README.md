@@ -24283,3 +24283,9 @@ Revisión de 10051–10055 sobre PDCA, planificación, pruebas y diseño de dato
 Revisión de 10056–10060 sobre puntos de función, EFQM, ITIL 2011, middleware y diagramas de secuencia. Véase el [registro 1951](cambios-lote-1951.json). Queda pendiente el cotejo con la academia.
 
 **10.055 con revisión registrada**, incluidas 150 pendientes, y **2.068 sin revisar**.
+
+## Lote 1952 — 2 de diciembre de 2026
+
+Revisión de 10061–10065 sobre DFD, planificación estratégica, RUP, pruebas de carga y SLOC. Véase el [registro 1952](cambios-lote-1952.json). Queda pendiente el cotejo con la academia.
+
+**10.060 con revisión registrada**, incluidas 150 pendientes, y **2.063 sin revisar**.
