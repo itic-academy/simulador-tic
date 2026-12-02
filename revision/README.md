@@ -24157,3 +24157,9 @@ Revisión de 9946–9950 sobre airdrops, robótica empresarial, personal interin
 Revisión de 9951–9955 sobre clasificación empresarial, impacto de género, órganos superiores de la AGE, CETIC y puertos TCP y UDP. Véase el [registro 1930](cambios-lote-1930.json). Queda pendiente el cotejo con la academia.
 
 **9.950 con revisión registrada**, incluidas 150 pendientes, y **2.173 sin revisar**.
+
+## Lote 1931 — 2 de diciembre de 2026
+
+Revisión de 9956–9960 sobre categorías EER, EUPL, despliegue UML, conformidad WCAG y vistas. Véase el [registro 1931](cambios-lote-1931.json). Queda pendiente el cotejo con la academia.
+
+**9.955 con revisión registrada**, incluidas 150 pendientes, y **2.168 sin revisar**.
