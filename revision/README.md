@@ -24325,3 +24325,9 @@ Revisión de 10086–10090 sobre gestos de iPhone, XML, AES, JPEG 2000 y especia
 Revisión de 10091–10095 sobre métodos de clase, cohesión, acoplamiento, prácticas e interfaces de MÉTRICA v3 y la matriz RACI. Véase el [registro 1958](cambios-lote-1958.json). Queda pendiente el cotejo con la academia.
 
 **10.090 con revisión registrada**, incluidas 150 pendientes, y **2.033 sin revisar**.
+
+## Lote 1959 — 2 de diciembre de 2026
+
+Revisión de 10096–10100 sobre ITIL v3, SPARQL, TCP, UIT-T X.32 y suplantación de la dirección IP de origen. Véase el [registro 1959](cambios-lote-1959.json). Queda pendiente el cotejo con la academia.
+
+**10.095 con revisión registrada**, incluidas 150 pendientes, y **2.028 sin revisar**.
