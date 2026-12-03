@@ -25237,3 +25237,9 @@ Revisión de 10846–10850 sobre desempleo cíclico, personal directivo, subdire
 Revisión de 10851–10855 sobre SIR, flujo editorial de Drupal, Material Design, IEEE 802.11i y preámbulo Ethernet. Véase el [registro 2110](cambios-lote-2110.json). Queda pendiente el cotejo con la academia.
 
 **10.850 con revisión registrada**, incluidas 150 pendientes, y **1.273 sin revisar**.
+
+## Lote 2111 — 4 de diciembre de 2026
+
+Revisión de 10856–10860 sobre TESTA, Quicksort, restricciones en Protégé, Camellia y RACF. Véase el [registro 2111](cambios-lote-2111.json). Queda pendiente el cotejo con la academia.
+
+**10.855 con revisión registrada**, incluidas 150 pendientes, y **1.268 sin revisar**.
