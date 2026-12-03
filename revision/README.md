@@ -24553,3 +24553,9 @@ Revisión de 10276–10280 sobre NUMA, ISO/IEC 20000-1, pruebas de camino básic
 Revisión de 10281–10285 sobre conservación de información de servicios de confianza, CASE, OSI, nodos Kubernetes y direcciones IPv4 privadas. Véase el [registro 1996](cambios-lote-1996.json). Queda pendiente el cotejo con la academia.
 
 **10.280 con revisión registrada**, incluidas 150 pendientes, y **1.843 sin revisar**.
+
+## Lote 1997 — 3 de diciembre de 2026
+
+Revisión de 10286–10290 sobre derechos constitucionales, @firma, empleados públicos, duración de contratos e infracciones de la Ley 34/2002. Véase el [registro 1997](cambios-lote-1997.json). Queda pendiente el cotejo con la academia.
+
+**10.285 con revisión registrada**, incluidas 150 pendientes, y **1.838 sin revisar**.
