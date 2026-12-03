@@ -25147,3 +25147,9 @@ Revisión de 10771–10775 sobre ISO 9004, CMMI-DEV v1.3, factores de revisión 
 Revisión de 10776–10780 sobre la fundación EFQM, los criterios y el ámbito del modelo, la autoevaluación en la Administración General del Estado y REDER. Véase el [registro 2095](cambios-lote-2095.json). Queda pendiente el cotejo con la academia.
 
 **10.775 con revisión registrada**, incluidas 150 pendientes, y **1.348 sin revisar**.
+
+## Lote 2096 — 3 de diciembre de 2026
+
+Revisión de 10781–10785 sobre costes de calidad, gestión de incidencias ITIL 4, criterios EFQM 2025 y principios de gestión de la calidad de ISO 9000. Véase el [registro 2096](cambios-lote-2096.json). Queda pendiente el cotejo con la academia.
+
+**10.780 con revisión registrada**, incluidas 150 pendientes, y **1.343 sin revisar**.
