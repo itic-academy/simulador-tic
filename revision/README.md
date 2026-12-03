@@ -24787,3 +24787,9 @@ Revisión de 10471–10475 sobre PKCS #12, bases documentales, RSA, modos de cif
 Revisión de 10476–10480 sobre MyBatis, puntos de salvaguarda SQL, geoparsing, cintas LTO y celdas de cubos OLAP. Véase el [registro 2035](cambios-lote-2035.json). Queda pendiente el cotejo con la academia.
 
 **10.475 con revisión registrada**, incluidas 150 pendientes, y **1.648 sin revisar**.
+
+## Lote 2036 — 3 de diciembre de 2026
+
+Revisión de 10481–10485 sobre XPath, software libre, PKCS #10, transacciones ACID y el Geoportal IDEE. Véase el [registro 2036](cambios-lote-2036.json). Queda pendiente el cotejo con la academia.
+
+**10.480 con revisión registrada**, incluidas 150 pendientes, y **1.643 sin revisar**.
