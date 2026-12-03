@@ -24481,3 +24481,9 @@ Revisión de 10216–10220 sobre DTD, tarjetas de proximidad, píxel de referenc
 Revisión de 10221–10225 sobre regeneración de señales, Ethernet, UDP, TCP y CRC. Véase el [registro 1984](cambios-lote-1984.json). Queda pendiente el cotejo con la academia.
 
 **10.220 con revisión registrada**, incluidas 150 pendientes, y **1.903 sin revisar**.
+
+## Lote 1985 — 3 de diciembre de 2026
+
+Revisión de 10226–10230 sobre redes administrativas, TESTA, DOCSIS, PEM y rootkits. Véase el [registro 1985](cambios-lote-1985.json). Queda pendiente el cotejo con la academia.
+
+**10.225 con revisión registrada**, incluidas 150 pendientes, y **1.898 sin revisar**.
