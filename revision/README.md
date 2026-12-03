@@ -25171,3 +25171,9 @@ Revisión de 10791–10795 sobre política de firma, sedes electrónicas, contra
 Revisión de 10796–10800 sobre Ethernet, diagramas de flujo de datos, heurísticas de Nielsen, sesión OSI y paridad. Véase el [registro 2099](cambios-lote-2099.json). Queda pendiente el cotejo con la academia.
 
 **10.795 con revisión registrada**, incluidas 150 pendientes, y **1.328 sin revisar**.
+
+## Lote 2100 — 3 de diciembre de 2026
+
+Revisión de 10801–10805 sobre SMTP, diagramas de MÉTRICA v3, dimensiones de ITIL 4 y configuración de PHP. Véase el [registro 2100](cambios-lote-2100.json). Queda pendiente el cotejo con la academia.
+
+**10.800 con revisión registrada**, incluidas 150 pendientes, y **1.323 sin revisar**.
