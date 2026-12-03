@@ -24523,3 +24523,9 @@ Revisión de 10251–10255 sobre requisitos del PSI, ciclo de vida del software,
 Revisión de 10256–10260 sobre DAFO, productos del PSI, decisiones de viabilidad, arquitectura tecnológica y factores de éxito. Véase el [registro 1991](cambios-lote-1991.json). Queda pendiente el cotejo con la academia.
 
 **10.255 con revisión registrada**, incluidas 150 pendientes, y **1.868 sin revisar**.
+
+## Lote 1992 — 3 de diciembre de 2026
+
+Revisión de 10261–10265 sobre financiación autonómica, gobernanza europea, WRAN, composición UML y escala ACR. Véase el [registro 1992](cambios-lote-1992.json). Queda pendiente el cotejo con la academia.
+
+**10.260 con revisión registrada**, incluidas 150 pendientes, y **1.863 sin revisar**.
