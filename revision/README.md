@@ -25123,3 +25123,9 @@ Revisión de 10751–10755 sobre GNOME, Hibernate ORM, Apache Geronimo, Thunderb
 Revisión de 10756–10760 sobre licencias GPL y OSI, avisos de modificación, Guadalinex Edu y estándares de Mono. Véase el [registro 2091](cambios-lote-2091.json). Queda pendiente el cotejo con la academia.
 
 **10.755 con revisión registrada**, incluidas 150 pendientes, y **1.368 sin revisar**.
+
+## Lote 2092 — 3 de diciembre de 2026
+
+Revisión de 10761–10765 sobre FLAC, EFQM 2025, Common Criteria, ISO 9004 y el modelo de McCall. Véase el [registro 2092](cambios-lote-2092.json). Queda pendiente el cotejo con la academia.
+
+**10.760 con revisión registrada**, incluidas 150 pendientes, y **1.363 sin revisar**.
