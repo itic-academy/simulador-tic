@@ -24877,3 +24877,9 @@ Revisión de 10546–10550 sobre Europa 2020, aptitud para contratar, organizaci
 Revisión de 10551–10555 sobre la Ley 34/2002, IEEE 802.11b, entidades, organización matricial y audio WAV. Véase el [registro 2050](cambios-lote-2050.json). Queda pendiente el cotejo con la academia.
 
 **10.550 con revisión registrada**, incluidas 150 pendientes, y **1.573 sin revisar**.
+
+## Lote 2051 — 3 de diciembre de 2026
+
+Revisión de 10556–10560 sobre sectores de la UIT, cadena de valor ITIL, SDA 26/2021, software libre y protección de datos desde el diseño. Véase el [registro 2051](cambios-lote-2051.json). Queda pendiente el cotejo con la academia.
+
+**10.555 con revisión registrada**, incluidas 150 pendientes, y **1.568 sin revisar**.
