@@ -25111,3 +25111,9 @@ Revisión de 10741–10745 sobre Xen, Mono, copyleft, el modelo bazar y la GNU G
 Revisión de 10746–10750 sobre uso privado bajo GPL, adware, sigla GPL, aceptación de la EUPL y Apache OpenOffice. Véase el [registro 2089](cambios-lote-2089.json). Queda pendiente el cotejo con la academia.
 
 **10.745 con revisión registrada**, incluidas 150 pendientes, y **1.378 sin revisar**.
+
+## Lote 2090 — 3 de diciembre de 2026
+
+Revisión de 10751–10755 sobre GNOME, Hibernate ORM, Apache Geronimo, Thunderbird y componentes de Apache OpenOffice. Véase el [registro 2090](cambios-lote-2090.json). Queda pendiente el cotejo con la academia.
+
+**10.750 con revisión registrada**, incluidas 150 pendientes, y **1.373 sin revisar**.
