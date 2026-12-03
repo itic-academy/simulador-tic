@@ -24883,3 +24883,9 @@ Revisión de 10551–10555 sobre la Ley 34/2002, IEEE 802.11b, entidades, organi
 Revisión de 10556–10560 sobre sectores de la UIT, cadena de valor ITIL, SDA 26/2021, software libre y protección de datos desde el diseño. Véase el [registro 2051](cambios-lote-2051.json). Queda pendiente el cotejo con la academia.
 
 **10.555 con revisión registrada**, incluidas 150 pendientes, y **1.568 sin revisar**.
+
+## Lote 2052 — 3 de diciembre de 2026
+
+Revisión de 10561–10565 sobre WCAG 2.1, protección antirrepetición en IPsec, normalización de TCP, INSPIRE y capas de iOS 16. Véase el [registro 2052](cambios-lote-2052.json). Queda pendiente el cotejo con la academia.
+
+**10.560 con revisión registrada**, incluidas 150 pendientes, y **1.563 sin revisar**.
