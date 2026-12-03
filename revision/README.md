@@ -24781,3 +24781,9 @@ Revisión de 10466–10470 sobre repositorios de contenedores, comunicación dig
 Revisión de 10471–10475 sobre PKCS #12, bases documentales, RSA, modos de cifrado y Creative Commons. Véase el [registro 2034](cambios-lote-2034.json). Queda pendiente el cotejo con la academia.
 
 **10.470 con revisión registrada**, incluidas 150 pendientes, y **1.653 sin revisar**.
+
+## Lote 2035 — 3 de diciembre de 2026
+
+Revisión de 10476–10480 sobre MyBatis, puntos de salvaguarda SQL, geoparsing, cintas LTO y celdas de cubos OLAP. Véase el [registro 2035](cambios-lote-2035.json). Queda pendiente el cotejo con la academia.
+
+**10.475 con revisión registrada**, incluidas 150 pendientes, y **1.648 sin revisar**.
