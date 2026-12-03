@@ -25015,3 +25015,9 @@ Revisión de 10661–10665 sobre reutilización de aplicaciones, duración de de
 Revisión de 10666–10670 sobre mesas de contratación, perfección de contratos, CMIS, intermediación de datos y PoE+. Véase el [registro 2073](cambios-lote-2073.json). Queda pendiente el cotejo con la academia.
 
 **10.665 con revisión registrada**, incluidas 150 pendientes, y **1.458 sin revisar**.
+
+## Lote 2074 — 3 de diciembre de 2026
+
+Revisión de 10671–10675 sobre Jakarta Persistence, capas SIG, POP3 con TLS implícito, iframe y SGML. Véase el [registro 2074](cambios-lote-2074.json). Queda pendiente el cotejo con la academia.
+
+**10.670 con revisión registrada**, incluidas 150 pendientes, y **1.453 sin revisar**.
