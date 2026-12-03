@@ -25201,3 +25201,9 @@ Revisión de 10816–10820 sobre iniciativa autonómica, excedencia por violenci
 Revisión de 10821–10825 sobre Maven, ORVE, agregación UML, procesos del ciclo de vida del software e inicio de sesión único. Véase el [registro 2104](cambios-lote-2104.json). Queda pendiente el cotejo con la academia.
 
 **10.820 con revisión registrada**, incluidas 150 pendientes, y **1.303 sin revisar**.
+
+## Lote 2105 — 3 de diciembre de 2026
+
+Revisión de 10826–10830 sobre TAW, calidad del producto, multifirma, Jakarta Servlet y herramientas CASE. Véase el [registro 2105](cambios-lote-2105.json). Queda pendiente el cotejo con la academia.
+
+**10.825 con revisión registrada**, incluidas 150 pendientes, y **1.298 sin revisar**.
