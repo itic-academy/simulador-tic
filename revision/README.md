@@ -24529,3 +24529,9 @@ Revisión de 10256–10260 sobre DAFO, productos del PSI, decisiones de viabilid
 Revisión de 10261–10265 sobre financiación autonómica, gobernanza europea, WRAN, composición UML y escala ACR. Véase el [registro 1992](cambios-lote-1992.json). Queda pendiente el cotejo con la academia.
 
 **10.260 con revisión registrada**, incluidas 150 pendientes, y **1.863 sin revisar**.
+
+## Lote 1993 — 3 de diciembre de 2026
+
+Revisión de 10266–10270 sobre distribución de CRL, acceso radio UMTS, versiones derivadas de software, registro de tratamientos y SSO. Véase el [registro 1993](cambios-lote-1993.json). Queda pendiente el cotejo con la academia.
+
+**10.265 con revisión registrada**, incluidas 150 pendientes, y **1.858 sin revisar**.
