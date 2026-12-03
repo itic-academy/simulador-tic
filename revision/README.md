@@ -25159,3 +25159,9 @@ Revisión de 10781–10785 sobre costes de calidad, gestión de incidencias ITIL
 Revisión de 10786–10790 sobre ISO 9004, EFQM 2013, contratación de emergencia y Fondo de Compensación. Véase el [registro 2097](cambios-lote-2097.json). Queda pendiente el cotejo con la academia.
 
 **10.785 con revisión registrada**, incluidas 150 pendientes, y **1.338 sin revisar**.
+
+## Lote 2098 — 3 de diciembre de 2026
+
+Revisión de 10791–10795 sobre política de firma, sedes electrónicas, contratación en AÚNA, identidad de abonado y memorias RAM. Véase el [registro 2098](cambios-lote-2098.json). Queda pendiente el cotejo con la academia.
+
+**10.790 con revisión registrada**, incluidas 150 pendientes, y **1.333 sin revisar**.
