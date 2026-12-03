@@ -24439,3 +24439,9 @@ Revisión de 10181–10185 sobre modernización de interfaces, holgura de proyec
 Revisión de 10186–10190 sobre rendimiento, SNMPv3, metadatos de documento y expediente y Jini. Véase el [registro 1977](cambios-lote-1977.json). Queda pendiente el cotejo con la academia.
 
 **10.185 con revisión registrada**, incluidas 150 pendientes, y **1.938 sin revisar**.
+
+## Lote 1978 — 3 de diciembre de 2026
+
+Revisión de 10191–10195 sobre HMAC, agrupación no supervisada, SIR, formato PAM y valores del Manifiesto Ágil. Véase el [registro 1978](cambios-lote-1978.json). Queda pendiente el cotejo con la academia.
+
+**10.190 con revisión registrada**, incluidas 150 pendientes, y **1.933 sin revisar**.
