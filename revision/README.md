@@ -25219,3 +25219,9 @@ Revisión de 10831–10835 sobre semáforos, autenticación, gestión documental
 Revisión de 10836–10840 sobre SFTP, ODBC, servicios TIC compartidos, ECMAScript 2015 y diagramas de secuencia UML. Véase el [registro 2107](cambios-lote-2107.json). Queda pendiente el cotejo con la academia.
 
 **10.835 con revisión registrada**, incluidas 150 pendientes, y **1.288 sin revisar**.
+
+## Lote 2108 — 3 de diciembre de 2026
+
+Revisión de 10841–10845 sobre Seguridad Social, interoperabilidad europea, medios propios, personal directivo y acción de cesación. Véase el [registro 2108](cambios-lote-2108.json). Queda pendiente el cotejo con la academia.
+
+**10.840 con revisión registrada**, incluidas 150 pendientes, y **1.283 sin revisar**.
