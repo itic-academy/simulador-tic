@@ -24757,3 +24757,9 @@ Revisión de 10446–10450 sobre mantenimiento de software, resolución en prime
 Revisión de 10451–10455 sobre España Digital 2025, hardware, traducción de direcciones, JAXR y DSA. Véase el [registro 2030](cambios-lote-2030.json). Queda pendiente el cotejo con la academia.
 
 **10.450 con revisión registrada**, incluidas 150 pendientes, y **1.673 sin revisar**.
+
+## Lote 2031 — 3 de diciembre de 2026
+
+Revisión de 10456–10460 sobre el Proceso Unificado, cohesión, patrones, ROI en MÉTRICA e ITIL 4. Véase el [registro 2031](cambios-lote-2031.json). Queda pendiente el cotejo con la academia.
+
+**10.455 con revisión registrada**, incluidas 150 pendientes, y **1.668 sin revisar**.
