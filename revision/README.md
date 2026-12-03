@@ -24457,3 +24457,9 @@ Revisión de 10196–10200 sobre EFQM, Senado, Tribunal Constitucional, cesión 
 Revisión de 10201–10205 sobre encomiendas, publicidad electrónica, mesas de contratación, software a medida y VAN. Véase el [registro 1980](cambios-lote-1980.json). Queda pendiente el cotejo con la academia.
 
 **10.200 con revisión registrada**, incluidas 150 pendientes, y **1.923 sin revisar**.
+
+## Lote 1981 — 3 de diciembre de 2026
+
+Revisión de 10206–10210 sobre WCAG, política de firma y sello, intermediación de datos, España Digital 2025 y segmentación de instrucciones. Véase el [registro 1981](cambios-lote-1981.json). Queda pendiente el cotejo con la academia.
+
+**10.205 con revisión registrada**, incluidas 150 pendientes, y **1.918 sin revisar**.
