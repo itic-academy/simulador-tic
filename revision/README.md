@@ -24685,3 +24685,9 @@ Revisión de 10386–10390 sobre solicitudes administrativas, digitalización de
 Revisión de 10391–10395 sobre RACI, RTCP, PROMETHEE I, los límites constitucionales al uso de la informática y el plan europeo de administración electrónica 2016–2020. Véase el [registro 2018](cambios-lote-2018.json). Queda pendiente el cotejo con la academia.
 
 **10.390 con revisión registrada**, incluidas 150 pendientes, y **1.733 sin revisar**.
+
+## Lote 2019 — 3 de diciembre de 2026
+
+Revisión de 10396–10400 sobre cohesión, control financiero permanente, refinamiento en Scrum, reuniones del Gobierno y servicios transversales. Véase el [registro 2019](cambios-lote-2019.json). Queda pendiente el cotejo con la academia.
+
+**10.395 con revisión registrada**, incluidas 150 pendientes, y **1.728 sin revisar**.
