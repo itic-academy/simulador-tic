@@ -24709,3 +24709,9 @@ Revisión de 10406–10410 sobre servicios compartidos, garantías constituciona
 Revisión de 10411–10415 sobre incompatibilidad parlamentaria, metadatos, Estatutos de Autonomía, garantía provisional y teletrabajo. Véase el [registro 2022](cambios-lote-2022.json). Queda pendiente el cotejo con la academia.
 
 **10.410 con revisión registrada**, incluidas 150 pendientes, y **1.713 sin revisar**.
+
+## Lote 2023 — 3 de diciembre de 2026
+
+Revisión de 10416–10420 sobre notificación de medidas urgentes, contratación de software, miembros de ISO, WSDL y aserciones SQL. Véase el [registro 2023](cambios-lote-2023.json). Queda pendiente el cotejo con la academia.
+
+**10.415 con revisión registrada**, incluidas 150 pendientes, y **1.708 sin revisar**.
