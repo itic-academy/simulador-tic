@@ -24583,3 +24583,9 @@ Revisión de 10301–10305 sobre puentes Ethernet, X.500, transporte TCP, ETL y 
 Revisión de 10306–10310 sobre consultas de medios, WCDMA, diseño de clases, TLS y selección multicriterio. Véase el [registro 2001](cambios-lote-2001.json). Queda pendiente el cotejo con la academia.
 
 **10.305 con revisión registrada**, incluidas 150 pendientes, y **1.818 sin revisar**.
+
+## Lote 2002 — 3 de diciembre de 2026
+
+Revisión de 10311–10315 sobre prototipado, multas en servicios de confianza, colas, control de cambios y filtrado en una VLAN. Véase el [registro 2002](cambios-lote-2002.json). Queda pendiente el cotejo con la academia.
+
+**10.310 con revisión registrada**, incluidas 150 pendientes, y **1.813 sin revisar**.
