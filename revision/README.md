@@ -25093,3 +25093,9 @@ Revisión de 10726–10730 sobre XPDL, líneas base, Modelo EFQM 2025, SD-WAN e 
 Revisión de 10731–10735 sobre EUI-64 modificado, proxy de salida, HSDPA, sincronización RTP y software libre. Véase el [registro 2086](cambios-lote-2086.json). Queda pendiente el cotejo con la academia.
 
 **10.730 con revisión registrada**, incluidas 150 pendientes, y **1.393 sin revisar**.
+
+## Lote 2087 — 3 de diciembre de 2026
+
+Revisión de 10736–10740 sobre licencia del núcleo Linux, eMule, libertades del software, BSD y GNU FDL. Véase el [registro 2087](cambios-lote-2087.json). Queda pendiente el cotejo con la academia.
+
+**10.735 con revisión registrada**, incluidas 150 pendientes, y **1.388 sin revisar**.
