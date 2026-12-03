@@ -24721,3 +24721,9 @@ Revisión de 10416–10420 sobre notificación de medidas urgentes, contratació
 Revisión de 10421–10425 sobre Spring MVC, JAX-WS, Scratch, HTML y ofertas iniciales de criptoactivos. Véase el [registro 2024](cambios-lote-2024.json). Queda pendiente el cotejo con la academia.
 
 **10.420 con revisión registrada**, incluidas 150 pendientes, y **1.703 sin revisar**.
+
+## Lote 2025 — 3 de diciembre de 2026
+
+Revisión de 10426–10430 sobre el modelo en espiral, el Sprint Backlog, UML, el modelo entidad/relación y las entidades externas en DFD. Véase el [registro 2025](cambios-lote-2025.json). Queda pendiente el cotejo con la academia.
+
+**10.425 con revisión registrada**, incluidas 150 pendientes, y **1.698 sin revisar**.
