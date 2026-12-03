@@ -24907,3 +24907,9 @@ Revisión de 10571–10575 sobre FDDI, prevención de amplificación por difusi�
 Revisión de 10576–10580 sobre conectividad en España Digital 2026, Eclipse BIRT, GPRS, elicitación de requisitos y Estatutos de Autonomía. Véase el [registro 2055](cambios-lote-2055.json). Queda pendiente el cotejo con la academia.
 
 **10.575 con revisión registrada**, incluidas 150 pendientes, y **1.548 sin revisar**.
+
+## Lote 2056 — 3 de diciembre de 2026
+
+Revisión de 10581–10585 sobre representación ordinaria del Estado, Tribunal Supremo, censura en la CEE, recursos administrativos y contenido de los convenios. Véase el [registro 2056](cambios-lote-2056.json). Queda pendiente el cotejo con la academia.
+
+**10.580 con revisión registrada**, incluidas 150 pendientes, y **1.543 sin revisar**.
