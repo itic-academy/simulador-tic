@@ -25243,3 +25243,9 @@ Revisión de 10851–10855 sobre SIR, flujo editorial de Drupal, Material Design
 Revisión de 10856–10860 sobre TESTA, Quicksort, restricciones en Protégé, Camellia y RACF. Véase el [registro 2111](cambios-lote-2111.json). Queda pendiente el cotejo con la academia.
 
 **10.855 con revisión registrada**, incluidas 150 pendientes, y **1.268 sin revisar**.
+
+## Lote 2112 — 4 de diciembre de 2026
+
+Revisión de 10861–10865 sobre licencias de software en contratación pública, portabilidad de Java, detección de colisiones, demonios Unix y BitLocker. Véase el [registro 2112](cambios-lote-2112.json). Queda pendiente el cotejo con la academia.
+
+**10.860 con revisión registrada**, incluidas 150 pendientes, y **1.263 sin revisar**.
