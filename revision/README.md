@@ -24745,3 +24745,9 @@ Revisión de 10436–10440 sobre OSI, IEEE 802.1X, gestión de contraseñas y co
 Revisión de 10441–10445 sobre H.323, relaciones de confianza en AD DS, organización territorial, competencias autonómicas y altos cargos. Véase el [registro 2028](cambios-lote-2028.json). Queda pendiente el cotejo con la academia.
 
 **10.440 con revisión registrada**, incluidas 150 pendientes, y **1.683 sin revisar**.
+
+## Lote 2029 — 3 de diciembre de 2026
+
+Revisión de 10446–10450 sobre mantenimiento de software, resolución en primera llamada, acuerdos de nivel de servicio, pliegos y bloqueo geográfico. Véase el [registro 2029](cambios-lote-2029.json). Queda pendiente el cotejo con la academia.
+
+**10.445 con revisión registrada**, incluidas 150 pendientes, y **1.678 sin revisar**.
