@@ -24649,3 +24649,9 @@ Revisión de 10356–10360 sobre CLR, JAXP, Mono, georreferenciación y cubos OL
 Revisión de 10361–10365 sobre esquemas en copo de nieve, el modelo en espiral, la lluvia de ideas, UML e ISO/IEC 20000-1. Véase el [registro 2012](cambios-lote-2012.json). Queda pendiente el cotejo con la academia.
 
 **10.360 con revisión registrada**, incluidas 150 pendientes, y **1.763 sin revisar**.
+
+## Lote 2013 — 3 de diciembre de 2026
+
+Revisión de 10366–10370 sobre IP y OSI, VDSL2, canales Wi‑Fi 6, HLS y agentes de monitorización. Véase el [registro 2013](cambios-lote-2013.json). Queda pendiente el cotejo con la academia.
+
+**10.365 con revisión registrada**, incluidas 150 pendientes, y **1.758 sin revisar**.
