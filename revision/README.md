@@ -24835,3 +24835,9 @@ Revisión de 10511–10515 sobre X.500, gobierno de las TIC, entregas y desplieg
 Revisión de 10516–10520 sobre el sistema de valor, los principios guía, el catálogo y la gestión de incidencias y problemas en ITIL. Véase el [registro 2043](cambios-lote-2043.json). Queda pendiente el cotejo con la academia.
 
 **10.515 con revisión registrada**, incluidas 150 pendientes, y **1.608 sin revisar**.
+
+## Lote 2044 — 3 de diciembre de 2026
+
+Revisión de 10521–10525 sobre RACI, continuidad en COBIT 5 y transición, reutilización y autorización de cambios en ITIL. Véase el [registro 2044](cambios-lote-2044.json). Queda pendiente el cotejo con la academia.
+
+**10.520 con revisión registrada**, incluidas 150 pendientes, y **1.603 sin revisar**.
