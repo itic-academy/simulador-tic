@@ -24943,3 +24943,9 @@ Revisión de 10601–10605 sobre DFD, despliegue continuo, OSPFv2, capa de prese
 Revisión de 10606–10610 sobre PLC, banda de TDT, DOCSIS, informes DMARC y CSIRT de referencia. Véase el [registro 2061](cambios-lote-2061.json). Queda pendiente el cotejo con la academia.
 
 **10.605 con revisión registrada**, incluidas 150 pendientes, y **1.518 sin revisar**.
+
+## Lote 2062 — 3 de diciembre de 2026
+
+Revisión de 10611–10615 sobre escritorios virtuales, derechos de autor de los programas y declaración de aplicaciones de fuentes abiertas. Véase el [registro 2062](cambios-lote-2062.json). Queda pendiente el cotejo con la academia.
+
+**10.610 con revisión registrada**, incluidas 150 pendientes, y **1.513 sin revisar**.
