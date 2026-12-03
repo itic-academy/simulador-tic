@@ -24961,3 +24961,9 @@ Revisión de 10616–10620 sobre FairPlay Streaming, PlayReady, protección del 
 Revisión de 10621–10625 sobre inscripción, titularidad laboral, cómputo, alcance y duración de los derechos de autor de los programas. Véase el [registro 2064](cambios-lote-2064.json). Queda pendiente el cotejo con la academia.
 
 **10.620 con revisión registrada**, incluidas 150 pendientes, y **1.503 sin revisar**.
+
+## Lote 2065 — 3 de diciembre de 2026
+
+Revisión de 10626–10630 sobre obra compuesta, distribución pública de programas, derechos de propiedad intelectual, MPEG-21 REL y protección de manuales. Véase el [registro 2065](cambios-lote-2065.json). Queda pendiente el cotejo con la academia.
+
+**10.625 con revisión registrada**, incluidas 150 pendientes, y **1.498 sin revisar**.
