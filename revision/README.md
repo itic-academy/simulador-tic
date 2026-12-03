@@ -24691,3 +24691,9 @@ Revisión de 10391–10395 sobre RACI, RTCP, PROMETHEE I, los límites constituc
 Revisión de 10396–10400 sobre cohesión, control financiero permanente, refinamiento en Scrum, reuniones del Gobierno y servicios transversales. Véase el [registro 2019](cambios-lote-2019.json). Queda pendiente el cotejo con la academia.
 
 **10.395 con revisión registrada**, incluidas 150 pendientes, y **1.728 sin revisar**.
+
+## Lote 2020 — 3 de diciembre de 2026
+
+Revisión de 10401–10405 sobre VAN y TIR, verificación de clases Java, sellos electrónicos, DESI 2022 y adhesión a Cl@ve. Véase el [registro 2020](cambios-lote-2020.json). Queda pendiente el cotejo con la academia.
+
+**10.400 con revisión registrada**, incluidas 150 pendientes, y **1.723 sin revisar**.
