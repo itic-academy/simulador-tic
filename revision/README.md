@@ -24445,3 +24445,9 @@ Revisión de 10186–10190 sobre rendimiento, SNMPv3, metadatos de documento y e
 Revisión de 10191–10195 sobre HMAC, agrupación no supervisada, SIR, formato PAM y valores del Manifiesto Ágil. Véase el [registro 1978](cambios-lote-1978.json). Queda pendiente el cotejo con la academia.
 
 **10.190 con revisión registrada**, incluidas 150 pendientes, y **1.933 sin revisar**.
+
+## Lote 1979 — 3 de diciembre de 2026
+
+Revisión de 10196–10200 sobre EFQM, Senado, Tribunal Constitucional, cesión ilegal y programas presupuestarios. Véase el [registro 1979](cambios-lote-1979.json). Queda pendiente el cotejo con la academia.
+
+**10.195 con revisión registrada**, incluidas 150 pendientes, y **1.928 sin revisar**.
