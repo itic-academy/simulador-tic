@@ -25051,3 +25051,9 @@ Revisión de 10691–10695 sobre ciclo presupuestario, responsabilidad por el fu
 Revisión de 10696–10700 sobre convenios, reforma estatutaria, clases de tributos, dirección por objetivos y fuentes del ordenamiento. Véase el [registro 2079](cambios-lote-2079.json). Queda pendiente el cotejo con la academia.
 
 **10.695 con revisión registrada**, incluidas 150 pendientes, y **1.428 sin revisar**.
+
+## Lote 2080 — 3 de diciembre de 2026
+
+Revisión de 10701–10705 sobre capacidad de los menores, lesividad, reposición de la garantía, representación y título II de la Constitución. Véase el [registro 2080](cambios-lote-2080.json). Queda pendiente el cotejo con la academia.
+
+**10.700 con revisión registrada**, incluidas 150 pendientes, y **1.423 sin revisar**.
