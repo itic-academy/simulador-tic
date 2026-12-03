@@ -24505,3 +24505,9 @@ Revisión de 10236–10240 sobre estrategia, DAFO, Eclipse y la finalidad de los
 Revisión de 10241–10245 sobre viabilidad, DAFO, asignación de recursos, factores críticos de éxito y planificación de proyectos. Véase el [registro 1988](cambios-lote-1988.json). Queda pendiente el cotejo con la academia.
 
 **10.240 con revisión registrada**, incluidas 150 pendientes, y **1.883 sin revisar**.
+
+## Lote 1989 — 3 de diciembre de 2026
+
+Revisión de 10246–10250 sobre planificación estratégica, dotación de recursos, debilidades del DAFO y el Plan de Sistemas de Información. Véase el [registro 1989](cambios-lote-1989.json). Queda pendiente el cotejo con la academia.
+
+**10.245 con revisión registrada**, incluidas 150 pendientes, y **1.878 sin revisar**.
