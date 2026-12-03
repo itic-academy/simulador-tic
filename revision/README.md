@@ -24949,3 +24949,9 @@ Revisión de 10606–10610 sobre PLC, banda de TDT, DOCSIS, informes DMARC y CSI
 Revisión de 10611–10615 sobre escritorios virtuales, derechos de autor de los programas y declaración de aplicaciones de fuentes abiertas. Véase el [registro 2062](cambios-lote-2062.json). Queda pendiente el cotejo con la academia.
 
 **10.610 con revisión registrada**, incluidas 150 pendientes, y **1.513 sin revisar**.
+
+## Lote 2063 — 3 de diciembre de 2026
+
+Revisión de 10616–10620 sobre FairPlay Streaming, PlayReady, protección del código objeto, copias de seguridad y DRM. Véase el [registro 2063](cambios-lote-2063.json). Queda pendiente el cotejo con la academia.
+
+**10.615 con revisión registrada**, incluidas 150 pendientes, y **1.508 sin revisar**.
