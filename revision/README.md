@@ -25099,3 +25099,9 @@ Revisión de 10731–10735 sobre EUI-64 modificado, proxy de salida, HSDPA, sinc
 Revisión de 10736–10740 sobre licencia del núcleo Linux, eMule, libertades del software, BSD y GNU FDL. Véase el [registro 2087](cambios-lote-2087.json). Queda pendiente el cotejo con la academia.
 
 **10.735 con revisión registrada**, incluidas 150 pendientes, y **1.388 sin revisar**.
+
+## Lote 2088 — 3 de diciembre de 2026
+
+Revisión de 10741–10745 sobre Xen, Mono, copyleft, el modelo bazar y la GNU GPL v2. Véase el [registro 2088](cambios-lote-2088.json). Queda pendiente el cotejo con la academia.
+
+**10.740 con revisión registrada**, incluidas 150 pendientes, y **1.383 sin revisar**.
