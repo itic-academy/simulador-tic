@@ -24769,3 +24769,9 @@ Revisión de 10456–10460 sobre el Proceso Unificado, cohesión, patrones, ROI 
 Revisión de 10461–10465 sobre ITIL 4, BGP, HDLC, EuroDOCSIS y WS-Security. Véase el [registro 2032](cambios-lote-2032.json). Queda pendiente el cotejo con la academia.
 
 **10.460 con revisión registrada**, incluidas 150 pendientes, y **1.663 sin revisar**.
+
+## Lote 2033 — 3 de diciembre de 2026
+
+Revisión de 10466–10470 sobre repositorios de contenedores, comunicación digital institucional, SQL, planificación de consultas y Fibre Channel. Véase el [registro 2033](cambios-lote-2033.json). Queda pendiente el cotejo con la academia.
+
+**10.465 con revisión registrada**, incluidas 150 pendientes, y **1.658 sin revisar**.
