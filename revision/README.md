@@ -24601,3 +24601,9 @@ Revisión de 10316–10320 sobre políticas de firma, contratos WCF, escenarios 
 Revisión de 10321–10325 sobre el CGPJ, el municipio, los principios de la Administración, la condición de interesado y los contratos menores. Véase el [registro 2004](cambios-lote-2004.json). Queda pendiente el cotejo con la academia.
 
 **10.320 con revisión registrada**, incluidas 150 pendientes, y **1.803 sin revisar**.
+
+## Lote 2005 — 3 de diciembre de 2026
+
+Revisión de 10326–10330 sobre renuncia del personal funcionario, independencia del delegado de protección de datos, accesibilidad de intranets, sincronización horaria y ADO.NET. Véase el [registro 2005](cambios-lote-2005.json). Queda pendiente el cotejo con la academia.
+
+**10.325 con revisión registrada**, incluidas 150 pendientes, y **1.798 sin revisar**.
