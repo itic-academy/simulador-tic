@@ -24511,3 +24511,9 @@ Revisión de 10241–10245 sobre viabilidad, DAFO, asignación de recursos, fact
 Revisión de 10246–10250 sobre planificación estratégica, dotación de recursos, debilidades del DAFO y el Plan de Sistemas de Información. Véase el [registro 1989](cambios-lote-1989.json). Queda pendiente el cotejo con la academia.
 
 **10.245 con revisión registrada**, incluidas 150 pendientes, y **1.878 sin revisar**.
+
+## Lote 1990 — 3 de diciembre de 2026
+
+Revisión de 10251–10255 sobre requisitos del PSI, ciclo de vida del software, alineamiento estratégico, seguimiento de costes y finalidad del PSI. Véase el [registro 1990](cambios-lote-1990.json). Queda pendiente el cotejo con la academia.
+
+**10.250 con revisión registrada**, incluidas 150 pendientes, y **1.873 sin revisar**.
