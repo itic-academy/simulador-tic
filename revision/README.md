@@ -24997,3 +24997,9 @@ Revisión de 10646–10650 sobre ODRL, obras en colaboración, protección de so
 Revisión de 10651–10655 sobre agotamiento del derecho de distribución, derechos morales, duración, GNU GPL y BSA. Véase el [registro 2070](cambios-lote-2070.json). Queda pendiente el cotejo con la academia.
 
 **10.650 con revisión registrada**, incluidas 150 pendientes, y **1.473 sin revisar**.
+
+## Lote 2071 — 3 de diciembre de 2026
+
+Revisión de 10656–10660 sobre inscripción, cómputo del plazo, transformación, depósito de código fuente e infracción de derechos. Véase el [registro 2071](cambios-lote-2071.json). Queda pendiente el cotejo con la academia.
+
+**10.655 con revisión registrada**, incluidas 150 pendientes, y **1.468 sin revisar**.
