@@ -529815,21 +529815,42 @@
       "id": 10566,
       "bloque": 0,
       "tema": 0,
-      "texto": "Señale la afirmación INCORRECTA con respecto a las funciones hash:",
+      "texto": "¿En qué consiste la resistencia a colisiones de una función hash criptográfica?",
       "opciones": [
-        "El algoritmo SHA-1 produce una salida resumen de 160 bits",
-        "Las funciones hash son usadas, principalmente, para resolver el problema de la confidencialidad de los mensajes",
-        "Resistencia a la preimagen significa que dada cualquier imagen y, es computacionalmente imposible encontrar un mensaje x tal que h(x)=y",
-        "Resistencia a colisión significa que es computacionalmente imposible encontrar dos diferentes mensajes x, x’ tal que h(x)=h(x’)"
+        "En impedir que dos entradas tengan la misma longitud.",
+        "En que sea computacionalmente inviable encontrar dos entradas distintas con el mismo resumen.",
+        "En que sea computacionalmente inviable recuperar una entrada que produzca un resumen fijado de antemano.",
+        "En ocultar el contenido mediante una clave secreta."
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "En una colisión se pueden elegir ambas entradas. Si el resumen objetivo está fijado de antemano, la propiedad que se evalúa es la resistencia a la preimagen.",
+      "clasificacion": {
+        "A1": [],
+        "A2": [
+          "A2-IV-12"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-03",
+        "fuentes": [
+          {
+            "url": "https://csrc.nist.gov/Projects/Hash-Functions",
+            "referencia": "NIST, Security Strengths of Approved Hash Functions"
+          }
+        ],
+        "observaciones": "En una colisión se pueden elegir ambas entradas. Si el resumen objetivo está fijado de antemano, la propiedad que se evalúa es la resistencia a la preimagen."
+      }
     },
     {
       "id": 10567,
       "bloque": 0,
       "tema": 0,
-      "texto": "La adopción de métodos formales de especificación de requisitos:",
+      "texto": "¿Qué práctica recomienda Lamport para documentar una especificación formal en TLA+?",
       "opciones": [
         "Permite reducir el coste de desarrollo desde el inicio de su adopción en la organización.",
         "No debe combinarse con los métodos convencionales de desarrollo.",
@@ -529837,7 +529858,28 @@
         "Supone una garantía de corrección del sistema final."
       ],
       "respuesta_correcta": 2,
-      "comentarios": ""
+      "comentarios": "La explicación en lenguaje natural puede incluirse como comentarios o en un documento adjunto. Sirve para exponer la intención y los supuestos de la especificación.",
+      "clasificacion": {
+        "A1": [],
+        "A2": [
+          "A2-III-3"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-03",
+        "fuentes": [
+          {
+            "url": "https://lamport.azurewebsites.net/tla/book-02-02-28.pdf#page=48",
+            "referencia": "Leslie Lamport, Specifying Systems, explicaciones en prosa"
+          }
+        ],
+        "observaciones": "La explicación en lenguaje natural puede incluirse como comentarios o en un documento adjunto. Sirve para exponer la intención y los supuestos de la especificación."
+      }
     },
     {
       "id": 10568,
@@ -529851,35 +529893,100 @@
         "Los costes software y hardware del servicio."
       ],
       "respuesta_correcta": 2,
-      "comentarios": ""
+      "comentarios": "El consumidor distingue los costes que deja de asumir gracias al servicio y los nuevos costes que le supone utilizarlo, como el precio y la formación.",
+      "clasificacion": {
+        "A1": [
+          "A1-106"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "vigente",
+        "fecha": "2026-12-03",
+        "fuentes": [
+          {
+            "url": "https://www.abim.go.ug/sites/files/%28ITIL%29%20Axelos%20-%20ITIL%20Foundation%204%20edition-Axelos%20%282019%29%5B1%5D.pdf",
+            "referencia": "AXELOS, ITIL 4 Foundation, §2.5.2"
+          }
+        ],
+        "observaciones": "El consumidor distingue los costes que deja de asumir gracias al servicio y los nuevos costes que le supone utilizarlo, como el precio y la formación."
+      }
     },
     {
       "id": 10569,
       "bloque": 0,
       "tema": 0,
-      "texto": "¿Cuál de las siguientes opciones contribuye mejor a un plan de continuidad de negocio eficaz?",
+      "texto": "¿Qué actividad permite observar directamente cómo se coordinarían los equipos al activar un plan de continuidad?",
       "opciones": [
         "La documentación se distribuye a todas las partes interesadas",
-        "La planificación involucra a todos los departamentos de usuarios",
+        "Realizar un ejercicio de continuidad con los equipos que tienen funciones asignadas.",
         "El plan se ha aprobado por la alta dirección",
         "El plan se ha auditado por un auditor externo"
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "Un ejercicio permite observar la ejecución de funciones y detectar carencias de coordinación, formación o recursos que sirven para mejorar el plan.",
+      "clasificacion": {
+        "A1": [
+          "A1-128"
+        ],
+        "A2": [
+          "A2-IV-6"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-03",
+        "fuentes": [
+          {
+            "url": "https://www.iso.org/standard/50294.html",
+            "referencia": "ISO 22398:2013, Guidelines for exercises"
+          }
+        ],
+        "observaciones": "Un ejercicio permite observar la ejecución de funciones y detectar carencias de coordinación, formación o recursos que sirven para mejorar el plan."
+      }
     },
     {
       "id": 10570,
       "bloque": 0,
       "tema": 0,
-      "texto": "Señale cuál de las siguientes funciones NO corresponde a las Comisiones Ministeriales de Administración Digital (CMAD), de acuerdo a lo que establece el Real Decreto 806/2014, de 19 de septiembre, sobre organización e instrumentos operativos de las tecnologías de la información y las comunicaciones en la Administración General del Estado y sus Organismos Públicos:",
+      "texto": "¿Qué cometido atribuye el artículo 5 del Real Decreto 1125/2024 a las Comisiones Ministeriales de Administración Digital?",
       "opciones": [
-        "Actuar como órgano de relación entre los departamentos ministeriales y sus organismos adscritos y la Dirección de Tecnologías de la Información y las Comunicaciones (DTIC), para asegurar la coordinación con los criterios y políticas definidas por ésta.",
-        "Impulsar la colaboración y cooperación con las comunidades autónomas y las entidades locales para la puesta en marcha de servicios interadministrativos integrados y la compartición de infraestructuras técnicas y los servicios comunes que permitan la racionalización de los recursos TIC.",
-        "Impulsar, ejecutar y supervisar, en el ámbito del departamento, el cumplimiento de las directrices y el seguimiento de las pautas de actuación recogidas en la Estrategia TIC de la Administración General del Estado y sus Organismos Públicos.",
-        "Impulsar la digitalización de los servicios y procedimientos del departamento con el fin de homogeneizarlos, simplificarlos, mejorar su calidad y facilidad de uso, así como las prestaciones ofrecidas a los ciudadanos y empresas, optimizando la utilización de los recursos TIC disponibles."
+        "Ejercer como órgano de gobierno digital de las comunidades autónomas.",
+        "Estudiar, planificar y priorizar las necesidades funcionales del ministerio en materia de administración digital.",
+        "Aprobar leyes sobre administración electrónica.",
+        "Resolver recursos contencioso-administrativos."
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "La CMAD impulsa la administración digital y coordina las actuaciones en su departamento. El Real Decreto 1125/2024 derogó el Real Decreto 806/2014.",
+      "clasificacion": {
+        "A1": [
+          "A1-30"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-03",
+        "fuentes": [
+          {
+            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-22935#a5",
+            "referencia": "BOE, Real Decreto 1125/2024, artículo 5 y disposición derogatoria única"
+          }
+        ],
+        "observaciones": "La CMAD impulsa la administración digital y coordina las actuaciones en su departamento. El Real Decreto 1125/2024 derogó el Real Decreto 806/2014."
+      }
     },
     {
       "id": 10571,

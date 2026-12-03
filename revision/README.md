@@ -24889,3 +24889,9 @@ Revisión de 10556–10560 sobre sectores de la UIT, cadena de valor ITIL, SDA 2
 Revisión de 10561–10565 sobre WCAG 2.1, protección antirrepetición en IPsec, normalización de TCP, INSPIRE y capas de iOS 16. Véase el [registro 2052](cambios-lote-2052.json). Queda pendiente el cotejo con la academia.
 
 **10.560 con revisión registrada**, incluidas 150 pendientes, y **1.563 sin revisar**.
+
+## Lote 2053 — 3 de diciembre de 2026
+
+Revisión de 10566–10570 sobre funciones hash, especificación formal, costes del consumidor, ejercicios de continuidad y competencias de las CMAD. Véase el [registro 2053](cambios-lote-2053.json). Queda pendiente el cotejo con la academia.
+
+**10.565 con revisión registrada**, incluidas 150 pendientes, y **1.558 sin revisar**.
