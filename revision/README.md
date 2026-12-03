@@ -25177,3 +25177,9 @@ Revisión de 10796–10800 sobre Ethernet, diagramas de flujo de datos, heuríst
 Revisión de 10801–10805 sobre SMTP, diagramas de MÉTRICA v3, dimensiones de ITIL 4 y configuración de PHP. Véase el [registro 2100](cambios-lote-2100.json). Queda pendiente el cotejo con la academia.
 
 **10.800 con revisión registrada**, incluidas 150 pendientes, y **1.323 sin revisar**.
+
+## Lote 2101 — 3 de diciembre de 2026
+
+Revisión de 10806–10810 sobre presentación OSI, límites de FAT32 y NTFS, eco ICMP, CMTS y Planning Poker. Véase el [registro 2101](cambios-lote-2101.json). Queda pendiente el cotejo con la academia.
+
+**10.805 con revisión registrada**, incluidas 150 pendientes, y **1.318 sin revisar**.
