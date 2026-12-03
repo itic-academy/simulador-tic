@@ -24661,3 +24661,9 @@ Revisión de 10366–10370 sobre IP y OSI, VDSL2, canales Wi‑Fi 6, HLS y agent
 Revisión de 10371–10375 sobre la interfaz V.24, DOCSIS, bastionado de sistemas, folcsonomía y el título VI de la Constitución. Véase el [registro 2014](cambios-lote-2014.json). Queda pendiente el cotejo con la academia.
 
 **10.370 con revisión registrada**, incluidas 150 pendientes, y **1.753 sin revisar**.
+
+## Lote 2015 — 3 de diciembre de 2026
+
+Revisión de 10376–10380 sobre programas de calidad de la AGE, procesos en ITIL 2011, STORK, funciones del Consejo de la UE y elementos obsoletos de HTML. Véase el [registro 2015](cambios-lote-2015.json). Queda pendiente el cotejo con la academia.
+
+**10.375 con revisión registrada**, incluidas 150 pendientes, y **1.748 sin revisar**.
