@@ -25141,3 +25141,9 @@ Revisión de 10766–10770 sobre premios de calidad en la gestión pública, aut
 Revisión de 10771–10775 sobre ISO 9004, CMMI-DEV v1.3, factores de revisión de McCall, certificación ISO 9001 y el marco de calidad en la Administración General del Estado. Véase el [registro 2094](cambios-lote-2094.json). Queda pendiente el cotejo con la academia.
 
 **10.770 con revisión registrada**, incluidas 150 pendientes, y **1.353 sin revisar**.
+
+## Lote 2095 — 3 de diciembre de 2026
+
+Revisión de 10776–10780 sobre la fundación EFQM, los criterios y el ámbito del modelo, la autoevaluación en la Administración General del Estado y REDER. Véase el [registro 2095](cambios-lote-2095.json). Queda pendiente el cotejo con la academia.
+
+**10.775 con revisión registrada**, incluidas 150 pendientes, y **1.348 sin revisar**.
