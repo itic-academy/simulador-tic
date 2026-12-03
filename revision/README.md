@@ -25261,3 +25261,9 @@ Revisión de 10866–10870 sobre desarrollo basado en componentes, viabilidad en
 Revisión de 10871–10875 sobre UMTS, índices, representación ministerial, recurso extraordinario de revisión e información general en la LSSI. Véase el [registro 2114](cambios-lote-2114.json). Queda pendiente el cotejo con la academia.
 
 **10.870 con revisión registrada**, incluidas 150 pendientes, y **1.253 sin revisar**.
+
+## Lote 2115 — 4 de diciembre de 2026
+
+Revisión de 10876–10880 sobre DOCSIS 3.0, el aviso histórico de Blaster, H.320, lógica de Kleene y TLS 1.3. Véase el [registro 2115](cambios-lote-2115.json). Queda pendiente el cotejo con la academia.
+
+**10.875 con revisión registrada**, incluidas 150 pendientes, y **1.248 sin revisar**.
