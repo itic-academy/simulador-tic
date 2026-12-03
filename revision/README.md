@@ -24715,3 +24715,9 @@ Revisión de 10411–10415 sobre incompatibilidad parlamentaria, metadatos, Esta
 Revisión de 10416–10420 sobre notificación de medidas urgentes, contratación de software, miembros de ISO, WSDL y aserciones SQL. Véase el [registro 2023](cambios-lote-2023.json). Queda pendiente el cotejo con la academia.
 
 **10.415 con revisión registrada**, incluidas 150 pendientes, y **1.708 sin revisar**.
+
+## Lote 2024 — 3 de diciembre de 2026
+
+Revisión de 10421–10425 sobre Spring MVC, JAX-WS, Scratch, HTML y ofertas iniciales de criptoactivos. Véase el [registro 2024](cambios-lote-2024.json). Queda pendiente el cotejo con la academia.
+
+**10.420 con revisión registrada**, incluidas 150 pendientes, y **1.703 sin revisar**.
