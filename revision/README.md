@@ -25165,3 +25165,9 @@ Revisión de 10786–10790 sobre ISO 9004, EFQM 2013, contratación de emergenci
 Revisión de 10791–10795 sobre política de firma, sedes electrónicas, contratación en AÚNA, identidad de abonado y memorias RAM. Véase el [registro 2098](cambios-lote-2098.json). Queda pendiente el cotejo con la academia.
 
 **10.790 con revisión registrada**, incluidas 150 pendientes, y **1.333 sin revisar**.
+
+## Lote 2099 — 3 de diciembre de 2026
+
+Revisión de 10796–10800 sobre Ethernet, diagramas de flujo de datos, heurísticas de Nielsen, sesión OSI y paridad. Véase el [registro 2099](cambios-lote-2099.json). Queda pendiente el cotejo con la academia.
+
+**10.795 con revisión registrada**, incluidas 150 pendientes, y **1.328 sin revisar**.

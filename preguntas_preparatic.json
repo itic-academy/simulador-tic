@@ -538071,71 +538071,184 @@
       "id": 10796,
       "bloque": 0,
       "tema": 0,
-      "texto": "¿Cuáles son las técnicas de compartición utilizadas para compartir el recurso común (medio de transmisión o nodo central) en las LAN?",
+      "texto": "¿Qué método emplea Ethernet clásico cuando varias estaciones comparten un medio en semidúplex?",
       "opciones": [
-        "Acceso múltiple mediante detección de portadora con detección de colisiones (CSMA/CD)",
-        "Paso de testigo",
-        "Acceso múltiple mediante detección de portadora con detección de colisiones (CSMA/CD), o paso de testigo, según el tipo de red",
-        "Selección, contienda y reserva"
+        "CSMA/CA.",
+        "Paso de testigo.",
+        "CSMA/CD.",
+        "Reserva de intervalos de tiempo."
       ],
-      "respuesta_correcta": 3,
-      "comentarios": ""
+      "respuesta_correcta": 2,
+      "comentarios": "En Ethernet semidúplex compartido las estaciones detectan la portadora y, si coinciden transmisiones, gestionan la colisión y reintentan el envío tras una espera.",
+      "clasificacion": {
+        "A1": [
+          "A1-118"
+        ],
+        "A2": [
+          "A2-IV-8"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-03",
+        "fuentes": [
+          {
+            "url": "https://www.ieee802.org/3/efm/public/jan04/THIN_MAC/4Ad3_1CMP.pdf#page=6",
+            "referencia": "IEEE 802.3ah, borrador técnico, modos de operación MAC"
+          }
+        ],
+        "observaciones": "En Ethernet semidúplex compartido las estaciones detectan la portadora y, si coinciden transmisiones, gestionan la colisión y reintentan el envío tras una espera."
+      }
     },
     {
       "id": 10797,
       "bloque": 0,
       "tema": 0,
-      "texto": "Respecto a los diagramas de flujos de datos, señale la respuesta correcta:",
+      "texto": "Al descomponer un proceso de un diagrama de flujo de datos en un diagrama más detallado, ¿qué exige el balance entre niveles?",
       "opciones": [
-        "Proporcionan un mecanismo para el modelado funcional, no siendo necesario considerar el flujo de información.",
-        "Por sí solos, son una herramienta suficiente para describir los requisitos del software.",
-        "En los sucesivos niveles de detalle es necesario mantener la continuidad del flujo de información.",
-        "No son una herramienta válida para sistemas de tiempo real."
+        "Eliminar los flujos que unen el proceso con entidades externas.",
+        "Mantener el mismo número de procesos en ambos niveles.",
+        "Conservar los flujos de entrada y salida que cruzan el límite del proceso descompuesto.",
+        "Representar únicamente las salidas del proceso."
       ],
       "respuesta_correcta": 2,
-      "comentarios": ""
+      "comentarios": "El diagrama hijo puede añadir procesos y flujos internos, pero debe preservar las entradas y salidas que el proceso padre intercambia con su entorno.",
+      "clasificacion": {
+        "A1": [
+          "A1-88"
+        ],
+        "A2": [
+          "A2-III-3"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-03",
+        "fuentes": [
+          {
+            "url": "https://static1.squarespace.com/static/50c9c50fe4b0a97682fac903/t/512878e6e4b02e5615b4c5ed/1361606886338/Yourdon%2BDFD.pdf#page=31",
+            "referencia": "Edward Yourdon, Dataflow Diagrams, §9.5"
+          }
+        ],
+        "observaciones": "El diagrama hijo puede añadir procesos y flujos internos, pero debe preservar las entradas y salidas que el proceso padre intercambia con su entorno."
+      }
     },
     {
       "id": 10798,
       "bloque": 0,
       "tema": 0,
-      "texto": "Indique cuál de los siguientes NO es un principio de usabilidad según Nielsen",
+      "texto": "¿Qué práctica aplica la heurística «Reconocimiento antes que recuerdo» de Jakob Nielsen?",
       "opciones": [
-        "Reconocimiento antes que recuerdo",
-        "Visibilidad del estado del sistema",
-        "Inconsistencia en la eficiencia de uso",
-        "Control y libertad del usuario"
+        "Mostrar una barra de progreso durante una carga.",
+        "Permitir deshacer la última acción.",
+        "Mostrar las opciones disponibles al usuario en el momento de elegir.",
+        "Pedir confirmación antes de realizar una acción irreversible."
       ],
       "respuesta_correcta": 2,
-      "comentarios": ""
+      "comentarios": "Mostrar las opciones en el momento de la elección reduce lo que la persona tiene que recordar de pasos anteriores.",
+      "clasificacion": {
+        "A1": [
+          "A1-44"
+        ],
+        "A2": [
+          "A2-III-14"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-03",
+        "fuentes": [
+          {
+            "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+            "referencia": "Jakob Nielsen, Ten Usability Heuristics"
+          }
+        ],
+        "observaciones": "Mostrar las opciones en el momento de la elección reduce lo que la persona tiene que recordar de pasos anteriores."
+      }
     },
     {
       "id": 10799,
       "bloque": 0,
       "tema": 0,
-      "texto": "Las funciones del modelo OSI siguientes: criptografía, gestión de conversaciones, detección de errores extremo a extremo, validaciones de tensiones eléctricas, garantizar la conexión punto a punto; corresponden, por este orden, a los niveles OSI:",
+      "texto": "En el modelo de referencia OSI, ¿qué capa proporciona mecanismos para organizar y sincronizar el diálogo entre entidades de presentación?",
       "opciones": [
-        "Presentación, aplicación, transporte, físico, red",
-        "Presentación, sesión, transporte, físico, enlace",
-        "Aplicación, sesión, transporte, físico, red",
-        "Aplicación, sesión, red, enlace, transporte"
+        "Presentación.",
+        "Sesión.",
+        "Transporte.",
+        "Enlace de datos."
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "La capa de sesión organiza y sincroniza el diálogo entre entidades de presentación y gestiona su intercambio de datos.",
+      "clasificacion": {
+        "A1": [],
+        "A2": [
+          "A2-II-8"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-03",
+        "fuentes": [
+          {
+            "url": "https://www.itu.int/rec/dologin_pub.asp?id=T-REC-X.200-199407-I%21%21PDF-E&lang=e&type=items#page=39",
+            "referencia": "UIT-T X.200, §7.3.2"
+          }
+        ],
+        "observaciones": "La capa de sesión organiza y sincroniza el diálogo entre entidades de presentación y gestiona su intercambio de datos."
+      }
     },
     {
       "id": 10800,
       "bloque": 0,
       "tema": 0,
-      "texto": "La introducción de redundancias en un código de representación, por ejemplo la introducción de un bit de paridad (par o impar), se hace para:",
+      "texto": "¿Para qué se añade un bit de paridad par o impar a un grupo de bits transmitido?",
       "opciones": [
-        "Detectar posibles errores en la transmisión de la información",
-        "Aumentar la eficacia del código",
-        "Aumentar el número de datos susceptibles de representación",
-        "Ninguna de las respuestas anteriores es correcta"
+        "Para detectar alteraciones que cambian la paridad del grupo recibido.",
+        "Para corregir cualquier bit alterado.",
+        "Para distinguir más valores de datos sin aumentar el tamaño del grupo.",
+        "Para cifrar los datos."
       ],
       "respuesta_correcta": 0,
-      "comentarios": ""
+      "comentarios": "El receptor comprueba si el número de unos concuerda con la paridad acordada. Una alteración en un número impar de bits cambia la paridad, mientras que un número par puede pasar inadvertido.",
+      "clasificacion": {
+        "A1": [
+          "A1-118"
+        ],
+        "A2": [
+          "A2-IV-8"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-03",
+        "fuentes": [
+          {
+            "url": "https://onlinedocs.microchip.com/oxy/GUID-010260B4-17F3-4FE8-8E04-90F3705BF991-en-US-15/GUID-0E513134-A72C-4F19-A8EA-7558C1FE7357.html",
+            "referencia": "Microchip, documentación de USART, §23.3.4.1"
+          }
+        ],
+        "observaciones": "El receptor comprueba si el número de unos concuerda con la paridad acordada. Una alteración en un número impar de bits cambia la paridad, mientras que un número par puede pasar inadvertido."
+      }
     },
     {
       "id": 10801,
