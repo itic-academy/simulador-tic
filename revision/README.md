@@ -24739,3 +24739,9 @@ Revisión de 10431–10435 sobre interfaces de MÉTRICA, puntos función, gesti�
 Revisión de 10436–10440 sobre OSI, IEEE 802.1X, gestión de contraseñas y competencias de la CNMC. Véase el [registro 2027](cambios-lote-2027.json). Queda pendiente el cotejo con la academia.
 
 **10.435 con revisión registrada**, incluidas 150 pendientes, y **1.688 sin revisar**.
+
+## Lote 2028 — 3 de diciembre de 2026
+
+Revisión de 10441–10445 sobre H.323, relaciones de confianza en AD DS, organización territorial, competencias autonómicas y altos cargos. Véase el [registro 2028](cambios-lote-2028.json). Queda pendiente el cotejo con la academia.
+
+**10.440 con revisión registrada**, incluidas 150 pendientes, y **1.683 sin revisar**.
