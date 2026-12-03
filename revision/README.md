@@ -24901,3 +24901,9 @@ Revisión de 10566–10570 sobre funciones hash, especificación formal, costes 
 Revisión de 10571–10575 sobre FDDI, prevención de amplificación por difusión dirigida, sistemas distribuidos, PIRE y SOAP. Véase el [registro 2054](cambios-lote-2054.json). Queda pendiente el cotejo con la academia.
 
 **10.570 con revisión registrada**, incluidas 150 pendientes, y **1.553 sin revisar**.
+
+## Lote 2055 — 3 de diciembre de 2026
+
+Revisión de 10576–10580 sobre conectividad en España Digital 2026, Eclipse BIRT, GPRS, elicitación de requisitos y Estatutos de Autonomía. Véase el [registro 2055](cambios-lote-2055.json). Queda pendiente el cotejo con la academia.
+
+**10.575 con revisión registrada**, incluidas 150 pendientes, y **1.548 sin revisar**.
