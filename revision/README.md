@@ -24427,3 +24427,9 @@ Revisión de 10171–10175 sobre Herzberg, convenios, emplazamiento contencioso-
 Revisión de 10176–10180 sobre UMTS, LACP, el modelo en espiral, SNMPv2 y cifrado asimétrico. Véase el [registro 1975](cambios-lote-1975.json). Queda pendiente el cotejo con la academia.
 
 **10.175 con revisión registrada**, incluidas 150 pendientes, y **1.948 sin revisar**.
+
+## Lote 1976 — 3 de diciembre de 2026
+
+Revisión de 10181–10185 sobre modernización de interfaces, holgura de proyectos, desplazamiento lógico, copia de seguridad de programas y BGP. Véase el [registro 1976](cambios-lote-1976.json). Queda pendiente el cotejo con la academia.
+
+**10.180 con revisión registrada**, incluidas 150 pendientes, y **1.943 sin revisar**.
