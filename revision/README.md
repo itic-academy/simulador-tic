@@ -24733,3 +24733,9 @@ Revisión de 10426–10430 sobre el modelo en espiral, el Sprint Backlog, UML, e
 Revisión de 10431–10435 sobre interfaces de MÉTRICA, puntos función, gestión de servicios, multiplexación y el registro .es. Véase el [registro 2026](cambios-lote-2026.json). Queda pendiente el cotejo con la academia.
 
 **10.430 con revisión registrada**, incluidas 150 pendientes, y **1.693 sin revisar**.
+
+## Lote 2027 — 3 de diciembre de 2026
+
+Revisión de 10436–10440 sobre OSI, IEEE 802.1X, gestión de contraseñas y competencias de la CNMC. Véase el [registro 2027](cambios-lote-2027.json). Queda pendiente el cotejo con la academia.
+
+**10.435 con revisión registrada**, incluidas 150 pendientes, y **1.688 sin revisar**.
