@@ -24697,3 +24697,9 @@ Revisión de 10396–10400 sobre cohesión, control financiero permanente, refin
 Revisión de 10401–10405 sobre VAN y TIR, verificación de clases Java, sellos electrónicos, DESI 2022 y adhesión a Cl@ve. Véase el [registro 2020](cambios-lote-2020.json). Queda pendiente el cotejo con la academia.
 
 **10.400 con revisión registrada**, incluidas 150 pendientes, y **1.723 sin revisar**.
+
+## Lote 2021 — 3 de diciembre de 2026
+
+Revisión de 10406–10410 sobre servicios compartidos, garantías constitucionales, cese del Gobierno, activos esenciales de MAGERIT y cálculo de accesos en MÉTRICA. Véase el [registro 2021](cambios-lote-2021.json). Queda pendiente el cotejo con la academia.
+
+**10.405 con revisión registrada**, incluidas 150 pendientes, y **1.718 sin revisar**.
