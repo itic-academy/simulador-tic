@@ -25057,3 +25057,9 @@ Revisión de 10696–10700 sobre convenios, reforma estatutaria, clases de tribu
 Revisión de 10701–10705 sobre capacidad de los menores, lesividad, reposición de la garantía, representación y título II de la Constitución. Véase el [registro 2080](cambios-lote-2080.json). Queda pendiente el cotejo con la academia.
 
 **10.700 con revisión registrada**, incluidas 150 pendientes, y **1.423 sin revisar**.
+
+## Lote 2081 — 3 de diciembre de 2026
+
+Revisión de 10706–10710 sobre estructura ministerial, principios de actuación, evaluación de servicios, liderazgo transaccional y primera declaración de servicios compartidos. Véase el [registro 2081](cambios-lote-2081.json). Queda pendiente el cotejo con la academia.
+
+**10.705 con revisión registrada**, incluidas 150 pendientes, y **1.418 sin revisar**.
