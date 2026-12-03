@@ -24979,3 +24979,9 @@ Revisión de 10631–10635 sobre composición de la Sección Segunda, marcas de 
 Revisión de 10636–10640 sobre alcance del derecho de autor, patentes, reproducción, titularidad laboral y Directiva 2009/24/CE. Véase el [registro 2067](cambios-lote-2067.json). Queda pendiente el cotejo con la academia.
 
 **10.635 con revisión registrada**, incluidas 150 pendientes, y **1.488 sin revisar**.
+
+## Lote 2068 — 3 de diciembre de 2026
+
+Revisión de 10641–10645 sobre copia privada, SAM, GNU GPL, copia de seguridad y licencias PlayReady. Véase el [registro 2068](cambios-lote-2068.json). Queda pendiente el cotejo con la academia.
+
+**10.640 con revisión registrada**, incluidas 150 pendientes, y **1.483 sin revisar**.
