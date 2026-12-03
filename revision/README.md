@@ -24859,3 +24859,9 @@ Revisión de 10531–10535 sobre diseño del servicio, ISO/IEC 20000-1, OLA, cer
 Revisión de 10536–10540 sobre foco en el valor, incidencias, habilitadores COBIT 5, líneas base y gobierno en ITIL. Véase el [registro 2047](cambios-lote-2047.json). Queda pendiente el cotejo con la academia.
 
 **10.535 con revisión registrada**, incluidas 150 pendientes, y **1.588 sin revisar**.
+
+## Lote 2048 — 3 de diciembre de 2026
+
+Revisión de 10541–10545 sobre garantía en ITIL, gobierno y procesos en COBIT, excedencia del TREBEP y procedimiento abreviado contencioso-administrativo. Véase el [registro 2048](cambios-lote-2048.json). Queda pendiente el cotejo con la academia.
+
+**10.540 con revisión registrada**, incluidas 150 pendientes, y **1.583 sin revisar**.
