@@ -535716,57 +535716,152 @@
       "id": 10731,
       "bloque": 0,
       "tema": 0,
-      "texto": "El formato de dirección EUI-64 es un formato estándar del IEEE, que permite a un nodo autoconfigurar o asignarse automáticamente su propia dirección IPv6 de nodo, a partir de la dirección IEEE 802 MAC de la tarjeta de red del:",
+      "texto": "En el método clásico de autoconfiguración IPv6 con identificador EUI-64 modificado derivado de una MAC de 48 bits, ¿qué elementos se combinan?",
       "opciones": [
         "Router vecino y del prefijo de la dirección de red (/64) a la que está conectado dicho nodo.",
         "Propio nodo y del prefijo de la dirección de red (/48) del router vecino al que está conectado dicho nodo.",
         "Router vecino y del prefijo de la dirección de red (/48) a la que está conectado dicho nodo.",
-        "Propio nodo y del prefijo de la dirección de red (/64) a la que está conectado dicho nodo."
+        "El identificador derivado de la MAC de la propia interfaz y un prefijo de red /64."
       ],
       "respuesta_correcta": 3,
-      "comentarios": ""
+      "comentarios": "El identificador se deriva de la MAC de la propia interfaz y se combina con el prefijo. RFC 8064 recomienda evitar identificadores estables que incorporen la dirección de enlace.",
+      "clasificacion": {
+        "A1": [
+          "A1-115"
+        ],
+        "A2": [
+          "A2-II-8"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "historica",
+        "fecha": "2026-12-03",
+        "fuentes": [
+          {
+            "url": "https://www.rfc-editor.org/rfc/rfc4291.html",
+            "referencia": "IETF, RFC 4291, apéndice A"
+          },
+          {
+            "url": "https://www.rfc-editor.org/rfc/rfc8064.html",
+            "referencia": "IETF, RFC 8064, generación de identificadores"
+          }
+        ],
+        "observaciones": "El identificador se deriva de la MAC de la propia interfaz y se combina con el prefijo. RFC 8064 recomienda evitar identificadores estables que incorporen la dirección de enlace."
+      }
     },
     {
       "id": 10732,
       "bloque": 0,
       "tema": 0,
-      "texto": "¿Cuál de los siguientes dispositivos permite a una Intranet, cuyas máquinas tienen direcciones IP no públicas, conectarse con Internet y hacerlo además de forma selectiva según una lista de URLs autorizadas?",
+      "texto": "¿Qué componente puede recibir las peticiones web de clientes de una intranet, aplicar una política de destinos permitidos y reenviar las peticiones autorizadas?",
       "opciones": [
         "Un servidor FTP",
         "Un servidor WEB",
         "Un router",
-        "Un proxy"
+        "Un proxy web de salida."
       ],
       "respuesta_correcta": 3,
-      "comentarios": ""
+      "comentarios": "El proxy actúa como intermediario de los clientes y puede aplicar reglas de acceso antes de reenviar una petición.",
+      "clasificacion": {
+        "A1": [
+          "A1-119",
+          "A1-125"
+        ],
+        "A2": [
+          "A2-IV-12"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-03",
+        "fuentes": [
+          {
+            "url": "https://www.rfc-editor.org/rfc/rfc9110.html#section-3.7",
+            "referencia": "IETF, RFC 9110, intermediarios HTTP"
+          }
+        ],
+        "observaciones": "El proxy actúa como intermediario de los clientes y puede aplicar reglas de acceso antes de reenviar una petición."
+      }
     },
     {
       "id": 10733,
       "bloque": 0,
       "tema": 0,
-      "texto": "HSDPA introduce, respecto de UMTS, las siguientes mejoras:",
+      "texto": "¿Qué mejora aportó HSDPA frente al acceso de paquetes de UMTS Release 99?",
       "opciones": [
-        "Tasas cercanas a 200 Gbps",
-        "Nueva portadora de 584 kbps",
-        "Reducción del tiempo de latencia",
-        "Máximo de 10 GB de tráfico al mes para el usuario"
+        "Un límite mensual fijo de tráfico.",
+        "Una tasa de 200 Gbit/s.",
+        "Menor latencia en el enlace descendente.",
+        "La eliminación de las retransmisiones."
       ],
       "respuesta_correcta": 2,
-      "comentarios": ""
+      "comentarios": "El intervalo de transmisión más corto y las retransmisiones rápidas mediante HARQ ayudan a reducir el retardo.",
+      "clasificacion": {
+        "A1": [
+          "A1-123"
+        ],
+        "A2": [
+          "A2-IV-15"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "historica",
+        "fecha": "2026-12-03",
+        "fuentes": [
+          {
+            "url": "https://www.ericsson.com/4ac5c3/assets/local/about-ericsson/ericsson-history/lme-review/documents/da2011-35604-ericsson_review_vol_80_2003.pdf#page=69",
+            "referencia": "Ericsson Review, mejoras de HSDPA frente a WCDMA Release 99"
+          }
+        ],
+        "observaciones": "El intervalo de transmisión más corto y las retransmisiones rápidas mediante HARQ ayudan a reducir el retardo."
+      }
     },
     {
       "id": 10734,
       "bloque": 0,
       "tema": 0,
-      "texto": "En las necesidades para establecer una aplicación de videoconferencia, es falso que se requiera:",
+      "texto": "En una videoconferencia sobre RTP, ¿qué información usa el receptor para sincronizar la presentación de audio y vídeo?",
       "opciones": [
-        "Una compresión / descompresión en tiempo real.",
-        "Unos límites mínimos y máximos para el retardo de comunicación.",
-        "Una sincronización de audio y de video.",
-        "Un protocolo de señalización."
+        "Los nombres de las interfaces de red.",
+        "Los pares de marcas temporales RTP y NTP de los informes de emisor RTCP.",
+        "Las direcciones IP privadas de los participantes.",
+        "Los tamaños de las ventanas TCP."
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "Las marcas RTP describen la temporización de cada flujo. Los informes RTCP las relacionan con un reloj común para alinear audio y vídeo.",
+      "clasificacion": {
+        "A1": [],
+        "A2": [
+          "A2-IV-14"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-03",
+        "fuentes": [
+          {
+            "url": "https://www.rfc-editor.org/rfc/rfc3550.pdf#page=14",
+            "referencia": "IETF, RFC 3550, §5.1"
+          }
+        ],
+        "observaciones": "Las marcas RTP describen la temporización de cada flujo. Los informes RTCP las relacionan con un reloj común para alinear audio y vídeo."
+      }
     },
     {
       "id": 10735,
@@ -535780,7 +535875,30 @@
         "El uso de software considerado como libre sólo está disponible para determinadas plataformas, por incompatibilidades técnicas"
       ],
       "respuesta_correcta": 0,
-      "comentarios": ""
+      "comentarios": "Las libertades de usar, estudiar, modificar y redistribuir el programa son compatibles con cobrar por las copias.",
+      "clasificacion": {
+        "A1": [
+          "A1-69"
+        ],
+        "A2": [
+          "A2-II-14"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "vigente",
+        "fecha": "2026-12-03",
+        "fuentes": [
+          {
+            "url": "https://www.gnu.org/philosophy/free-sw.en.html",
+            "referencia": "GNU, The Free Software Definition"
+          }
+        ],
+        "observaciones": "Las libertades de usar, estudiar, modificar y redistribuir el programa son compatibles con cobrar por las copias."
+      }
     },
     {
       "id": 10736,

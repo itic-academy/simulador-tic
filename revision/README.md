@@ -25087,3 +25087,9 @@ Revisión de 10721–10725 sobre compatibilidad GPL, coberturas OGC, OLTP, clasi
 Revisión de 10726–10730 sobre XPDL, líneas base, Modelo EFQM 2025, SD-WAN e iFCP. Véase el [registro 2085](cambios-lote-2085.json). Queda pendiente el cotejo con la academia.
 
 **10.725 con revisión registrada**, incluidas 150 pendientes, y **1.398 sin revisar**.
+
+## Lote 2086 — 3 de diciembre de 2026
+
+Revisión de 10731–10735 sobre EUI-64 modificado, proxy de salida, HSDPA, sincronización RTP y software libre. Véase el [registro 2086](cambios-lote-2086.json). Queda pendiente el cotejo con la academia.
+
+**10.730 con revisión registrada**, incluidas 150 pendientes, y **1.393 sin revisar**.
