@@ -25069,3 +25069,9 @@ Revisión de 10706–10710 sobre estructura ministerial, principios de actuació
 Revisión de 10711–10715 sobre burocracia en Weber, FACe, VAN, índice de rentabilidad y normalización europea. Véase el [registro 2082](cambios-lote-2082.json). Queda pendiente el cotejo con la academia.
 
 **10.710 con revisión registrada**, incluidas 150 pendientes, y **1.413 sin revisar**.
+
+## Lote 2083 — 3 de diciembre de 2026
+
+Revisión de 10716–10720 sobre criterios de evaluación de seguridad, origen de OpenStack, comentarios JCL, Android y SOA. Véase el [registro 2083](cambios-lote-2083.json). Queda pendiente el cotejo con la academia.
+
+**10.715 con revisión registrada**, incluidas 150 pendientes, y **1.408 sin revisar**.
