@@ -24763,3 +24763,9 @@ Revisión de 10451–10455 sobre España Digital 2025, hardware, traducción de 
 Revisión de 10456–10460 sobre el Proceso Unificado, cohesión, patrones, ROI en MÉTRICA e ITIL 4. Véase el [registro 2031](cambios-lote-2031.json). Queda pendiente el cotejo con la academia.
 
 **10.455 con revisión registrada**, incluidas 150 pendientes, y **1.668 sin revisar**.
+
+## Lote 2032 — 3 de diciembre de 2026
+
+Revisión de 10461–10465 sobre ITIL 4, BGP, HDLC, EuroDOCSIS y WS-Security. Véase el [registro 2032](cambios-lote-2032.json). Queda pendiente el cotejo con la academia.
+
+**10.460 con revisión registrada**, incluidas 150 pendientes, y **1.663 sin revisar**.
