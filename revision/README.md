@@ -25117,3 +25117,9 @@ Revisión de 10746–10750 sobre uso privado bajo GPL, adware, sigla GPL, acepta
 Revisión de 10751–10755 sobre GNOME, Hibernate ORM, Apache Geronimo, Thunderbird y componentes de Apache OpenOffice. Véase el [registro 2090](cambios-lote-2090.json). Queda pendiente el cotejo con la academia.
 
 **10.750 con revisión registrada**, incluidas 150 pendientes, y **1.373 sin revisar**.
+
+## Lote 2091 — 3 de diciembre de 2026
+
+Revisión de 10756–10760 sobre licencias GPL y OSI, avisos de modificación, Guadalinex Edu y estándares de Mono. Véase el [registro 2091](cambios-lote-2091.json). Queda pendiente el cotejo con la academia.
+
+**10.755 con revisión registrada**, incluidas 150 pendientes, y **1.368 sin revisar**.
