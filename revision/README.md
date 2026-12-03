@@ -24673,3 +24673,9 @@ Revisión de 10376–10380 sobre programas de calidad de la AGE, procesos en ITI
 Revisión de 10381–10385 sobre planificación de CPU, documentos electrónicos, TCP, diagramas de flujo de datos y gobernanza digital. Se corrigió el ámbito de la NTI y se actualizó la referencia de gobernanza al Real Decreto 1125/2024. Véase el [registro 2016](cambios-lote-2016.json). Queda pendiente el cotejo con la academia.
 
 **10.380 con revisión registrada**, incluidas 150 pendientes, y **1.743 sin revisar**.
+
+## Lote 2017 — 3 de diciembre de 2026
+
+Revisión de 10386–10390 sobre solicitudes administrativas, digitalización de documentos, DVB-T2, iText y protección por desempleo. Véase el [registro 2017](cambios-lote-2017.json). Queda pendiente el cotejo con la academia.
+
+**10.385 con revisión registrada**, incluidas 150 pendientes, y **1.738 sin revisar**.
