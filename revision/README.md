@@ -24559,3 +24559,9 @@ Revisión de 10281–10285 sobre conservación de información de servicios de c
 Revisión de 10286–10290 sobre derechos constitucionales, @firma, empleados públicos, duración de contratos e infracciones de la Ley 34/2002. Véase el [registro 1997](cambios-lote-1997.json). Queda pendiente el cotejo con la academia.
 
 **10.285 con revisión registrada**, incluidas 150 pendientes, y **1.838 sin revisar**.
+
+## Lote 1998 — 3 de diciembre de 2026
+
+Revisión de 10291–10295 sobre auditoría pública, BCE, prueba contencioso-administrativa, JSP y COCOMO. Véase el [registro 1998](cambios-lote-1998.json). Queda pendiente el cotejo con la academia.
+
+**10.290 con revisión registrada**, incluidas 150 pendientes, y **1.833 sin revisar**.
