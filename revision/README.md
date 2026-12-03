@@ -24637,3 +24637,9 @@ Revisión de 10346–10350 sobre la Declaración Schuman, gestión ambiental ISO
 Revisión de 10351–10355 sobre la transposición de la Directiva 2001/29/CE, las pautas WAI, la accesibilidad universal, la conservación de documentos electrónicos y el reemplazo de páginas. Véase el [registro 2010](cambios-lote-2010.json). Queda pendiente el cotejo con la academia.
 
 **10.350 con revisión registrada**, incluidas 150 pendientes, y **1.773 sin revisar**.
+
+## Lote 2011 — 3 de diciembre de 2026
+
+Revisión de 10356–10360 sobre CLR, JAXP, Mono, georreferenciación y cubos OLAP. Véase el [registro 2011](cambios-lote-2011.json). Queda pendiente el cotejo con la academia.
+
+**10.355 con revisión registrada**, incluidas 150 pendientes, y **1.768 sin revisar**.
