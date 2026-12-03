@@ -24499,3 +24499,9 @@ Revisión de 10231–10235 sobre centros de respaldo, retardo de comunicaciones,
 Revisión de 10236–10240 sobre estrategia, DAFO, Eclipse y la finalidad de los sistemas de información. Véase el [registro 1987](cambios-lote-1987.json). Queda pendiente el cotejo con la academia.
 
 **10.235 con revisión registrada**, incluidas 150 pendientes, y **1.888 sin revisar**.
+
+## Lote 1988 — 3 de diciembre de 2026
+
+Revisión de 10241–10245 sobre viabilidad, DAFO, asignación de recursos, factores críticos de éxito y planificación de proyectos. Véase el [registro 1988](cambios-lote-1988.json). Queda pendiente el cotejo con la academia.
+
+**10.240 con revisión registrada**, incluidas 150 pendientes, y **1.883 sin revisar**.
