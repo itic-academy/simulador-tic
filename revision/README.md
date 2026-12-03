@@ -25081,3 +25081,9 @@ Revisión de 10716–10720 sobre criterios de evaluación de seguridad, origen d
 Revisión de 10721–10725 sobre compatibilidad GPL, coberturas OGC, OLTP, clasificación de DSS y el modelo entidad-relación. Véase el [registro 2084](cambios-lote-2084.json). Queda pendiente el cotejo con la academia.
 
 **10.720 con revisión registrada**, incluidas 150 pendientes, y **1.403 sin revisar**.
+
+## Lote 2085 — 3 de diciembre de 2026
+
+Revisión de 10726–10730 sobre XPDL, líneas base, Modelo EFQM 2025, SD-WAN e iFCP. Véase el [registro 2085](cambios-lote-2085.json). Queda pendiente el cotejo con la academia.
+
+**10.725 con revisión registrada**, incluidas 150 pendientes, y **1.398 sin revisar**.
