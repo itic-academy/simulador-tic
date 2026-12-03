@@ -24805,3 +24805,9 @@ Revisión de 10486–10490 sobre seguridad de puertos SAN, agentes virtuales, go
 Revisión de 10491–10495 sobre normalización, Euromethod, API, GIF89a y clasificación ANSI/TIA-942. Véase el [registro 2038](cambios-lote-2038.json). Queda pendiente el cotejo con la academia.
 
 **10.490 con revisión registrada**, incluidas 150 pendientes, y **1.633 sin revisar**.
+
+## Lote 2039 — 3 de diciembre de 2026
+
+Revisión de 10496–10500 sobre XPathNavigator, sindicación web, XML Signature, javac y tercera forma normal. Véase el [registro 2039](cambios-lote-2039.json). Queda pendiente el cotejo con la academia.
+
+**10.495 con revisión registrada**, incluidas 150 pendientes, y **1.628 sin revisar**.
