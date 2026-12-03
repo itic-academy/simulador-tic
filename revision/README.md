@@ -24799,3 +24799,9 @@ Revisión de 10481–10485 sobre XPath, software libre, PKCS #10, transacciones 
 Revisión de 10486–10490 sobre seguridad de puertos SAN, agentes virtuales, gobernanza de datos, DataSet e iSCSI. Véase el [registro 2037](cambios-lote-2037.json). Queda pendiente el cotejo con la academia.
 
 **10.485 con revisión registrada**, incluidas 150 pendientes, y **1.638 sin revisar**.
+
+## Lote 2038 — 3 de diciembre de 2026
+
+Revisión de 10491–10495 sobre normalización, Euromethod, API, GIF89a y clasificación ANSI/TIA-942. Véase el [registro 2038](cambios-lote-2038.json). Queda pendiente el cotejo con la academia.
+
+**10.490 con revisión registrada**, incluidas 150 pendientes, y **1.633 sin revisar**.
