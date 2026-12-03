@@ -24967,3 +24967,9 @@ Revisión de 10621–10625 sobre inscripción, titularidad laboral, cómputo, al
 Revisión de 10626–10630 sobre obra compuesta, distribución pública de programas, derechos de propiedad intelectual, MPEG-21 REL y protección de manuales. Véase el [registro 2065](cambios-lote-2065.json). Queda pendiente el cotejo con la academia.
 
 **10.625 con revisión registrada**, incluidas 150 pendientes, y **1.498 sin revisar**.
+
+## Lote 2066 — 3 de diciembre de 2026
+
+Revisión de 10631–10635 sobre composición de la Sección Segunda, marcas de agua, derechos morales, duración y titularidad laboral. Véase el [registro 2066](cambios-lote-2066.json). Queda pendiente el cotejo con la academia.
+
+**10.630 con revisión registrada**, incluidas 150 pendientes, y **1.493 sin revisar**.
