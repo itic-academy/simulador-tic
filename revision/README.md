@@ -24817,3 +24817,9 @@ Revisión de 10496–10500 sobre XPathNavigator, sindicación web, XML Signature
 Revisión de 10501–10505 sobre AJAX, software libre, GNU GPL, computación universal y lectura en Linux. Véase el [registro 2040](cambios-lote-2040.json). Queda pendiente el cotejo con la academia.
 
 **10.500 con revisión registrada**, incluidas 150 pendientes, y **1.623 sin revisar**.
+
+## Lote 2041 — 3 de diciembre de 2026
+
+Revisión de 10506–10510 sobre almacenamiento SAN, Web Workers, XSD, Tomcat y el modelo ráster. Véase el [registro 2041](cambios-lote-2041.json). Queda pendiente el cotejo con la academia.
+
+**10.505 con revisión registrada**, incluidas 150 pendientes, y **1.618 sin revisar**.
