@@ -24853,3 +24853,9 @@ Revisión de 10526–10530 sobre mejora continua, continuidad de negocio, domini
 Revisión de 10531–10535 sobre diseño del servicio, ISO/IEC 20000-1, OLA, certificación de madurez ITIL, catálogo y suministradores. Véase el [registro 2046](cambios-lote-2046.json). Queda pendiente el cotejo con la academia.
 
 **10.530 con revisión registrada**, incluidas 150 pendientes, y **1.593 sin revisar**.
+
+## Lote 2047 — 3 de diciembre de 2026
+
+Revisión de 10536–10540 sobre foco en el valor, incidencias, habilitadores COBIT 5, líneas base y gobierno en ITIL. Véase el [registro 2047](cambios-lote-2047.json). Queda pendiente el cotejo con la academia.
+
+**10.535 con revisión registrada**, incluidas 150 pendientes, y **1.588 sin revisar**.
