@@ -25183,3 +25183,9 @@ Revisión de 10801–10805 sobre SMTP, diagramas de MÉTRICA v3, dimensiones de 
 Revisión de 10806–10810 sobre presentación OSI, límites de FAT32 y NTFS, eco ICMP, CMTS y Planning Poker. Véase el [registro 2101](cambios-lote-2101.json). Queda pendiente el cotejo con la academia.
 
 **10.805 con revisión registrada**, incluidas 150 pendientes, y **1.318 sin revisar**.
+
+## Lote 2102 — 3 de diciembre de 2026
+
+Revisión de 10811–10815 sobre TCP, prevención de intrusiones, notificaciones en DEHú, ARP y contratación de software a medida. Véase el [registro 2102](cambios-lote-2102.json). Queda pendiente el cotejo con la academia.
+
+**10.810 con revisión registrada**, incluidas 150 pendientes, y **1.313 sin revisar**.
