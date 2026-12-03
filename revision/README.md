@@ -24535,3 +24535,9 @@ Revisión de 10261–10265 sobre financiación autonómica, gobernanza europea, 
 Revisión de 10266–10270 sobre distribución de CRL, acceso radio UMTS, versiones derivadas de software, registro de tratamientos y SSO. Véase el [registro 1993](cambios-lote-1993.json). Queda pendiente el cotejo con la academia.
 
 **10.265 con revisión registrada**, incluidas 150 pendientes, y **1.858 sin revisar**.
+
+## Lote 1994 — 3 de diciembre de 2026
+
+Revisión de 10271–10275 sobre ITIL 4, Drupal, segunda forma normal, REINA y registro de puertos. Véase el [registro 1994](cambios-lote-1994.json). Queda pendiente el cotejo con la academia.
+
+**10.270 con revisión registrada**, incluidas 150 pendientes, y **1.853 sin revisar**.
