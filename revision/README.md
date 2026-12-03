@@ -25033,3 +25033,9 @@ Revisión de 10676–10680 sobre Scrum, Modelo EFQM 2025, prevención de inyecci
 Revisión de 10681–10685 sobre esquemas en copo de nieve, GEISER, capa de enlace, RADIUS e IP móvil. Véase el [registro 2076](cambios-lote-2076.json). Queda pendiente el cotejo con la academia.
 
 **10.680 con revisión registrada**, incluidas 150 pendientes, y **1.443 sin revisar**.
+
+## Lote 2077 — 3 de diciembre de 2026
+
+Revisión de 10686–10690 sobre uso radioeléctrico, medidas del ENS, anuncios previos, recurso contencioso-administrativo y encomienda de gestión. Véase el [registro 2077](cambios-lote-2077.json). Queda pendiente el cotejo con la academia.
+
+**10.685 con revisión registrada**, incluidas 150 pendientes, y **1.438 sin revisar**.
