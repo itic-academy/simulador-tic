@@ -24679,3 +24679,9 @@ Revisión de 10381–10385 sobre planificación de CPU, documentos electrónicos
 Revisión de 10386–10390 sobre solicitudes administrativas, digitalización de documentos, DVB-T2, iText y protección por desempleo. Véase el [registro 2017](cambios-lote-2017.json). Queda pendiente el cotejo con la academia.
 
 **10.385 con revisión registrada**, incluidas 150 pendientes, y **1.738 sin revisar**.
+
+## Lote 2018 — 3 de diciembre de 2026
+
+Revisión de 10391–10395 sobre RACI, RTCP, PROMETHEE I, los límites constitucionales al uso de la informática y el plan europeo de administración electrónica 2016–2020. Véase el [registro 2018](cambios-lote-2018.json). Queda pendiente el cotejo con la academia.
+
+**10.390 con revisión registrada**, incluidas 150 pendientes, y **1.733 sin revisar**.
