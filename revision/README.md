@@ -25027,3 +25027,9 @@ Revisión de 10671–10675 sobre Jakarta Persistence, capas SIG, POP3 con TLS im
 Revisión de 10676–10680 sobre Scrum, Modelo EFQM 2025, prevención de inyección SQL, ESP y extrapolación en MÉTRICA v3. Véase el [registro 2075](cambios-lote-2075.json). Queda pendiente el cotejo con la academia.
 
 **10.675 con revisión registrada**, incluidas 150 pendientes, y **1.448 sin revisar**.
+
+## Lote 2076 — 3 de diciembre de 2026
+
+Revisión de 10681–10685 sobre esquemas en copo de nieve, GEISER, capa de enlace, RADIUS e IP móvil. Véase el [registro 2076](cambios-lote-2076.json). Queda pendiente el cotejo con la academia.
+
+**10.680 con revisión registrada**, incluidas 150 pendientes, y **1.443 sin revisar**.
