@@ -24895,3 +24895,9 @@ Revisión de 10561–10565 sobre WCAG 2.1, protección antirrepetición en IPsec
 Revisión de 10566–10570 sobre funciones hash, especificación formal, costes del consumidor, ejercicios de continuidad y competencias de las CMAD. Véase el [registro 2053](cambios-lote-2053.json). Queda pendiente el cotejo con la academia.
 
 **10.565 con revisión registrada**, incluidas 150 pendientes, y **1.558 sin revisar**.
+
+## Lote 2054 — 3 de diciembre de 2026
+
+Revisión de 10571–10575 sobre FDDI, prevención de amplificación por difusión dirigida, sistemas distribuidos, PIRE y SOAP. Véase el [registro 2054](cambios-lote-2054.json). Queda pendiente el cotejo con la academia.
+
+**10.570 con revisión registrada**, incluidas 150 pendientes, y **1.553 sin revisar**.

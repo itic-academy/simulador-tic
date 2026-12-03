@@ -529992,35 +529992,77 @@
       "id": 10571,
       "bloque": 0,
       "tema": 0,
-      "texto": "La tecnología de red de área local PMD-FDDI:",
+      "texto": "¿Cuál es la tasa nominal de transmisión de FDDI?",
       "opciones": [
-        "Trabaja a 125 Mhz",
-        "Utiliza codificación 4B/5B NRZI",
-        "Transmite a 100 Mbps",
-        "Todas las respuestas anteriores son correctas"
+        "10 Mbit/s.",
+        "16 Mbit/s.",
+        "100 Mbit/s.",
+        "1 Gbit/s."
       ],
-      "respuesta_correcta": 3,
-      "comentarios": ""
+      "respuesta_correcta": 2,
+      "comentarios": "FDDI transmite a 100 Mbit/s. PMD especifica el medio físico y sus características, mientras que PHY define la codificación y la temporización.",
+      "clasificacion": {
+        "A1": [
+          "A1-118"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "historica",
+        "fecha": "2026-12-03",
+        "fuentes": [
+          {
+            "url": "https://www.cisco.com/c/en/us/products/interfaces-modules/fddi-interface-processors/index.html",
+            "referencia": "Cisco, FDDI Interface Processors"
+          }
+        ],
+        "observaciones": "FDDI transmite a 100 Mbit/s. PMD especifica el medio físico y sus características, mientras que PHY define la codificación y la temporización."
+      }
     },
     {
       "id": 10572,
       "bloque": 0,
       "tema": 0,
-      "texto": "El ataque de denegación de servicio llamado Smurf consiste en:",
+      "texto": "¿Qué configuración predeterminada exige RFC 2644 para la difusión dirigida IPv4 en los routers?",
       "opciones": [
-        "Dejar una conexión en estado semiabierto y no llegar a realizarse el paso final para establecer una conexión",
-        "Se trata de mandar a un puerto abierto del servidor un paquete hecho con la dirección y puerto origen igual que la dirección y puerto destino",
-        "Consiste en recolectar direcciones BroadCast para después mandar una petición ICMP cada una de ellas, falsificando la dirección IP de origen",
-        "Se trata de saturar la red mediante una cantidad repetitiva y enorme de peticiones de conexión"
+        "Reenviarla siempre.",
+        "Reenviarla si el paquete transporta ICMP.",
+        "Mantener deshabilitada su recepción y su reenvío, salvo configuración explícita.",
+        "Reenviarla si el destino está en una subred local."
       ],
       "respuesta_correcta": 2,
-      "comentarios": ""
+      "comentarios": "Deshabilitar la difusión dirigida por defecto evita que una red actúe como amplificador de tráfico en ataques de denegación de servicio como Smurf.",
+      "clasificacion": {
+        "A1": [],
+        "A2": [
+          "A2-IV-12"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-03",
+        "fuentes": [
+          {
+            "url": "https://www.rfc-editor.org/rfc/rfc2644.html",
+            "referencia": "IETF, RFC 2644, BCP 34"
+          }
+        ],
+        "observaciones": "Deshabilitar la difusión dirigida por defecto evita que una red actúe como amplificador de tráfico en ataques de denegación de servicio como Smurf."
+      }
     },
     {
       "id": 10573,
       "bloque": 0,
       "tema": 0,
-      "texto": "Un conjunto de procesadores interconectados por redes que ocultan dicha característica mostrando una visión al usuario de “uniprocesador virtual” es:",
+      "texto": "¿Qué tipo de sistema operativo ofrece al usuario una visión unificada de varios procesadores independientes interconectados?",
       "opciones": [
         "S. O. Distribuido",
         "S.O. Cooperativos o basados en Middlewares",
@@ -530028,13 +530070,36 @@
         "S.O. Centralizados"
       ],
       "respuesta_correcta": 0,
-      "comentarios": ""
+      "comentarios": "En un sistema operativo distribuido, los recursos de varias máquinas pueden presentarse al usuario como un solo sistema. Esta propiedad se denomina transparencia.",
+      "clasificacion": {
+        "A1": [
+          "A1-59"
+        ],
+        "A2": [
+          "A2-II-2"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-03",
+        "fuentes": [
+          {
+            "url": "https://www.cs.swarthmore.edu/~newhall/readings/p419-tanenbaum.pdf#page=1",
+            "referencia": "Tanenbaum y van Renesse, Distributed Operating Systems"
+          }
+        ],
+        "observaciones": "En un sistema operativo distribuido, los recursos de varias máquinas pueden presentarse al usuario como un solo sistema. Esta propiedad se denomina transparencia."
+      }
     },
     {
       "id": 10574,
       "bloque": 0,
       "tema": 0,
-      "texto": "¿Cuál es el PIRE de un sistema radiante, para un emisor con una potencia de transmisión de 47dBm, con una ganancia de antena de 20 dBi y unas pérdidas de 1 dB para el cableado?",
+      "texto": "¿Cuál es la potencia isotrópica radiada equivalente (PIRE) si el transmisor entrega 47 dBm, la antena tiene 20 dBi de ganancia y el cable introduce 1 dB de pérdidas?",
       "opciones": [
         "68 dBm",
         "28 dBm",
@@ -530042,13 +530107,36 @@
         "26 dBm"
       ],
       "respuesta_correcta": 2,
-      "comentarios": ""
+      "comentarios": "En escala logarítmica se suma la ganancia isotrópica de la antena y se restan las pérdidas del cable: 47 + 20 − 1 = 66 dBm.",
+      "clasificacion": {
+        "A1": [
+          "A1-114"
+        ],
+        "A2": [
+          "A2-IV-11"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "vigente",
+        "fecha": "2026-12-03",
+        "fuentes": [
+          {
+            "url": "https://www.itu.int/epublications/publication/itu-t-k-91-2024-01-guidance-for-assessment-evaluation-and-monitoring-of-human-exposure-to-radio-frequency-electromagnetic-fields",
+            "referencia": "UIT-T K.91, evaluación de PIRE"
+          }
+        ],
+        "observaciones": "En escala logarítmica se suma la ganancia isotrópica de la antena y se restan las pérdidas del cable: 47 + 20 − 1 = 66 dBm."
+      }
     },
     {
       "id": 10575,
       "bloque": 0,
       "tema": 0,
-      "texto": "Protocolo ligero que permite a programas dispersos sobre diferentes sistemas operativos interactuar entre ellos, incluso detrás de un cortafuegos:",
+      "texto": "¿Qué protocolo define un marco extensible basado en XML para intercambiar mensajes estructurados entre aplicaciones?",
       "opciones": [
         "CORBA",
         "SOAP",
@@ -530056,7 +530144,30 @@
         "DCOM"
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "SOAP 1.2 define la estructura del mensaje y su modelo de procesamiento. HTTP es uno de sus posibles transportes y el acceso depende de la política de red.",
+      "clasificacion": {
+        "A1": [
+          "A1-77"
+        ],
+        "A2": [
+          "A2-II-9"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-03",
+        "fuentes": [
+          {
+            "url": "https://www.w3.org/TR/soap12-part1/",
+            "referencia": "W3C, SOAP Version 1.2 Part 1: Messaging Framework"
+          }
+        ],
+        "observaciones": "SOAP 1.2 define la estructura del mensaje y su modelo de procesamiento. HTTP es uno de sus posibles transportes y el acceso depende de la política de red."
+      }
     },
     {
       "id": 10576,
