@@ -24793,3 +24793,9 @@ Revisión de 10476–10480 sobre MyBatis, puntos de salvaguarda SQL, geoparsing,
 Revisión de 10481–10485 sobre XPath, software libre, PKCS #10, transacciones ACID y el Geoportal IDEE. Véase el [registro 2036](cambios-lote-2036.json). Queda pendiente el cotejo con la academia.
 
 **10.480 con revisión registrada**, incluidas 150 pendientes, y **1.643 sin revisar**.
+
+## Lote 2037 — 3 de diciembre de 2026
+
+Revisión de 10486–10490 sobre seguridad de puertos SAN, agentes virtuales, gobernanza de datos, DataSet e iSCSI. Véase el [registro 2037](cambios-lote-2037.json). Queda pendiente el cotejo con la academia.
+
+**10.485 con revisión registrada**, incluidas 150 pendientes, y **1.638 sin revisar**.
