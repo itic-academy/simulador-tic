@@ -24823,3 +24823,9 @@ Revisión de 10501–10505 sobre AJAX, software libre, GNU GPL, computación uni
 Revisión de 10506–10510 sobre almacenamiento SAN, Web Workers, XSD, Tomcat y el modelo ráster. Véase el [registro 2041](cambios-lote-2041.json). Queda pendiente el cotejo con la academia.
 
 **10.505 con revisión registrada**, incluidas 150 pendientes, y **1.618 sin revisar**.
+
+## Lote 2042 — 3 de diciembre de 2026
+
+Revisión de 10511–10515 sobre X.500, gobierno de las TIC, entregas y despliegues en ITIL, OLA y CMMI. Véase el [registro 2042](cambios-lote-2042.json). Queda pendiente el cotejo con la academia.
+
+**10.510 con revisión registrada**, incluidas 150 pendientes, y **1.613 sin revisar**.
