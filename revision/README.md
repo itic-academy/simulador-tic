@@ -24487,3 +24487,9 @@ Revisión de 10221–10225 sobre regeneración de señales, Ethernet, UDP, TCP y
 Revisión de 10226–10230 sobre redes administrativas, TESTA, DOCSIS, PEM y rootkits. Véase el [registro 1985](cambios-lote-1985.json). Queda pendiente el cotejo con la academia.
 
 **10.225 con revisión registrada**, incluidas 150 pendientes, y **1.898 sin revisar**.
+
+## Lote 1986 — 3 de diciembre de 2026
+
+Revisión de 10231–10235 sobre centros de respaldo, retardo de comunicaciones, DAFO, planificación de sistemas y factores críticos de éxito. Véase el [registro 1986](cambios-lote-1986.json). Queda pendiente el cotejo con la academia.
+
+**10.230 con revisión registrada**, incluidas 150 pendientes, y **1.893 sin revisar**.
