@@ -24751,3 +24751,9 @@ Revisión de 10441–10445 sobre H.323, relaciones de confianza en AD DS, organi
 Revisión de 10446–10450 sobre mantenimiento de software, resolución en primera llamada, acuerdos de nivel de servicio, pliegos y bloqueo geográfico. Véase el [registro 2029](cambios-lote-2029.json). Queda pendiente el cotejo con la academia.
 
 **10.445 con revisión registrada**, incluidas 150 pendientes, y **1.678 sin revisar**.
+
+## Lote 2030 — 3 de diciembre de 2026
+
+Revisión de 10451–10455 sobre España Digital 2025, hardware, traducción de direcciones, JAXR y DSA. Véase el [registro 2030](cambios-lote-2030.json). Queda pendiente el cotejo con la academia.
+
+**10.450 con revisión registrada**, incluidas 150 pendientes, y **1.673 sin revisar**.
