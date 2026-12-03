@@ -24469,3 +24469,9 @@ Revisión de 10206–10210 sobre WCAG, política de firma y sello, intermediaci�
 Revisión de 10211–10215 sobre ADO.NET, Jakarta Connectors, aprendizaje por refuerzo y modelos de datos de los SIG. Véase el [registro 1982](cambios-lote-1982.json). Queda pendiente el cotejo con la academia.
 
 **10.210 con revisión registrada**, incluidas 150 pendientes, y **1.913 sin revisar**.
+
+## Lote 1983 — 3 de diciembre de 2026
+
+Revisión de 10216–10220 sobre DTD, tarjetas de proximidad, píxel de referencia, relaciones muchos a muchos y normalización. Véase el [registro 1983](cambios-lote-1983.json). Queda pendiente el cotejo con la academia.
+
+**10.215 con revisión registrada**, incluidas 150 pendientes, y **1.908 sin revisar**.
