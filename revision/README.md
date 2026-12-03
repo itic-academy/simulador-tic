@@ -24955,3 +24955,9 @@ Revisión de 10611–10615 sobre escritorios virtuales, derechos de autor de los
 Revisión de 10616–10620 sobre FairPlay Streaming, PlayReady, protección del código objeto, copias de seguridad y DRM. Véase el [registro 2063](cambios-lote-2063.json). Queda pendiente el cotejo con la academia.
 
 **10.615 con revisión registrada**, incluidas 150 pendientes, y **1.508 sin revisar**.
+
+## Lote 2064 — 3 de diciembre de 2026
+
+Revisión de 10621–10625 sobre inscripción, titularidad laboral, cómputo, alcance y duración de los derechos de autor de los programas. Véase el [registro 2064](cambios-lote-2064.json). Queda pendiente el cotejo con la academia.
+
+**10.620 con revisión registrada**, incluidas 150 pendientes, y **1.503 sin revisar**.
