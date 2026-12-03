@@ -24643,3 +24643,9 @@ Revisión de 10351–10355 sobre la transposición de la Directiva 2001/29/CE, l
 Revisión de 10356–10360 sobre CLR, JAXP, Mono, georreferenciación y cubos OLAP. Véase el [registro 2011](cambios-lote-2011.json). Queda pendiente el cotejo con la academia.
 
 **10.355 con revisión registrada**, incluidas 150 pendientes, y **1.768 sin revisar**.
+
+## Lote 2012 — 3 de diciembre de 2026
+
+Revisión de 10361–10365 sobre esquemas en copo de nieve, el modelo en espiral, la lluvia de ideas, UML e ISO/IEC 20000-1. Véase el [registro 2012](cambios-lote-2012.json). Queda pendiente el cotejo con la academia.
+
+**10.360 con revisión registrada**, incluidas 150 pendientes, y **1.763 sin revisar**.
