@@ -25195,3 +25195,9 @@ Revisión de 10811–10815 sobre TCP, prevención de intrusiones, notificaciones
 Revisión de 10816–10820 sobre iniciativa autonómica, excedencia por violencia de género, dependencia, RGPD y Schengen. Véase el [registro 2103](cambios-lote-2103.json). Queda pendiente el cotejo con la academia.
 
 **10.815 con revisión registrada**, incluidas 150 pendientes, y **1.308 sin revisar**.
+
+## Lote 2104 — 3 de diciembre de 2026
+
+Revisión de 10821–10825 sobre Maven, ORVE, agregación UML, procesos del ciclo de vida del software e inicio de sesión único. Véase el [registro 2104](cambios-lote-2104.json). Queda pendiente el cotejo con la academia.
+
+**10.820 con revisión registrada**, incluidas 150 pendientes, y **1.303 sin revisar**.
