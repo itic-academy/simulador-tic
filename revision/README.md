@@ -24547,3 +24547,9 @@ Revisión de 10271–10275 sobre ITIL 4, Drupal, segunda forma normal, REINA y r
 Revisión de 10276–10280 sobre NUMA, ISO/IEC 20000-1, pruebas de camino básico, Ethernet y NNTP. Véase el [registro 1995](cambios-lote-1995.json). Queda pendiente el cotejo con la academia.
 
 **10.275 con revisión registrada**, incluidas 150 pendientes, y **1.848 sin revisar**.
+
+## Lote 1996 — 3 de diciembre de 2026
+
+Revisión de 10281–10285 sobre conservación de información de servicios de confianza, CASE, OSI, nodos Kubernetes y direcciones IPv4 privadas. Véase el [registro 1996](cambios-lote-1996.json). Queda pendiente el cotejo con la academia.
+
+**10.280 con revisión registrada**, incluidas 150 pendientes, y **1.843 sin revisar**.
