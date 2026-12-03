@@ -24919,3 +24919,9 @@ Revisión de 10581–10585 sobre representación ordinaria del Estado, Tribunal 
 Revisión de 10586–10590 sobre balance de energía primaria, igualdad en las Administraciones y en la educación superior, prórroga de ERTE y dirección por objetivos. Véase el [registro 2057](cambios-lote-2057.json). Queda pendiente el cotejo con la academia.
 
 **10.585 con revisión registrada**, incluidas 150 pendientes, y **1.538 sin revisar**.
+
+## Lote 2058 — 3 de diciembre de 2026
+
+Revisión de 10591–10595 sobre e-EMGDE, SIR, SAS, planificación de Windows y modificadores de acceso de C#. Véase el [registro 2058](cambios-lote-2058.json). Queda pendiente el cotejo con la academia.
+
+**10.590 con revisión registrada**, incluidas 150 pendientes, y **1.533 sin revisar**.
