@@ -24577,3 +24577,9 @@ Revisión de 10296–10300 sobre GSM, PHP, el modelo en espiral, TESTA y los pro
 Revisión de 10301–10305 sobre puentes Ethernet, X.500, transporte TCP, ETL y modularidad. Véase el [registro 2000](cambios-lote-2000.json). Queda pendiente el cotejo con la academia.
 
 **10.300 con revisión registrada**, incluidas 150 pendientes, y **1.823 sin revisar**.
+
+## Lote 2001 — 3 de diciembre de 2026
+
+Revisión de 10306–10310 sobre consultas de medios, WCDMA, diseño de clases, TLS y selección multicriterio. Véase el [registro 2001](cambios-lote-2001.json). Queda pendiente el cotejo con la academia.
+
+**10.305 con revisión registrada**, incluidas 150 pendientes, y **1.818 sin revisar**.
