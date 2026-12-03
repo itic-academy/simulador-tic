@@ -25075,3 +25075,9 @@ Revisión de 10711–10715 sobre burocracia en Weber, FACe, VAN, índice de rent
 Revisión de 10716–10720 sobre criterios de evaluación de seguridad, origen de OpenStack, comentarios JCL, Android y SOA. Véase el [registro 2083](cambios-lote-2083.json). Queda pendiente el cotejo con la academia.
 
 **10.715 con revisión registrada**, incluidas 150 pendientes, y **1.408 sin revisar**.
+
+## Lote 2084 — 3 de diciembre de 2026
+
+Revisión de 10721–10725 sobre compatibilidad GPL, coberturas OGC, OLTP, clasificación de DSS y el modelo entidad-relación. Véase el [registro 2084](cambios-lote-2084.json). Queda pendiente el cotejo con la academia.
+
+**10.720 con revisión registrada**, incluidas 150 pendientes, y **1.403 sin revisar**.
