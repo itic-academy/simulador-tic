@@ -24607,3 +24607,9 @@ Revisión de 10321–10325 sobre el CGPJ, el municipio, los principios de la Adm
 Revisión de 10326–10330 sobre renuncia del personal funcionario, independencia del delegado de protección de datos, accesibilidad de intranets, sincronización horaria y ADO.NET. Véase el [registro 2005](cambios-lote-2005.json). Queda pendiente el cotejo con la academia.
 
 **10.325 con revisión registrada**, incluidas 150 pendientes, y **1.798 sin revisar**.
+
+## Lote 2006 — 3 de diciembre de 2026
+
+Revisión de 10331–10335 sobre LAMP, esquemas en estrella, XPDL, nombres distinguidos en LDAP y el modelo entidad-relación. Véase el [registro 2006](cambios-lote-2006.json). Queda pendiente el cotejo con la academia.
+
+**10.330 con revisión registrada**, incluidas 150 pendientes, y **1.793 sin revisar**.
