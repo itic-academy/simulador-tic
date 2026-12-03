@@ -24937,3 +24937,9 @@ Revisión de 10596–10600 sobre compilación en ASP.NET Web Forms, JasperReport
 Revisión de 10601–10605 sobre DFD, despliegue continuo, OSPFv2, capa de presentación e IEEE 802.11ac. Véase el [registro 2060](cambios-lote-2060.json). Queda pendiente el cotejo con la academia.
 
 **10.600 con revisión registrada**, incluidas 150 pendientes, y **1.523 sin revisar**.
+
+## Lote 2061 — 3 de diciembre de 2026
+
+Revisión de 10606–10610 sobre PLC, banda de TDT, DOCSIS, informes DMARC y CSIRT de referencia. Véase el [registro 2061](cambios-lote-2061.json). Queda pendiente el cotejo con la academia.
+
+**10.605 con revisión registrada**, incluidas 150 pendientes, y **1.518 sin revisar**.
