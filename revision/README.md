@@ -25039,3 +25039,9 @@ Revisión de 10681–10685 sobre esquemas en copo de nieve, GEISER, capa de enla
 Revisión de 10686–10690 sobre uso radioeléctrico, medidas del ENS, anuncios previos, recurso contencioso-administrativo y encomienda de gestión. Véase el [registro 2077](cambios-lote-2077.json). Queda pendiente el cotejo con la academia.
 
 **10.685 con revisión registrada**, incluidas 150 pendientes, y **1.438 sin revisar**.
+
+## Lote 2078 — 3 de diciembre de 2026
+
+Revisión de 10691–10695 sobre ciclo presupuestario, responsabilidad por el funcionamiento de la Justicia, recurso de alzada, Ley General Presupuestaria y decretos-leyes. Véase el [registro 2078](cambios-lote-2078.json). Queda pendiente el cotejo con la academia.
+
+**10.690 con revisión registrada**, incluidas 150 pendientes, y **1.433 sin revisar**.
