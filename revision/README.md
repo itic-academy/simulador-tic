@@ -24913,3 +24913,9 @@ Revisión de 10576–10580 sobre conectividad en España Digital 2026, Eclipse B
 Revisión de 10581–10585 sobre representación ordinaria del Estado, Tribunal Supremo, censura en la CEE, recursos administrativos y contenido de los convenios. Véase el [registro 2056](cambios-lote-2056.json). Queda pendiente el cotejo con la academia.
 
 **10.580 con revisión registrada**, incluidas 150 pendientes, y **1.543 sin revisar**.
+
+## Lote 2057 — 3 de diciembre de 2026
+
+Revisión de 10586–10590 sobre balance de energía primaria, igualdad en las Administraciones y en la educación superior, prórroga de ERTE y dirección por objetivos. Véase el [registro 2057](cambios-lote-2057.json). Queda pendiente el cotejo con la academia.
+
+**10.585 con revisión registrada**, incluidas 150 pendientes, y **1.538 sin revisar**.
