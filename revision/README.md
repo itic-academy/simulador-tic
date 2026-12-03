@@ -24625,3 +24625,9 @@ Revisión de 10336–10340 sobre encapsulación, modelado de datos en MÉTRICA, 
 Revisión de 10341–10345 sobre pasarelas HTTP, métricas de red, SAML, consolidación de servidores y KVM. Véase el [registro 2008](cambios-lote-2008.json). Queda pendiente el cotejo con la academia.
 
 **10.340 con revisión registrada**, incluidas 150 pendientes, y **1.783 sin revisar**.
+
+## Lote 2009 — 3 de diciembre de 2026
+
+Revisión de 10346–10350 sobre la Declaración Schuman, gestión ambiental ISO 14000, Kanban, SSD-AAPP y PROMETHEE. Se eliminó la dependencia de la versión 3 del SSD-AAPP en la pregunta 10349. Véase el [registro 2009](cambios-lote-2009.json). Queda pendiente el cotejo con la academia.
+
+**10.345 con revisión registrada**, incluidas 150 pendientes, y **1.778 sin revisar**.
