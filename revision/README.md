@@ -24409,3 +24409,9 @@ Revisión de 10156–10160 sobre firma digital, aislamiento SQL, Wound-Wait, Bit
 Revisión de 10161–10165 sobre segmentación, replicación de Active Directory, datos y operaciones ráster y Chromium. Véase el [registro 1972](cambios-lote-1972.json). Queda pendiente el cotejo con la academia.
 
 **10.160 con revisión registrada**, incluidas 150 pendientes, y **1.963 sin revisar**.
+
+## Lote 1973 — 3 de diciembre de 2026
+
+Revisión de 10166–10170 sobre WCF, almacenamiento OLAP, IBM IMS, estilos WMS y suspensión provisional de funcionarios. Véase el [registro 1973](cambios-lote-1973.json). Queda pendiente el cotejo con la academia.
+
+**10.165 con revisión registrada**, incluidas 150 pendientes, y **1.958 sin revisar**.
