@@ -24571,3 +24571,9 @@ Revisión de 10291–10295 sobre auditoría pública, BCE, prueba contencioso-ad
 Revisión de 10296–10300 sobre GSM, PHP, el modelo en espiral, TESTA y los protocolos de aplicación. Véase el [registro 1999](cambios-lote-1999.json). Queda pendiente el cotejo con la academia.
 
 **10.295 con revisión registrada**, incluidas 150 pendientes, y **1.828 sin revisar**.
+
+## Lote 2000 — 3 de diciembre de 2026
+
+Revisión de 10301–10305 sobre puentes Ethernet, X.500, transporte TCP, ETL y modularidad. Véase el [registro 2000](cambios-lote-2000.json). Queda pendiente el cotejo con la academia.
+
+**10.300 con revisión registrada**, incluidas 150 pendientes, y **1.823 sin revisar**.
