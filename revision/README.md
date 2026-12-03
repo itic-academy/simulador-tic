@@ -25045,3 +25045,9 @@ Revisión de 10686–10690 sobre uso radioeléctrico, medidas del ENS, anuncios 
 Revisión de 10691–10695 sobre ciclo presupuestario, responsabilidad por el funcionamiento de la Justicia, recurso de alzada, Ley General Presupuestaria y decretos-leyes. Véase el [registro 2078](cambios-lote-2078.json). Queda pendiente el cotejo con la academia.
 
 **10.690 con revisión registrada**, incluidas 150 pendientes, y **1.433 sin revisar**.
+
+## Lote 2079 — 3 de diciembre de 2026
+
+Revisión de 10696–10700 sobre convenios, reforma estatutaria, clases de tributos, dirección por objetivos y fuentes del ordenamiento. Véase el [registro 2079](cambios-lote-2079.json). Queda pendiente el cotejo con la academia.
+
+**10.695 con revisión registrada**, incluidas 150 pendientes, y **1.428 sin revisar**.
