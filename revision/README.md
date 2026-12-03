@@ -25135,3 +25135,9 @@ Revisión de 10761–10765 sobre FLAC, EFQM 2025, Common Criteria, ISO 9004 y el
 Revisión de 10766–10770 sobre premios de calidad en la gestión pública, autoevaluación y estructura del Modelo EFQM 2025, y acreditación nacional. Véase el [registro 2093](cambios-lote-2093.json). Queda pendiente el cotejo con la academia.
 
 **10.765 con revisión registrada**, incluidas 150 pendientes, y **1.358 sin revisar**.
+
+## Lote 2094 — 3 de diciembre de 2026
+
+Revisión de 10771–10775 sobre ISO 9004, CMMI-DEV v1.3, factores de revisión de McCall, certificación ISO 9001 y el marco de calidad en la Administración General del Estado. Véase el [registro 2094](cambios-lote-2094.json). Queda pendiente el cotejo con la academia.
+
+**10.770 con revisión registrada**, incluidas 150 pendientes, y **1.353 sin revisar**.
