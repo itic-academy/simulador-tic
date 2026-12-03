@@ -25009,3 +25009,9 @@ Revisión de 10656–10660 sobre inscripción, cómputo del plazo, transformaci�
 Revisión de 10661–10665 sobre reutilización de aplicaciones, duración de derechos, ODRL, competencia legislativa y presidencia española del Consejo de la UE. Véase el [registro 2072](cambios-lote-2072.json). Queda pendiente el cotejo con la academia.
 
 **10.660 con revisión registrada**, incluidas 150 pendientes, y **1.463 sin revisar**.
+
+## Lote 2073 — 3 de diciembre de 2026
+
+Revisión de 10666–10670 sobre mesas de contratación, perfección de contratos, CMIS, intermediación de datos y PoE+. Véase el [registro 2073](cambios-lote-2073.json). Queda pendiente el cotejo con la academia.
+
+**10.665 con revisión registrada**, incluidas 150 pendientes, y **1.458 sin revisar**.
