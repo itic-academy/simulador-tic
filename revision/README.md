@@ -24985,3 +24985,9 @@ Revisión de 10636–10640 sobre alcance del derecho de autor, patentes, reprodu
 Revisión de 10641–10645 sobre copia privada, SAM, GNU GPL, copia de seguridad y licencias PlayReady. Véase el [registro 2068](cambios-lote-2068.json). Queda pendiente el cotejo con la academia.
 
 **10.640 con revisión registrada**, incluidas 150 pendientes, y **1.483 sin revisar**.
+
+## Lote 2069 — 3 de diciembre de 2026
+
+Revisión de 10646–10650 sobre ODRL, obras en colaboración, protección de software, licencias DRM y medidas tecnológicas. Véase el [registro 2069](cambios-lote-2069.json). Queda pendiente el cotejo con la academia.
+
+**10.645 con revisión registrada**, incluidas 150 pendientes, y **1.478 sin revisar**.
