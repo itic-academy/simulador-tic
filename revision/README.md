@@ -24619,3 +24619,9 @@ Revisión de 10331–10335 sobre LAMP, esquemas en estrella, XPDL, nombres disti
 Revisión de 10336–10340 sobre encapsulación, modelado de datos en MÉTRICA, productividad, ciclo de vida en ITIL y capa de presentación OSI. Véase el [registro 2007](cambios-lote-2007.json). Queda pendiente el cotejo con la academia.
 
 **10.335 con revisión registrada**, incluidas 150 pendientes, y **1.788 sin revisar**.
+
+## Lote 2008 — 3 de diciembre de 2026
+
+Revisión de 10341–10345 sobre pasarelas HTTP, métricas de red, SAML, consolidación de servidores y KVM. Véase el [registro 2008](cambios-lote-2008.json). Queda pendiente el cotejo con la academia.
+
+**10.340 con revisión registrada**, incluidas 150 pendientes, y **1.783 sin revisar**.
