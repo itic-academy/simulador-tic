@@ -25153,3 +25153,9 @@ Revisión de 10776–10780 sobre la fundación EFQM, los criterios y el ámbito 
 Revisión de 10781–10785 sobre costes de calidad, gestión de incidencias ITIL 4, criterios EFQM 2025 y principios de gestión de la calidad de ISO 9000. Véase el [registro 2096](cambios-lote-2096.json). Queda pendiente el cotejo con la academia.
 
 **10.780 con revisión registrada**, incluidas 150 pendientes, y **1.343 sin revisar**.
+
+## Lote 2097 — 3 de diciembre de 2026
+
+Revisión de 10786–10790 sobre ISO 9004, EFQM 2013, contratación de emergencia y Fondo de Compensación. Véase el [registro 2097](cambios-lote-2097.json). Queda pendiente el cotejo con la academia.
+
+**10.785 con revisión registrada**, incluidas 150 pendientes, y **1.338 sin revisar**.
