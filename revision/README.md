@@ -24397,3 +24397,9 @@ Revisión de 10146–10150 sobre cifrado híbrido, computación en la nube, ADSI
 Revisión de 10151–10155 sobre nube privada, persistencia de entidades, RSA, cifrado simétrico y coherencia de caché. Véase el [registro 1970](cambios-lote-1970.json). Queda pendiente el cotejo con la academia.
 
 **10.150 con revisión registrada**, incluidas 150 pendientes, y **1.973 sin revisar**.
+
+## Lote 1971 — 3 de diciembre de 2026
+
+Revisión de 10156–10160 sobre firma digital, aislamiento SQL, Wound-Wait, BitLocker y RSS. Véase el [registro 1971](cambios-lote-1971.json). Queda pendiente el cotejo con la academia.
+
+**10.155 con revisión registrada**, incluidas 150 pendientes, y **1.968 sin revisar**.
