@@ -519351,49 +519351,116 @@
       "id": 10276,
       "bloque": 0,
       "tema": 0,
-      "texto": "En un sistema fuertemente acoplado (tightly coupled):",
+      "texto": "En una arquitectura NUMA de memoria compartida, ¿qué diferencia suele haber entre acceder a memoria local y remota?",
       "opciones": [
-        "Los procesadores solo pueden acceder a los recursos mas cercanos, que ellos controlan",
-        "Los procesadores pueden acceder a todos los recursos del sistema, mediante paso de mensajes",
-        "El acceso es posible directamente para todos los procesadores, a la misma velocidad",
-        "El acceso es posible directamente para todos los procesadores, pero con variaciones de velocidad según la memoria accedida"
+        "La memoria remota siempre es inaccesible.",
+        "Los accesos tienen siempre la misma latencia.",
+        "El acceso local suele tener menor latencia.",
+        "Solo puede accederse a memoria remota por Internet."
       ],
       "respuesta_correcta": 2,
-      "comentarios": ""
+      "comentarios": "En NUMA, la latencia depende de la ubicación de la memoria respecto del procesador. Cruzar nodos puede aumentar el tiempo de acceso.",
+      "clasificacion": {
+        "A1": [
+          "A1-54"
+        ],
+        "A2": [
+          "A2-II-1"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-03",
+        "fuentes": [
+          {
+            "url": "https://www.ibm.com/support/pages/ibm-aix-power10-performance-topics-0",
+            "referencia": "IBM, AIX on Power10 Performance Topics, NUMA"
+          }
+        ],
+        "observaciones": "En NUMA, la latencia depende de la ubicación de la memoria respecto del procesador. Cruzar nodos puede aumentar el tiempo de acceso."
+      }
     },
     {
       "id": 10277,
       "bloque": 0,
       "tema": 0,
-      "texto": "La norma ISO 20000:",
+      "texto": "¿Qué establece ISO/IEC 20000-1 para una organización?",
       "opciones": [
-        "No existe.",
-        "Es certificable para la organización.",
-        "No es certificable para la organización.",
-        "Está orientada a la gestión de servicios de tecnologías de la información."
+        "Requisitos para un sistema de gestión ambiental.",
+        "Requisitos para un sistema de gestión de servicios.",
+        "Requisitos para el diseño físico de una red Ethernet.",
+        "Requisitos para definir un lenguaje de programación."
       ],
-      "respuesta_correcta": 0,
-      "comentarios": ""
+      "respuesta_correcta": 1,
+      "comentarios": "La parte 1 especifica requisitos para establecer, implantar, mantener y mejorar un sistema de gestión de servicios.",
+      "clasificacion": {
+        "A1": [
+          "A1-106"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-03",
+        "fuentes": [
+          {
+            "url": "https://www.iso.org/standard/70636.html",
+            "referencia": "ISO/IEC 20000-1:2018, requisitos del sistema de gestión de servicios"
+          }
+        ],
+        "observaciones": "La parte 1 especifica requisitos para establecer, implantar, mantener y mejorar un sistema de gestión de servicios."
+      }
     },
     {
       "id": 10278,
       "bloque": 0,
       "tema": 0,
-      "texto": "Cuál de estas pruebas no es de caja negra:",
+      "texto": "¿Qué técnica de prueba se basa en identificar un conjunto de caminos independientes en el grafo de flujo de control?",
       "opciones": [
-        "Partición equivalente.",
-        "Tabla ortogonal.",
+        "Partición de equivalencia.",
         "Análisis de valores límite.",
+        "Pruebas de aceptación.",
         "Prueba de camino básico."
       ],
       "respuesta_correcta": 3,
-      "comentarios": ""
+      "comentarios": "La prueba de camino básico utiliza la estructura interna del programa para seleccionar caminos de ejecución.",
+      "clasificacion": {
+        "A1": [
+          "A1-96"
+        ],
+        "A2": [
+          "A2-III-7"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-03",
+        "fuentes": [
+          {
+            "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir5737.pdf#page=7",
+            "referencia": "NISTIR 5737, selección de caminos básicos"
+          }
+        ],
+        "observaciones": "La prueba de camino básico utiliza la estructura interna del programa para seleccionar caminos de ejecución."
+      }
     },
     {
       "id": 10279,
       "bloque": 0,
       "tema": 0,
-      "texto": "¿Qué protocolo de acceso al medio utiliza Ethernet?",
+      "texto": "¿Qué método de acceso con detección de colisiones utiliza Ethernet sobre un medio compartido en semidúplex?",
       "opciones": [
         "HDLC",
         "CSMA/CA",
@@ -519401,21 +519468,67 @@
         "MACA"
       ],
       "respuesta_correcta": 2,
-      "comentarios": ""
+      "comentarios": "CSMA/CD escucha el medio y detecta colisiones en el funcionamiento compartido en semidúplex. En un enlace Ethernet en dúplex completo no se emplea detección de colisiones.",
+      "clasificacion": {
+        "A1": [
+          "A1-110"
+        ],
+        "A2": [
+          "A2-IV-8"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-03",
+        "fuentes": [
+          {
+            "url": "https://www.ieee802.org/3/maint/email/msg00511.html",
+            "referencia": "IEEE 802.3 Working Group, alcance de Ethernet"
+          }
+        ],
+        "observaciones": "CSMA/CD escucha el medio y detecta colisiones en el funcionamiento compartido en semidúplex. En un enlace Ethernet en dúplex completo no se emplea detección de colisiones."
+      }
     },
     {
       "id": 10280,
       "bloque": 0,
       "tema": 0,
-      "texto": "Las siglas NNTP corresponden a:",
+      "texto": "¿Qué significan las siglas NNTP según el RFC 3977?",
       "opciones": [
-        "Native News Transport Protocol",
-        "Native Network Transport Protocol",
-        "Network News Transport Protocol",
-        "Todas las anteriores son falsas"
+        "Native News Transport Protocol.",
+        "Native Network Transport Protocol.",
+        "Network News Transfer Protocol.",
+        "Network Name Transfer Protocol."
       ],
       "respuesta_correcta": 2,
-      "comentarios": ""
+      "comentarios": "NNTP permite distribuir, consultar y publicar artículos de grupos de noticias. La T corresponde a Transfer.",
+      "clasificacion": {
+        "A1": [
+          "A1-122"
+        ],
+        "A2": [
+          "A2-IV-13"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-03",
+        "fuentes": [
+          {
+            "url": "https://www.rfc-editor.org/info/rfc3977/",
+            "referencia": "IETF, RFC 3977"
+          }
+        ],
+        "observaciones": "NNTP permite distribuir, consultar y publicar artículos de grupos de noticias. La T corresponde a Transfer."
+      }
     },
     {
       "id": 10281,

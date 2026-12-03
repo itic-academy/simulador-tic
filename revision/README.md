@@ -24541,3 +24541,9 @@ Revisión de 10266–10270 sobre distribución de CRL, acceso radio UMTS, versio
 Revisión de 10271–10275 sobre ITIL 4, Drupal, segunda forma normal, REINA y registro de puertos. Véase el [registro 1994](cambios-lote-1994.json). Queda pendiente el cotejo con la academia.
 
 **10.270 con revisión registrada**, incluidas 150 pendientes, y **1.853 sin revisar**.
+
+## Lote 1995 — 3 de diciembre de 2026
+
+Revisión de 10276–10280 sobre NUMA, ISO/IEC 20000-1, pruebas de camino básico, Ethernet y NNTP. Véase el [registro 1995](cambios-lote-1995.json). Queda pendiente el cotejo con la academia.
+
+**10.275 con revisión registrada**, incluidas 150 pendientes, y **1.848 sin revisar**.
