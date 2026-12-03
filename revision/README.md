@@ -24433,3 +24433,9 @@ Revisión de 10176–10180 sobre UMTS, LACP, el modelo en espiral, SNMPv2 y cifr
 Revisión de 10181–10185 sobre modernización de interfaces, holgura de proyectos, desplazamiento lógico, copia de seguridad de programas y BGP. Véase el [registro 1976](cambios-lote-1976.json). Queda pendiente el cotejo con la academia.
 
 **10.180 con revisión registrada**, incluidas 150 pendientes, y **1.943 sin revisar**.
+
+## Lote 1977 — 3 de diciembre de 2026
+
+Revisión de 10186–10190 sobre rendimiento, SNMPv3, metadatos de documento y expediente y Jini. Véase el [registro 1977](cambios-lote-1977.json). Queda pendiente el cotejo con la academia.
+
+**10.185 con revisión registrada**, incluidas 150 pendientes, y **1.938 sin revisar**.
