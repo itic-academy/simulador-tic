@@ -25213,3 +25213,9 @@ Revisión de 10826–10830 sobre TAW, calidad del producto, multifirma, Jakarta 
 Revisión de 10831–10835 sobre semáforos, autenticación, gestión documental, MIMO y paginación bajo demanda. Véase el [registro 2106](cambios-lote-2106.json). Queda pendiente el cotejo con la academia.
 
 **10.830 con revisión registrada**, incluidas 150 pendientes, y **1.293 sin revisar**.
+
+## Lote 2107 — 3 de diciembre de 2026
+
+Revisión de 10836–10840 sobre SFTP, ODBC, servicios TIC compartidos, ECMAScript 2015 y diagramas de secuencia UML. Véase el [registro 2107](cambios-lote-2107.json). Queda pendiente el cotejo con la academia.
+
+**10.835 con revisión registrada**, incluidas 150 pendientes, y **1.288 sin revisar**.
