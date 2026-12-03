@@ -24811,3 +24811,9 @@ Revisión de 10491–10495 sobre normalización, Euromethod, API, GIF89a y clasi
 Revisión de 10496–10500 sobre XPathNavigator, sindicación web, XML Signature, javac y tercera forma normal. Véase el [registro 2039](cambios-lote-2039.json). Queda pendiente el cotejo con la academia.
 
 **10.495 con revisión registrada**, incluidas 150 pendientes, y **1.628 sin revisar**.
+
+## Lote 2040 — 3 de diciembre de 2026
+
+Revisión de 10501–10505 sobre AJAX, software libre, GNU GPL, computación universal y lectura en Linux. Véase el [registro 2040](cambios-lote-2040.json). Queda pendiente el cotejo con la academia.
+
+**10.500 con revisión registrada**, incluidas 150 pendientes, y **1.623 sin revisar**.
