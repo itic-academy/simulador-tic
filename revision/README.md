@@ -24775,3 +24775,9 @@ Revisión de 10461–10465 sobre ITIL 4, BGP, HDLC, EuroDOCSIS y WS-Security. V�
 Revisión de 10466–10470 sobre repositorios de contenedores, comunicación digital institucional, SQL, planificación de consultas y Fibre Channel. Véase el [registro 2033](cambios-lote-2033.json). Queda pendiente el cotejo con la academia.
 
 **10.465 con revisión registrada**, incluidas 150 pendientes, y **1.658 sin revisar**.
+
+## Lote 2034 — 3 de diciembre de 2026
+
+Revisión de 10471–10475 sobre PKCS #12, bases documentales, RSA, modos de cifrado y Creative Commons. Véase el [registro 2034](cambios-lote-2034.json). Queda pendiente el cotejo con la academia.
+
+**10.470 con revisión registrada**, incluidas 150 pendientes, y **1.653 sin revisar**.
