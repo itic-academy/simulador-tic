@@ -24415,3 +24415,9 @@ Revisión de 10161–10165 sobre segmentación, replicación de Active Directory
 Revisión de 10166–10170 sobre WCF, almacenamiento OLAP, IBM IMS, estilos WMS y suspensión provisional de funcionarios. Véase el [registro 1973](cambios-lote-1973.json). Queda pendiente el cotejo con la academia.
 
 **10.165 con revisión registrada**, incluidas 150 pendientes, y **1.958 sin revisar**.
+
+## Lote 1974 — 3 de diciembre de 2026
+
+Revisión de 10171–10175 sobre Herzberg, convenios, emplazamiento contencioso-administrativo, JNDI y MÉTRICA v3. Véase el [registro 1974](cambios-lote-1974.json). Queda pendiente el cotejo con la academia.
+
+**10.170 con revisión registrada**, incluidas 150 pendientes, y **1.953 sin revisar**.
