@@ -24421,3 +24421,9 @@ Revisión de 10166–10170 sobre WCF, almacenamiento OLAP, IBM IMS, estilos WMS 
 Revisión de 10171–10175 sobre Herzberg, convenios, emplazamiento contencioso-administrativo, JNDI y MÉTRICA v3. Véase el [registro 1974](cambios-lote-1974.json). Queda pendiente el cotejo con la academia.
 
 **10.170 con revisión registrada**, incluidas 150 pendientes, y **1.953 sin revisar**.
+
+## Lote 1975 — 3 de diciembre de 2026
+
+Revisión de 10176–10180 sobre UMTS, LACP, el modelo en espiral, SNMPv2 y cifrado asimétrico. Véase el [registro 1975](cambios-lote-1975.json). Queda pendiente el cotejo con la academia.
+
+**10.175 con revisión registrada**, incluidas 150 pendientes, y **1.948 sin revisar**.
