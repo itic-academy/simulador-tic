@@ -24595,3 +24595,9 @@ Revisión de 10311–10315 sobre prototipado, multas en servicios de confianza, 
 Revisión de 10316–10320 sobre políticas de firma, contratos WCF, escenarios 5G, prototipos desechables y derechos de distribución de software. Véase el [registro 2003](cambios-lote-2003.json). Queda pendiente el cotejo con la academia.
 
 **10.315 con revisión registrada**, incluidas 150 pendientes, y **1.808 sin revisar**.
+
+## Lote 2004 — 3 de diciembre de 2026
+
+Revisión de 10321–10325 sobre el CGPJ, el municipio, los principios de la Administración, la condición de interesado y los contratos menores. Véase el [registro 2004](cambios-lote-2004.json). Queda pendiente el cotejo con la academia.
+
+**10.320 con revisión registrada**, incluidas 150 pendientes, y **1.803 sin revisar**.
