@@ -24475,3 +24475,9 @@ Revisión de 10211–10215 sobre ADO.NET, Jakarta Connectors, aprendizaje por re
 Revisión de 10216–10220 sobre DTD, tarjetas de proximidad, píxel de referencia, relaciones muchos a muchos y normalización. Véase el [registro 1983](cambios-lote-1983.json). Queda pendiente el cotejo con la academia.
 
 **10.215 con revisión registrada**, incluidas 150 pendientes, y **1.908 sin revisar**.
+
+## Lote 1984 — 3 de diciembre de 2026
+
+Revisión de 10221–10225 sobre regeneración de señales, Ethernet, UDP, TCP y CRC. Véase el [registro 1984](cambios-lote-1984.json). Queda pendiente el cotejo con la academia.
+
+**10.220 con revisión registrada**, incluidas 150 pendientes, y **1.903 sin revisar**.
