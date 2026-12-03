@@ -25207,3 +25207,9 @@ Revisión de 10821–10825 sobre Maven, ORVE, agregación UML, procesos del cicl
 Revisión de 10826–10830 sobre TAW, calidad del producto, multifirma, Jakarta Servlet y herramientas CASE. Véase el [registro 2105](cambios-lote-2105.json). Queda pendiente el cotejo con la academia.
 
 **10.825 con revisión registrada**, incluidas 150 pendientes, y **1.298 sin revisar**.
+
+## Lote 2106 — 3 de diciembre de 2026
+
+Revisión de 10831–10835 sobre semáforos, autenticación, gestión documental, MIMO y paginación bajo demanda. Véase el [registro 2106](cambios-lote-2106.json). Queda pendiente el cotejo con la academia.
+
+**10.830 con revisión registrada**, incluidas 150 pendientes, y **1.293 sin revisar**.

@@ -1,0 +1,274 @@
+{
+  "fecha": "2026-12-03",
+  "alcance": "IDs 10831–10835; revisión individual con fuentes y pendientes explícitos.",
+  "cambios": [
+    {
+      "id": 10831,
+      "original": {
+        "id": 10831,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "Los problemas de exclusión mutua entre procesos:",
+        "opciones": [
+          "Se centran en tres grandes áreas: la exclusión mutua, el manejo de interrupciones y el 'dead lock'",
+          "Los resuelve el núcleo del sistema operativo mediante la función de dispatching",
+          "Afectan a la protección de datos en memoria y se resuelven dotando al hardware de una serie de instrucciones privilegiadas que gestiona el núcleo del sistema operativo",
+          "Se resuelven mediante la implementación de semáforos"
+        ],
+        "respuesta_correcta": 3,
+        "comentarios": ""
+      },
+      "actualizada": {
+        "id": 10831,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "Dos procesos usan un semáforo inicializado a 1 y solo acceden a la sección crítica después de que sem_wait termine correctamente. ¿Qué ocurre si el segundo llama a sem_wait mientras el contador vale cero?",
+        "opciones": [
+          "Entra también en la sección crítica.",
+          "Incrementa el contador y entra.",
+          "Desaloja al primer proceso de la sección crítica.",
+          "Espera hasta que pueda decrementar el semáforo, salvo que se interrumpa la llamada."
+        ],
+        "respuesta_correcta": 3,
+        "comentarios": "El primer proceso decrementa el contador al entrar. El segundo espera mientras el valor sea cero. Al liberar el semáforo, vuelve a ser posible adquirirlo.",
+        "clasificacion": {
+          "A1": [
+            "A1-59"
+          ],
+          "A2": [
+            "A2-II-2"
+          ],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [],
+        "revision": {
+          "estado": "corregida",
+          "fecha": "2026-12-03",
+          "fuentes": [
+            {
+              "url": "https://www.kernel.org/pub/linux/docs/man-pages/book/man-pages-6.7.pdf#page=1748",
+              "referencia": "Linux man-pages, sem_wait(3)"
+            }
+          ],
+          "observaciones": "El primer proceso decrementa el contador al entrar. El segundo espera mientras el valor sea cero. Al liberar el semáforo, vuelve a ser posible adquirirlo."
+        }
+      }
+    },
+    {
+      "id": 10832,
+      "original": {
+        "id": 10832,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "La autenticación consiste en:",
+        "opciones": [
+          "Comprobar los permisos del usuario",
+          "Comprobar que los datos no han sido alterados en una comunicación",
+          "Garantizar que ninguna de las partes pueda negar una operación realizada",
+          "Comprobar la identidad del usuario"
+        ],
+        "respuesta_correcta": 3,
+        "comentarios": ""
+      },
+      "actualizada": {
+        "id": 10832,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "¿En qué consiste la autenticación de la identidad de un usuario?",
+        "opciones": [
+          "Comprobar qué permisos tiene asignados.",
+          "Comprobar la integridad de un mensaje.",
+          "Aportar pruebas de una operación para evitar su repudio.",
+          "Verificar la identidad que afirma tener."
+        ],
+        "respuesta_correcta": 3,
+        "comentarios": "La autenticación verifica la identidad declarada. La autorización determina los recursos y las acciones a los que se permite acceder.",
+        "clasificacion": {
+          "A1": [
+            "A1-80"
+          ],
+          "A2": [
+            "A2-I-9"
+          ],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [],
+        "revision": {
+          "estado": "corregida",
+          "fecha": "2026-12-03",
+          "fuentes": [
+            {
+              "url": "https://csrc.nist.gov/glossary/term/Identity_authentication",
+              "referencia": "NIST CSRC Glossary, Identity authentication"
+            }
+          ],
+          "observaciones": "La autenticación verifica la identidad declarada. La autorización determina los recursos y las acciones a los que se permite acceder."
+        }
+      }
+    },
+    {
+      "id": 10833,
+      "original": {
+        "id": 10833,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "Un gestor documental:",
+        "opciones": [
+          "permite crear publicaciones a partir del contenido gestionado",
+          "incluye funcionalidades propias de un gestor de contenidos",
+          "se encarga de la gestión y organización de documentación generada por otras aplicaciones",
+          "ninguna de las anteriores"
+        ],
+        "respuesta_correcta": 2,
+        "comentarios": ""
+      },
+      "actualizada": {
+        "id": 10833,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "¿Qué función es propia de un sistema de gestión documental?",
+        "opciones": [
+          "Asignar direcciones IP a los equipos que crean documentos.",
+          "Compilar el código de las aplicaciones que generan documentos.",
+          "Organizar, conservar y facilitar la recuperación de documentos a lo largo de su ciclo de vida.",
+          "Medir la capacidad de los enlaces por los que se transfieren documentos."
+        ],
+        "respuesta_correcta": 2,
+        "comentarios": "Un gestor documental ayuda a almacenar, clasificar, recuperar y controlar los documentos y sus versiones.",
+        "clasificacion": {
+          "A1": [
+            "A1-104"
+          ],
+          "A2": [
+            "A2-II-16"
+          ],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [],
+        "revision": {
+          "estado": "corregida",
+          "fecha": "2026-12-03",
+          "fuentes": [
+            {
+              "url": "https://learn.microsoft.com/en-us/sharepoint/governance/document-management-in-sharepoint-server",
+              "referencia": "Microsoft Learn, Document management in SharePoint Server"
+            }
+          ],
+          "observaciones": "Un gestor documental ayuda a almacenar, clasificar, recuperar y controlar los documentos y sus versiones."
+        }
+      }
+    },
+    {
+      "id": 10834,
+      "original": {
+        "id": 10834,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "¿Qué nombre recibe la tecnología empleada por IEEE 802.11n basada en la multiplexación espacial y en el uso de varias antenas transmisoras y receptoras para mejorar el desempeño del sistema?",
+        "opciones": [
+          "MIMO.",
+          "DSSS.",
+          "Channel Bonding.",
+          "FHSS."
+        ],
+        "respuesta_correcta": 0,
+        "comentarios": ""
+      },
+      "actualizada": {
+        "id": 10834,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "¿Qué tecnología usa varias antenas transmisoras y receptoras y permite multiplexar flujos espaciales en IEEE 802.11n?",
+        "opciones": [
+          "MIMO.",
+          "DSSS.",
+          "Agrupación de canales.",
+          "FHSS."
+        ],
+        "respuesta_correcta": 0,
+        "comentarios": "MIMO utiliza varias antenas. Con multiplexación espacial puede transmitir distintos flujos de datos en paralelo por el mismo canal radioeléctrico.",
+        "clasificacion": {
+          "A1": [
+            "A1-114"
+          ],
+          "A2": [],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [],
+        "revision": {
+          "estado": "corregida",
+          "fecha": "2026-12-03",
+          "fuentes": [
+            {
+              "url": "https://www.cisco.com/c/dam/global/da_dk/assets/pdfs/cisco-tech-update_wireless-update_maj2013.pdf#page=15",
+              "referencia": "Cisco, Review of 802.11n MIMO terminology"
+            }
+          ],
+          "observaciones": "MIMO utiliza varias antenas. Con multiplexación espacial puede transmitir distintos flujos de datos en paralelo por el mismo canal radioeléctrico."
+        }
+      }
+    },
+    {
+      "id": 10835,
+      "original": {
+        "id": 10835,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "Sobre la estrategia para cargar páginas (o segmentos) a la memoria RAM, se usan comúnmente dos estrategias: carga de páginas por demanda y carga de páginas anticipada. La estrategia de carga por demanda consiste en que:",
+        "opciones": [
+          "Las páginas solamente son llevadas a RAM si fueron solicitadas, es decir, si se hizo referencia a una dirección situada dentro de ellas.",
+          "Se trata de predecir qué páginas serán solicitadas en el futuro inmediato y cargarlas de antemano, para que cuando se pidan ya no ocurran fallos de página.",
+          "Se aproveche el fenómeno de localidad y que las páginas que se cargan previamente sean aquéllas que contienen direcciones contiguas a la dirección que se acaba de referenciar.",
+          "Cuando se hace referencia a una dirección cuya página ya está en RAM, se cargan algunas páginas adyacentes."
+        ],
+        "respuesta_correcta": 0,
+        "comentarios": ""
+      },
+      "actualizada": {
+        "id": 10835,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "En paginación bajo demanda, ¿qué ocurre si un proceso referencia una página válida que no está residente en memoria física?",
+        "opciones": [
+          "Se produce un fallo de página y el sistema incorpora la página a memoria física si puede resolverlo.",
+          "El proceso únicamente puede seguir si la página se precargó al abrir el programa.",
+          "El sistema interpreta siempre la referencia como acceso a una dirección inválida.",
+          "El sistema carga obligatoriamente todas las páginas vecinas antes de atender la referencia."
+        ],
+        "respuesta_correcta": 0,
+        "comentarios": "La referencia provoca un fallo de página. Para resolverlo el sistema puede recuperar la página desde almacenamiento, reutilizar una copia ya cargada o preparar una página inicializada a cero, según el caso.",
+        "clasificacion": {
+          "A1": [
+            "A1-59"
+          ],
+          "A2": [
+            "A2-II-2"
+          ],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [],
+        "revision": {
+          "estado": "corregida",
+          "fecha": "2026-12-03",
+          "fuentes": [
+            {
+              "url": "https://learn.microsoft.com/en-us/windows/win32/memory/working-set",
+              "referencia": "Microsoft Learn, Working Set"
+            }
+          ],
+          "observaciones": "La referencia provoca un fallo de página. Para resolverlo el sistema puede recuperar la página desde almacenamiento, reutilizar una copia ya cargada o preparar una página inicializada a cero, según el caso."
+        }
+      }
+    }
+  ]
+}
