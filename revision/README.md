@@ -25063,3 +25063,9 @@ Revisión de 10701–10705 sobre capacidad de los menores, lesividad, reposició
 Revisión de 10706–10710 sobre estructura ministerial, principios de actuación, evaluación de servicios, liderazgo transaccional y primera declaración de servicios compartidos. Véase el [registro 2081](cambios-lote-2081.json). Queda pendiente el cotejo con la academia.
 
 **10.705 con revisión registrada**, incluidas 150 pendientes, y **1.418 sin revisar**.
+
+## Lote 2082 — 3 de diciembre de 2026
+
+Revisión de 10711–10715 sobre burocracia en Weber, FACe, VAN, índice de rentabilidad y normalización europea. Véase el [registro 2082](cambios-lote-2082.json). Queda pendiente el cotejo con la academia.
+
+**10.710 con revisión registrada**, incluidas 150 pendientes, y **1.413 sin revisar**.
