@@ -24991,3 +24991,9 @@ Revisión de 10641–10645 sobre copia privada, SAM, GNU GPL, copia de seguridad
 Revisión de 10646–10650 sobre ODRL, obras en colaboración, protección de software, licencias DRM y medidas tecnológicas. Véase el [registro 2069](cambios-lote-2069.json). Queda pendiente el cotejo con la academia.
 
 **10.645 con revisión registrada**, incluidas 150 pendientes, y **1.478 sin revisar**.
+
+## Lote 2070 — 3 de diciembre de 2026
+
+Revisión de 10651–10655 sobre agotamiento del derecho de distribución, derechos morales, duración, GNU GPL y BSA. Véase el [registro 2070](cambios-lote-2070.json). Queda pendiente el cotejo con la academia.
+
+**10.650 con revisión registrada**, incluidas 150 pendientes, y **1.473 sin revisar**.
