@@ -24403,3 +24403,9 @@ Revisión de 10151–10155 sobre nube privada, persistencia de entidades, RSA, c
 Revisión de 10156–10160 sobre firma digital, aislamiento SQL, Wound-Wait, BitLocker y RSS. Véase el [registro 1971](cambios-lote-1971.json). Queda pendiente el cotejo con la academia.
 
 **10.155 con revisión registrada**, incluidas 150 pendientes, y **1.968 sin revisar**.
+
+## Lote 1972 — 3 de diciembre de 2026
+
+Revisión de 10161–10165 sobre segmentación, replicación de Active Directory, datos y operaciones ráster y Chromium. Véase el [registro 1972](cambios-lote-1972.json). Queda pendiente el cotejo con la academia.
+
+**10.160 con revisión registrada**, incluidas 150 pendientes, y **1.963 sin revisar**.

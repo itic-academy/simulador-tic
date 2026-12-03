@@ -1,0 +1,271 @@
+{
+  "fecha": "2026-12-03",
+  "alcance": "IDs 10161–10165; revisión individual con fuentes y pendientes explícitos.",
+  "cambios": [
+    {
+      "id": 10161,
+      "original": {
+        "id": 10161,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "En un sistema de segmentación, los segmentos que necesitan los programas pueden no estar residentes en la memoria principal. Esta situación se indica haciendo uso del:",
+        "opciones": [
+          "Bit de segmentación.",
+          "Bit de ausencia.",
+          "Bit de presencia.",
+          "Bit de petición."
+        ],
+        "respuesta_correcta": 2,
+        "comentarios": ""
+      },
+      "actualizada": {
+        "id": 10161,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "En IA-32, ¿qué bit del descriptor de segmento indica si el segmento está presente en memoria?",
+        "opciones": [
+          "Bit de segmentación.",
+          "Bit de ausencia.",
+          "Bit de presencia.",
+          "Bit de petición."
+        ],
+        "respuesta_correcta": 2,
+        "comentarios": "El bit P indica la presencia del segmento. Si P vale cero, el descriptor indica que el segmento no está presente.",
+        "clasificacion": {
+          "A1": [
+            "A1-59"
+          ],
+          "A2": [
+            "A2-II-2"
+          ],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [],
+        "revision": {
+          "estado": "corregida",
+          "fecha": "2026-12-03",
+          "fuentes": [
+            {
+              "url": "https://www.intel.com/content/dam/www/public/us/en/documents/manuals/64-ia-32-architectures-software-developer-vol-3a-part-1-manual.pdf#page=99",
+              "referencia": "Intel IA-32 Software Developer’s Manual, descriptor de segmento"
+            }
+          ],
+          "observaciones": "El bit P indica la presencia del segmento. Si P vale cero, el descriptor indica que el segmento no está presente."
+        }
+      }
+    },
+    {
+      "id": 10162,
+      "original": {
+        "id": 10162,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "Indique la respuesta correcta en las siguientes afirmaciones respecto al Directorio Activo:",
+        "opciones": [
+          "Cuando un dominio se une a un árbol de dominio se establece automáticamente una relación de confianza transitiva unidireccional entre el dominio y su primario del árbol",
+          "Cuando un dominio se une a un árbol de dominio no se establece automáticamente una relación de confianza transitiva bidireccional entre el dominio y su primario del árbol",
+          "El sistema de replicación de Active Directory utiliza números de secuencia de actualizaciones",
+          "Para la propagación de actualizaciones de Active Directory, Windows Server 2003 proporciona sincronización temporal distribuida"
+        ],
+        "respuesta_correcta": 2,
+        "comentarios": ""
+      },
+      "actualizada": {
+        "id": 10162,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "¿Qué numeración usa un controlador de dominio de Active Directory para identificar actualizaciones locales a efectos de replicación?",
+        "opciones": [
+          "Números de puerto TCP.",
+          "Identificadores de sesión Kerberos.",
+          "Números de secuencia de actualización (USN).",
+          "Marcas de tiempo universales como único identificador."
+        ],
+        "respuesta_correcta": 2,
+        "comentarios": "Cada controlador incrementa sus USN conforme registra cambios. La replicación los utiliza junto con el identificador de invocación para seguir las actualizaciones.",
+        "clasificacion": {
+          "A1": [
+            "A1-61",
+            "A1-122"
+          ],
+          "A2": [
+            "A2-IV-1"
+          ],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [],
+        "revision": {
+          "estado": "corregida",
+          "fecha": "2026-12-03",
+          "fuentes": [
+            {
+              "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/introduction-to-active-directory-domain-services-ad-ds-virtualization-level-100",
+              "referencia": "Microsoft Learn, replicación de AD DS y USN"
+            }
+          ],
+          "observaciones": "Cada controlador incrementa sus USN conforme registra cambios. La replicación los utiliza junto con el identificador de invocación para seguir las actualizaciones."
+        }
+      }
+    },
+    {
+      "id": 10163,
+      "original": {
+        "id": 10163,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "Indique cuál de los siguientes es un modelo de almacenamiento de datos en un Sistema de Información Geográfica (SIG):",
+        "opciones": [
+          "Modelo raster",
+          "Modelo de superposición de mapas",
+          "Modelo dublincore",
+          "Modelo geoparser"
+        ],
+        "respuesta_correcta": 0,
+        "comentarios": ""
+      },
+      "actualizada": {
+        "id": 10163,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "¿Qué modelo de datos de un SIG representa el espacio mediante una cuadrícula de celdas con valores?",
+        "opciones": [
+          "Modelo ráster.",
+          "Modelo vectorial de puntos.",
+          "Modelo vectorial de líneas.",
+          "Modelo vectorial de polígonos."
+        ],
+        "respuesta_correcta": 0,
+        "comentarios": "El modelo ráster asocia valores a los píxeles de una cuadrícula. Por ejemplo, cada celda puede almacenar una elevación.",
+        "clasificacion": {
+          "A1": [
+            "A1-74"
+          ],
+          "A2": [],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [],
+        "revision": {
+          "estado": "corregida",
+          "fecha": "2026-12-03",
+          "fuentes": [
+            {
+              "url": "https://docs.qgis.org/4.4/en/docs/user_manual/working_with_raster/raster_analysis.html",
+              "referencia": "QGIS, análisis ráster"
+            }
+          ],
+          "observaciones": "El modelo ráster asocia valores a los píxeles de una cuadrícula. Por ejemplo, cada celda puede almacenar una elevación."
+        }
+      }
+    },
+    {
+      "id": 10164,
+      "original": {
+        "id": 10164,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "En un sistema de información geográfica tipo ráster, indique cuál de las siguientes es una operación con varias capas:",
+        "opciones": [
+          "Vectorización.",
+          "Filtrado.",
+          "Scanning.",
+          "Overlay."
+        ],
+        "respuesta_correcta": 3,
+        "comentarios": ""
+      },
+      "actualizada": {
+        "id": 10164,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "¿Qué operación de la calculadora ráster de QGIS requiere dos capas de entrada?",
+        "opciones": [
+          "Multiplicar todos los valores de una capa por una constante.",
+          "Reclasificar una capa con un umbral fijo.",
+          "Calcular el valor absoluto de los píxeles de una capa.",
+          "Sumar los valores de celdas correspondientes de dos capas ráster."
+        ],
+        "respuesta_correcta": 3,
+        "comentarios": "La suma de dos capas combina los valores de ambas entradas para producir una capa de salida.",
+        "clasificacion": {
+          "A1": [
+            "A1-74"
+          ],
+          "A2": [],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [],
+        "revision": {
+          "estado": "corregida",
+          "fecha": "2026-12-03",
+          "fuentes": [
+            {
+              "url": "https://docs.qgis.org/testing/en/docs/training_manual/processing/no_data.html",
+              "referencia": "QGIS Training Manual, calculadora ráster"
+            }
+          ],
+          "observaciones": "La suma de dos capas combina los valores de ambas entradas para producir una capa de salida."
+        }
+      }
+    },
+    {
+      "id": 10165,
+      "original": {
+        "id": 10165,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "¿Qué es Chromium?",
+        "opciones": [
+          "Chromium es un plugin de Google Chrome para mejorar la seguridad y bloquear sistemas de telemetría",
+          "Chromium es un navegador web de código abierto desarrollado por Google",
+          "Chromium es la versión antigua de Microsoft Edge",
+          "Chromium es la nueva versión de Selenium enfocada realizar pruebas E2E en entornos modernos con HTML5, JavaScript y CSS3"
+        ],
+        "respuesta_correcta": 1,
+        "comentarios": ""
+      },
+      "actualizada": {
+        "id": 10165,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "¿Qué es Chromium según la descripción oficial del proyecto?",
+        "opciones": [
+          "Una extensión de seguridad para Chrome.",
+          "Un proyecto de navegador web de código abierto.",
+          "Una versión antigua de Microsoft Edge.",
+          "Una versión de Selenium."
+        ],
+        "respuesta_correcta": 1,
+        "comentarios": "Chromium es un proyecto de navegador web de código abierto.",
+        "clasificacion": {
+          "A1": [
+            "A1-77"
+          ],
+          "A2": [],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [],
+        "revision": {
+          "estado": "corregida",
+          "fecha": "2026-12-03",
+          "fuentes": [
+            {
+              "url": "https://www.chromium.org/Home/",
+              "referencia": "The Chromium Projects, Chromium"
+            }
+          ],
+          "observaciones": "Chromium es un proyecto de navegador web de código abierto."
+        }
+      }
+    }
+  ]
+}
