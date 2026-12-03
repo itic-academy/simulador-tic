@@ -25021,3 +25021,9 @@ Revisión de 10666–10670 sobre mesas de contratación, perfección de contrato
 Revisión de 10671–10675 sobre Jakarta Persistence, capas SIG, POP3 con TLS implícito, iframe y SGML. Véase el [registro 2074](cambios-lote-2074.json). Queda pendiente el cotejo con la academia.
 
 **10.670 con revisión registrada**, incluidas 150 pendientes, y **1.453 sin revisar**.
+
+## Lote 2075 — 3 de diciembre de 2026
+
+Revisión de 10676–10680 sobre Scrum, Modelo EFQM 2025, prevención de inyección SQL, ESP y extrapolación en MÉTRICA v3. Véase el [registro 2075](cambios-lote-2075.json). Queda pendiente el cotejo con la academia.
+
+**10.675 con revisión registrada**, incluidas 150 pendientes, y **1.448 sin revisar**.
