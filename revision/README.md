@@ -25249,3 +25249,9 @@ Revisión de 10856–10860 sobre TESTA, Quicksort, restricciones en Protégé, C
 Revisión de 10861–10865 sobre licencias de software en contratación pública, portabilidad de Java, detección de colisiones, demonios Unix y BitLocker. Véase el [registro 2112](cambios-lote-2112.json). Queda pendiente el cotejo con la academia.
 
 **10.860 con revisión registrada**, incluidas 150 pendientes, y **1.263 sin revisar**.
+
+## Lote 2113 — 4 de diciembre de 2026
+
+Revisión de 10866–10870 sobre desarrollo basado en componentes, viabilidad en MÉTRICA v3, reajuste en WCAG 2.2, POP3 y Cleanroom. Véase el [registro 2113](cambios-lote-2113.json). Queda pendiente el cotejo con la academia.
+
+**10.865 con revisión registrada**, incluidas 150 pendientes, y **1.258 sin revisar**.
