@@ -24931,3 +24931,9 @@ Revisión de 10591–10595 sobre e-EMGDE, SIR, SAS, planificación de Windows y 
 Revisión de 10596–10600 sobre compilación en ASP.NET Web Forms, JasperReports, HTML, buena formación XML y VML. Véase el [registro 2059](cambios-lote-2059.json). Queda pendiente el cotejo con la academia.
 
 **10.595 con revisión registrada**, incluidas 150 pendientes, y **1.528 sin revisar**.
+
+## Lote 2060 — 3 de diciembre de 2026
+
+Revisión de 10601–10605 sobre DFD, despliegue continuo, OSPFv2, capa de presentación e IEEE 802.11ac. Véase el [registro 2060](cambios-lote-2060.json). Queda pendiente el cotejo con la academia.
+
+**10.600 con revisión registrada**, incluidas 150 pendientes, y **1.523 sin revisar**.
