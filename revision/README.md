@@ -24631,3 +24631,9 @@ Revisión de 10341–10345 sobre pasarelas HTTP, métricas de red, SAML, consoli
 Revisión de 10346–10350 sobre la Declaración Schuman, gestión ambiental ISO 14000, Kanban, SSD-AAPP y PROMETHEE. Se eliminó la dependencia de la versión 3 del SSD-AAPP en la pregunta 10349. Véase el [registro 2009](cambios-lote-2009.json). Queda pendiente el cotejo con la academia.
 
 **10.345 con revisión registrada**, incluidas 150 pendientes, y **1.778 sin revisar**.
+
+## Lote 2010 — 3 de diciembre de 2026
+
+Revisión de 10351–10355 sobre la transposición de la Directiva 2001/29/CE, las pautas WAI, la accesibilidad universal, la conservación de documentos electrónicos y el reemplazo de páginas. Véase el [registro 2010](cambios-lote-2010.json). Queda pendiente el cotejo con la academia.
+
+**10.350 con revisión registrada**, incluidas 150 pendientes, y **1.773 sin revisar**.
