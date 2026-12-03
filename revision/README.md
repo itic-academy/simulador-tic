@@ -25225,3 +25225,9 @@ Revisión de 10836–10840 sobre SFTP, ODBC, servicios TIC compartidos, ECMAScri
 Revisión de 10841–10845 sobre Seguridad Social, interoperabilidad europea, medios propios, personal directivo y acción de cesación. Véase el [registro 2108](cambios-lote-2108.json). Queda pendiente el cotejo con la academia.
 
 **10.840 con revisión registrada**, incluidas 150 pendientes, y **1.283 sin revisar**.
+
+## Lote 2109 — 3 de diciembre de 2026
+
+Revisión de 10846–10850 sobre desempleo cíclico, personal directivo, subdirecciones generales, Defensor del Pueblo y generaciones de crédito. Véase el [registro 2109](cambios-lote-2109.json). Queda pendiente el cotejo con la academia.
+
+**10.845 con revisión registrada**, incluidas 150 pendientes, y **1.278 sin revisar**.
