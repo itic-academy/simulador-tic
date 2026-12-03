@@ -24841,3 +24841,9 @@ Revisión de 10516–10520 sobre el sistema de valor, los principios guía, el c
 Revisión de 10521–10525 sobre RACI, continuidad en COBIT 5 y transición, reutilización y autorización de cambios en ITIL. Véase el [registro 2044](cambios-lote-2044.json). Queda pendiente el cotejo con la academia.
 
 **10.520 con revisión registrada**, incluidas 150 pendientes, y **1.603 sin revisar**.
+
+## Lote 2045 — 3 de diciembre de 2026
+
+Revisión de 10526–10530 sobre mejora continua, continuidad de negocio, dominios COBIT, RACI y KPO. Véase el [registro 2045](cambios-lote-2045.json). Queda pendiente el cotejo con la academia.
+
+**10.525 con revisión registrada**, incluidas 150 pendientes, y **1.598 sin revisar**.
