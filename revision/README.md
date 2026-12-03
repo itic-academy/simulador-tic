@@ -25003,3 +25003,9 @@ Revisión de 10651–10655 sobre agotamiento del derecho de distribución, derec
 Revisión de 10656–10660 sobre inscripción, cómputo del plazo, transformación, depósito de código fuente e infracción de derechos. Véase el [registro 2071](cambios-lote-2071.json). Queda pendiente el cotejo con la academia.
 
 **10.655 con revisión registrada**, incluidas 150 pendientes, y **1.468 sin revisar**.
+
+## Lote 2072 — 3 de diciembre de 2026
+
+Revisión de 10661–10665 sobre reutilización de aplicaciones, duración de derechos, ODRL, competencia legislativa y presidencia española del Consejo de la UE. Véase el [registro 2072](cambios-lote-2072.json). Queda pendiente el cotejo con la academia.
+
+**10.660 con revisión registrada**, incluidas 150 pendientes, y **1.463 sin revisar**.
