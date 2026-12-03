@@ -25255,3 +25255,9 @@ Revisión de 10861–10865 sobre licencias de software en contratación pública
 Revisión de 10866–10870 sobre desarrollo basado en componentes, viabilidad en MÉTRICA v3, reajuste en WCAG 2.2, POP3 y Cleanroom. Véase el [registro 2113](cambios-lote-2113.json). Queda pendiente el cotejo con la academia.
 
 **10.865 con revisión registrada**, incluidas 150 pendientes, y **1.258 sin revisar**.
+
+## Lote 2114 — 4 de diciembre de 2026
+
+Revisión de 10871–10875 sobre UMTS, índices, representación ministerial, recurso extraordinario de revisión e información general en la LSSI. Véase el [registro 2114](cambios-lote-2114.json). Queda pendiente el cotejo con la academia.
+
+**10.870 con revisión registrada**, incluidas 150 pendientes, y **1.253 sin revisar**.
