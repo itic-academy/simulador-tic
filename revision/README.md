@@ -24613,3 +24613,9 @@ Revisión de 10326–10330 sobre renuncia del personal funcionario, independenci
 Revisión de 10331–10335 sobre LAMP, esquemas en estrella, XPDL, nombres distinguidos en LDAP y el modelo entidad-relación. Véase el [registro 2006](cambios-lote-2006.json). Queda pendiente el cotejo con la academia.
 
 **10.330 con revisión registrada**, incluidas 150 pendientes, y **1.793 sin revisar**.
+
+## Lote 2007 — 3 de diciembre de 2026
+
+Revisión de 10336–10340 sobre encapsulación, modelado de datos en MÉTRICA, productividad, ciclo de vida en ITIL y capa de presentación OSI. Véase el [registro 2007](cambios-lote-2007.json). Queda pendiente el cotejo con la academia.
+
+**10.335 con revisión registrada**, incluidas 150 pendientes, y **1.788 sin revisar**.
