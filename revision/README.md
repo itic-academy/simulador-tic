@@ -25105,3 +25105,9 @@ Revisión de 10736–10740 sobre licencia del núcleo Linux, eMule, libertades d
 Revisión de 10741–10745 sobre Xen, Mono, copyleft, el modelo bazar y la GNU GPL v2. Véase el [registro 2088](cambios-lote-2088.json). Queda pendiente el cotejo con la academia.
 
 **10.740 con revisión registrada**, incluidas 150 pendientes, y **1.383 sin revisar**.
+
+## Lote 2089 — 3 de diciembre de 2026
+
+Revisión de 10746–10750 sobre uso privado bajo GPL, adware, sigla GPL, aceptación de la EUPL y Apache OpenOffice. Véase el [registro 2089](cambios-lote-2089.json). Queda pendiente el cotejo con la academia.
+
+**10.745 con revisión registrada**, incluidas 150 pendientes, y **1.378 sin revisar**.
