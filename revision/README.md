@@ -24925,3 +24925,9 @@ Revisión de 10586–10590 sobre balance de energía primaria, igualdad en las A
 Revisión de 10591–10595 sobre e-EMGDE, SIR, SAS, planificación de Windows y modificadores de acceso de C#. Véase el [registro 2058](cambios-lote-2058.json). Queda pendiente el cotejo con la academia.
 
 **10.590 con revisión registrada**, incluidas 150 pendientes, y **1.533 sin revisar**.
+
+## Lote 2059 — 3 de diciembre de 2026
+
+Revisión de 10596–10600 sobre compilación en ASP.NET Web Forms, JasperReports, HTML, buena formación XML y VML. Véase el [registro 2059](cambios-lote-2059.json). Queda pendiente el cotejo con la academia.
+
+**10.595 con revisión registrada**, incluidas 150 pendientes, y **1.528 sin revisar**.
