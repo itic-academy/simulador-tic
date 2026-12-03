@@ -25189,3 +25189,9 @@ Revisión de 10806–10810 sobre presentación OSI, límites de FAT32 y NTFS, ec
 Revisión de 10811–10815 sobre TCP, prevención de intrusiones, notificaciones en DEHú, ARP y contratación de software a medida. Véase el [registro 2102](cambios-lote-2102.json). Queda pendiente el cotejo con la academia.
 
 **10.810 con revisión registrada**, incluidas 150 pendientes, y **1.313 sin revisar**.
+
+## Lote 2103 — 3 de diciembre de 2026
+
+Revisión de 10816–10820 sobre iniciativa autonómica, excedencia por violencia de género, dependencia, RGPD y Schengen. Véase el [registro 2103](cambios-lote-2103.json). Queda pendiente el cotejo con la academia.
+
+**10.815 con revisión registrada**, incluidas 150 pendientes, y **1.308 sin revisar**.
