@@ -547672,71 +547672,181 @@
       "id": 11061,
       "bloque": 0,
       "tema": 0,
-      "texto": "Una red de conmutación de paquetes trabaja en modo datagrama cuando:",
+      "texto": "¿Cómo se tratan los datagramas en IPv4?",
       "opciones": [
-        "La transmisión de paquetes no es orientada a la conexión",
-        "Se establecen circuitos virtuales entre origen y destino",
-        "Se establecen circuitos físicos entre origen y destino",
-        "Los mensajes se dividen en paquetes de longitud fija para su envío"
+        "Cada datagrama se trata de forma independiente, sin establecer una conexión IP.",
+        "Se abre un circuito virtual antes de enviar el primero.",
+        "Se reserva un circuito físico para cada flujo.",
+        "Todos deben seguir la misma ruta hasta su destino."
       ],
       "respuesta_correcta": 0,
-      "comentarios": ""
+      "comentarios": "IPv4 proporciona un servicio sin conexión. Cada datagrama lleva su dirección de destino y la red puede encaminarlo independientemente de los anteriores.",
+      "clasificacion": {
+        "A1": [
+          "A1-108",
+          "A1-109"
+        ],
+        "A2": [
+          "A2-II-8"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://www.rfc-editor.org/rfc/rfc791.html",
+            "referencia": "RFC 791, modelo de funcionamiento"
+          }
+        ],
+        "observaciones": "IPv4 proporciona un servicio sin conexión. Cada datagrama lleva su dirección de destino y la red puede encaminarlo independientemente de los anteriores."
+      }
     },
     {
       "id": 11062,
       "bloque": 0,
       "tema": 0,
-      "texto": "Una red MAN es capaz de conectar estaciones de voz y datos en entornos metropolitanos, lo que suele entenderse por un diámetro de red de varias decenas de kilómetros. Entre estas se encuentra la denominada DQDB. Indique la opción correcta:",
+      "texto": "¿Qué significaban las siglas DQDB en la norma histórica IEEE 802.6?",
       "opciones": [
-        "DQDB significa Dual Queue Distributed Bus, y esta contenida en la norma IEEE 802.6",
-        "DQDB significa Dual Queue Distributed Bus, y esta contenida en la norma IEEE 802.9",
-        "DQDB significa Distributed Queue Dual Bus, y esta contenida en la norma IEEE 802.6",
-        "DQDB significa Distributed Queue Dual Bus, y esta contenida en la norma IEEE 802.9"
+        "Dual Queue Distributed Bus.",
+        "Distributed Queue Data Bridge.",
+        "Distributed Queue Dual Bus.",
+        "Dual Queue Dynamic Bridge."
       ],
       "respuesta_correcta": 2,
-      "comentarios": ""
+      "comentarios": "IEEE 802.6-1990 especificaba Distributed Queue Dual Bus como subred para redes metropolitanas. La norma figura como retirada.",
+      "clasificacion": {
+        "A1": [
+          "A1-108"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "historica",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://standards.ieee.org/ieee/802.6/1129/",
+            "referencia": "IEEE 802.6-1990"
+          }
+        ],
+        "observaciones": "IEEE 802.6-1990 especificaba Distributed Queue Dual Bus como subred para redes metropolitanas. La norma figura como retirada."
+      }
     },
     {
       "id": 11063,
       "bloque": 0,
       "tema": 0,
-      "texto": "¿Qué tipo de tráfico proporciona el nivel de servicio A del estándar 802.17 Resilient Packet Ring?",
+      "texto": "En Resilient Packet Ring, ¿qué características distinguen el servicio de clase A?",
       "opciones": [
-        "Tráfico con requisitos latencia y jitter predecible",
-        "Tráfico con requisitos de baja latencia y bajo jitter",
-        "Tráfico con requisitos de baja latencia y alto jitter",
-        "Tráfico de servicios Best Effort"
+        "Servicio de mejor esfuerzo.",
+        "Prioridad más alta y los menores retardo y variación del retardo.",
+        "Prioridad más baja y ancho de banda garantizado.",
+        "Retardo alto para maximizar el tamaño de las tramas."
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "La clase A se diseñó para tráfico sensible al retardo. En el esquema RPR descrito por Cisco, es la clase de mayor prioridad y menor latencia y jitter.",
+      "clasificacion": {
+        "A1": [
+          "A1-108"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "historica",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://www.cisco.com/c/en/us/td/docs/optical/15000r7_2/ethernet/guide/r72ether/r72ieee.pdf#page=17",
+            "referencia": "Cisco, configuración de IEEE 802.17b RPR"
+          }
+        ],
+        "observaciones": "La clase A se diseñó para tráfico sensible al retardo. En el esquema RPR descrito por Cisco, es la clase de mayor prioridad y menor latencia y jitter."
+      }
     },
     {
       "id": 11064,
       "bloque": 0,
       "tema": 0,
-      "texto": "El protocolo de comunicaciones denominado HDLC, es un protocolo orientado a:",
+      "texto": "¿Cómo se clasifican los procedimientos de control HDLC definidos en ISO/IEC 13239?",
       "opciones": [
-        "Carácter, de modos: ARM, ABM y SRM",
-        "Bit, de modos: ARM, ABM y SRM",
-        "Carácter, con cadencia secuencial",
-        "Bit, con cadencia secuencial"
+        "Orientados a caracteres.",
+        "Orientados a bits.",
+        "Orientados a documentos.",
+        "Orientados a llamadas de procedimiento remoto."
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "HDLC pertenece al nivel de enlace de datos. La norma describe sus procedimientos de control como orientados a bits.",
+      "clasificacion": {
+        "A1": [
+          "A1-111"
+        ],
+        "A2": [
+          "A2-II-8"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://www.iso.org/standard/37010.html",
+            "referencia": "ISO/IEC 13239:2002, procedimientos HDLC"
+          }
+        ],
+        "observaciones": "HDLC pertenece al nivel de enlace de datos. La norma describe sus procedimientos de control como orientados a bits."
+      }
     },
     {
       "id": 11065,
       "bloque": 0,
       "tema": 0,
-      "texto": "¿Cuál de las siguientes redes no admite asignar niveles de prioridad en el tráfico transmitido?",
+      "texto": "¿Qué campo de la etiqueta IEEE 802.1Q transporta la prioridad de una trama Ethernet etiquetada?",
       "opciones": [
-        "802.6.",
-        "802.3.",
-        "802.4.",
-        "802.5."
+        "VLAN ID.",
+        "PCP.",
+        "EtherType.",
+        "FCS."
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "PCP (Priority Code Point) ocupa tres bits e indica la prioridad. VLAN ID identifica la red virtual.",
+      "clasificacion": {
+        "A1": [
+          "A1-118"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://datatracker.ietf.org/doc/html/rfc7133",
+            "referencia": "RFC 7133, campo dot1qPriority"
+          }
+        ],
+        "observaciones": "PCP (Priority Code Point) ocupa tres bits e indica la prioridad. VLAN ID identifica la red virtual."
+      }
     },
     {
       "id": 11066,

@@ -25483,3 +25483,9 @@ Revisión de 11051–11055 sobre IEEE 802.1X, comprobaciones activas de Zabbix, 
 Revisión de 11056–11060 sobre X.75, PoE+, WAN, Nagios Core y gestión activa de colas. Véase el [registro 2151](cambios-lote-2151.json). Queda pendiente el cotejo con la academia.
 
 **11.055 con revisión registrada**, incluidas 150 pendientes, y **1.068 sin revisar**.
+
+## Lote 2152 — 4 de diciembre de 2026
+
+Revisión de 11061–11065 sobre datagramas IPv4, DQDB, Resilient Packet Ring, HDLC y prioridad en Ethernet. Véase el [registro 2152](cambios-lote-2152.json). Queda pendiente el cotejo con la academia.
+
+**11.060 con revisión registrada**, incluidas 150 pendientes, y **1.063 sin revisar**.
