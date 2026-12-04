@@ -26053,3 +26053,9 @@ Revisión de 11526–11530 sobre DVB-T, TDMA en GSM, ataques pasivos, Iridium y 
 Revisión de 11531–11535 sobre HTTP, ARP, QPSK, DHCP y seguimiento de la reputación digital. Véase el [registro 2246](cambios-lote-2246.json). Queda pendiente el cotejo con la academia.
 
 **11.530 con revisión registrada**, incluidas 150 pendientes, y **593 sin revisar**.
+
+## Lote 2247 — 4 de diciembre de 2026
+
+Revisión de 11536–11540 sobre TLS, transferencias DNS, Symbian, alimentación de teléfonos IP y detección y prevención de intrusiones. Véase el [registro 2247](cambios-lote-2247.json). Queda pendiente el cotejo con la academia.
+
+**11.535 con revisión registrada**, incluidas 150 pendientes, y **588 sin revisar**.
