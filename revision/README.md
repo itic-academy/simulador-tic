@@ -25363,3 +25363,9 @@ Revisión de 10951–10955 sobre radiomensajería, HSDPA, UMTS, WirelessMAN-Adva
 Revisión de 10956–10960 sobre SIM, protección de datos, verificación de documentos, liderazgo situacional e IEEE 802.11ac. Véase el [registro 2131](cambios-lote-2131.json). Queda pendiente el cotejo con la academia.
 
 **10.955 con revisión registrada**, incluidas 150 pendientes, y **1.168 sin revisar**.
+
+## Lote 2132 — 4 de diciembre de 2026
+
+Revisión de 10961–10965 sobre OLAP, puerto HTTP, localización GSM, restricciones CHECK y capa de red OSI. Véase el [registro 2132](cambios-lote-2132.json). Queda pendiente el cotejo con la academia.
+
+**10.960 con revisión registrada**, incluidas 150 pendientes, y **1.163 sin revisar**.
