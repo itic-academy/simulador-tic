@@ -26017,3 +26017,9 @@ Revisión de 11496–11500 sobre capas OSI, puentes Ethernet, HDSL, WiMAX y rég
 Revisión de 11501–11505 sobre arquitectura de tres niveles, modelo en espiral, entidades débiles, COBIT 5 y calidad del producto. Véase el [registro 2240](cambios-lote-2240.json). Queda pendiente el cotejo con la academia.
 
 **11.500 con revisión registrada**, incluidas 150 pendientes, y **623 sin revisar**.
+
+## Lote 2241 — 4 de diciembre de 2026
+
+Revisión de 11506–11510 sobre cardinalidades, estimación COCOMO II, flujo de datos, requisitos funcionales y modularidad. Véase el [registro 2241](cambios-lote-2241.json). Queda pendiente el cotejo con la academia.
+
+**11.505 con revisión registrada**, incluidas 150 pendientes, y **618 sin revisar**.
