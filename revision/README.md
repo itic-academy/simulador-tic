@@ -25729,3 +25729,9 @@ Revisión de 11256–11260 sobre RSS, CAF, Nueva Gestión Pública, Agencia Digi
 Revisión de 11261–11265 sobre controles ISO, riesgo acumulado, consulta de declaraciones, AJAX y Kanban. Véase el [registro 2192](cambios-lote-2192.json). Queda pendiente el cotejo con la academia.
 
 **11.260 con revisión registrada**, incluidas 150 pendientes, y **863 sin revisar**.
+
+## Lote 2193 — 4 de diciembre de 2026
+
+Revisión de 11266–11270 sobre extrapolación, ramas hotfix, herramientas de autor, ECAB y satisfacción en soporte. Véase el [registro 2193](cambios-lote-2193.json). Queda pendiente el cotejo con la academia.
+
+**11.265 con revisión registrada**, incluidas 150 pendientes, y **858 sin revisar**.
