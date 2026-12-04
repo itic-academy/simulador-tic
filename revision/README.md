@@ -25951,3 +25951,9 @@ Revisión de 11441–11445 sobre amparo, Ministerio Fiscal, asociaciones profesi
 Revisión de 11446–11450 sobre la Presidencia del Tribunal Constitucional, el CGPJ, los tribunales superiores de justicia, la función jurisdiccional y el Tribunal del Jurado. Véase el [registro 2229](cambios-lote-2229.json). Queda pendiente el cotejo con la academia.
 
 **11.445 con revisión registrada**, incluidas 150 pendientes, y **678 sin revisar**.
+
+## Lote 2230 — 4 de diciembre de 2026
+
+Revisión de 11451–11455 sobre composición, mandato y presidencia del CGPJ, título VI de la Constitución y motivación y publicidad de las sentencias. Véase el [registro 2230](cambios-lote-2230.json). Queda pendiente el cotejo con la academia.
+
+**11.450 con revisión registrada**, incluidas 150 pendientes, y **673 sin revisar**.
