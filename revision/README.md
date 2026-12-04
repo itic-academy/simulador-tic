@@ -25933,3 +25933,9 @@ Revisión de 11426–11430 sobre gobernanza de la Administración digital, comun
 Revisión de 11431–11435 sobre planificación en MÉTRICA v3, ISO/IEC 20000-1, COBIT 5, asignación de ASN y HDLC. Véase el [registro 2226](cambios-lote-2226.json). Queda pendiente el cotejo con la academia.
 
 **11.430 con revisión registrada**, incluidas 150 pendientes, y **693 sin revisar**.
+
+## Lote 2227 — 4 de diciembre de 2026
+
+Revisión de 11436–11440 sobre filtrado de origen, WS-Security, virtualización, Presidencia del Tribunal Constitucional e independencia judicial. Véase el [registro 2227](cambios-lote-2227.json). Queda pendiente el cotejo con la academia.
+
+**11.435 con revisión registrada**, incluidas 150 pendientes, y **688 sin revisar**.
