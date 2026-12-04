@@ -25915,3 +25915,9 @@ Revisión de 11411–11415 sobre delegación en Active Directory, listas enlazad
 Revisión de 11416–11420 sobre gobernanza de lagos de datos, OCSP, módulos criptográficos, Hyperledger Fabric y requisitos funcionales. Véase el [registro 2223](cambios-lote-2223.json). Queda pendiente el cotejo con la academia.
 
 **11.415 con revisión registrada**, incluidas 150 pendientes, y **708 sin revisar**.
+
+## Lote 2224 — 4 de diciembre de 2026
+
+Revisión de 11421–11425 sobre SW-CMM, puntos de función Mk II, valor del servicio, continuidad del negocio y perfección de contratos. Véase el [registro 2224](cambios-lote-2224.json). Queda pendiente el cotejo con la academia.
+
+**11.420 con revisión registrada**, incluidas 150 pendientes, y **703 sin revisar**.
