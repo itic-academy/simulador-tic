@@ -25651,3 +25651,9 @@ Revisión de 11191–11195 sobre JVM, Web Forms, WPF, compilación JIT y recolec
 Revisión de 11196–11200 sobre .NET Framework, despliegue de ASP.NET Core, páginas maestras, WCF Data Services y DataSet desconectado. Véase el [registro 2179](cambios-lote-2179.json). Queda pendiente el cotejo con la academia.
 
 **11.195 con revisión registrada**, incluidas 150 pendientes, y **928 sin revisar**.
+
+## Lote 2180 — 4 de diciembre de 2026
+
+Revisión de 11201–11205 sobre proveedores ADO.NET, LINQ, DataRow, reutilización de código JIT y lenguajes de ASP clásico. Véase el [registro 2180](cambios-lote-2180.json). Queda pendiente el cotejo con la academia.
+
+**11.200 con revisión registrada**, incluidas 150 pendientes, y **923 sin revisar**.
