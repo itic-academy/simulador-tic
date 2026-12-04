@@ -25819,3 +25819,9 @@ Revisión de 11331–11335 sobre Subversion, ISO/IEC/IEEE 26512, multiplicidad U
 Revisión de 11336–11340 sobre catalogación de requisitos, ajuste de puntos de función, especificación de requisitos en MÉTRICA v3, reforma constitucional y régimen local. Véase el [registro 2207](cambios-lote-2207.json). Queda pendiente el cotejo con la academia.
 
 **11.335 con revisión registrada**, incluidas 150 pendientes, y **788 sin revisar**.
+
+## Lote 2208 — 4 de diciembre de 2026
+
+Revisión de 11341–11345 sobre reforma estatutaria, igualdad territorial, Tratado de Maastricht, resolución de contratos de obras y violencia de género. Véase el [registro 2208](cambios-lote-2208.json). Queda pendiente el cotejo con la academia.
+
+**11.340 con revisión registrada**, incluidas 150 pendientes, y **783 sin revisar**.
