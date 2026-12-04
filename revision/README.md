@@ -25351,3 +25351,9 @@ Revisión de 10941–10945 sobre banda I de UMTS, televisión por satélite, can
 Revisión de 10946–10950 sobre portabilidad móvil, reutilización en LMDS, búsqueda GSM, clases GPRS y modulación FM. Véase el [registro 2129](cambios-lote-2129.json). Queda pendiente el cotejo con la academia.
 
 **10.945 con revisión registrada**, incluidas 150 pendientes, y **1.178 sin revisar**.
+
+## Lote 2130 — 4 de diciembre de 2026
+
+Revisión de 10951–10955 sobre radiomensajería, HSDPA, UMTS, WirelessMAN-Advanced y GSM. Véase el [registro 2130](cambios-lote-2130.json). Queda pendiente el cotejo con la academia.
+
+**10.950 con revisión registrada**, incluidas 150 pendientes, y **1.173 sin revisar**.
