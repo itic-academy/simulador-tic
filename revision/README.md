@@ -25837,3 +25837,9 @@ Revisión de 11346–11350 sobre delegaciones del Gobierno, escalabilidad, topol
 Revisión de 11351–11355 sobre WAVE, persistencia, análisis de procesos, actualización de vistas y requisitos funcionales. Véase el [registro 2210](cambios-lote-2210.json). Queda pendiente el cotejo con la academia.
 
 **11.350 con revisión registrada**, incluidas 150 pendientes, y **773 sin revisar**.
+
+## Lote 2211 — 4 de diciembre de 2026
+
+Revisión de 11356–11360 sobre SIP, SMTP, asignación de dominios .es, NAT y transiciones de estado. Véase el [registro 2211](cambios-lote-2211.json). Queda pendiente el cotejo con la academia.
+
+**11.355 con revisión registrada**, incluidas 150 pendientes, y **768 sin revisar**.
