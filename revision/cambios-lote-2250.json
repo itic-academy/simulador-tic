@@ -1,0 +1,282 @@
+{
+  "fecha": "2026-12-04",
+  "alcance": "IDs 11551–11555; revisión individual con fuentes y pendientes explícitos.",
+  "cambios": [
+    {
+      "id": 11551,
+      "original": {
+        "id": 11551,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "¿Cuál de las siguientes cabeceras de extensión no está especificada en la RFC 2460 que desarrolla las especificaciones del protocolo IPv6?",
+        "opciones": [
+          "Hop-By-Hop Options",
+          "Routing (Type 0)",
+          "Fragment",
+          "Authentication Header"
+        ],
+        "respuesta_correcta": 3,
+        "comentarios": ""
+      },
+      "actualizada": {
+        "id": 11551,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "¿Qué cabecera de extensión IPv6 tiene su formato y procesamiento definidos en el RFC 4302, al que remite el RFC 8200?",
+        "opciones": [
+          "Opciones salto a salto.",
+          "Encaminamiento.",
+          "Fragmentación.",
+          "Autenticación (AH)."
+        ],
+        "respuesta_correcta": 3,
+        "comentarios": "RFC 8200 enumera AH entre las cabeceras de extensión IPv6 y remite al RFC 4302 para su especificación.",
+        "clasificacion": {
+          "A1": [
+            "A1-111"
+          ],
+          "A2": [
+            "A2-IV-4"
+          ],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [],
+        "revision": {
+          "estado": "corregida",
+          "fecha": "2026-12-04",
+          "fuentes": [
+            {
+              "url": "https://www.rfc-editor.org/rfc/rfc8200#section-4",
+              "referencia": "RFC 8200, §4"
+            },
+            {
+              "url": "https://www.rfc-editor.org/rfc/rfc4302",
+              "referencia": "RFC 4302, IP Authentication Header"
+            }
+          ],
+          "observaciones": "RFC 8200 enumera AH entre las cabeceras de extensión IPv6 y remite al RFC 4302 para su especificación."
+        }
+      }
+    },
+    {
+      "id": 11552,
+      "original": {
+        "id": 11552,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "¿Cuál de la siguientes afirmaciones es falsa?",
+        "opciones": [
+          "El protocolo IPv6 admite direcciones en IPv4",
+          "El protocolo ARP está en la capa de aplicación",
+          "Los protocolos ARP y RARP tienen funciones inversas",
+          "En IP se puede indicar que un datagrama no debe ser fragmentado"
+        ],
+        "respuesta_correcta": 1,
+        "comentarios": ""
+      },
+      "actualizada": {
+        "id": 11552,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "¿Qué información obtiene ARP a partir de una dirección IPv4 del enlace local?",
+        "opciones": [
+          "El nombre DNS asociado.",
+          "La dirección MAC correspondiente.",
+          "El puerto TCP de destino.",
+          "El identificador del proceso remoto."
+        ],
+        "respuesta_correcta": 1,
+        "comentarios": "ARP obtiene la dirección de enlace Ethernet para entregar la trama al siguiente salto en la red local.",
+        "clasificacion": {
+          "A1": [],
+          "A2": [
+            "A2-II-8"
+          ],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [],
+        "revision": {
+          "estado": "corregida",
+          "fecha": "2026-12-04",
+          "fuentes": [
+            {
+              "url": "https://www.rfc-editor.org/rfc/rfc826",
+              "referencia": "RFC 826, Ethernet Address Resolution Protocol"
+            }
+          ],
+          "observaciones": "ARP obtiene la dirección de enlace Ethernet para entregar la trama al siguiente salto en la red local."
+        }
+      }
+    },
+    {
+      "id": 11553,
+      "original": {
+        "id": 11553,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "La siguiente instrucción “iptables -L”:",
+        "opciones": [
+          "Habilita el firewall de un equipo basado en iptables.",
+          "Habilita el interface loopback a través del firewall iptables.",
+          "Habilita el paso de paquetes de retorno a través del firewall iptables.",
+          "Muestra la lista de reglas del firewall basado en iptables."
+        ],
+        "respuesta_correcta": 3,
+        "comentarios": ""
+      },
+      "actualizada": {
+        "id": 11553,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "¿Qué hace «iptables -L» al ejecutarse sin especificar tabla ni cadena?",
+        "opciones": [
+          "Activa el cortafuegos.",
+          "Añade una regla para la interfaz de bucle local.",
+          "Cambia la política de la cadena INPUT.",
+          "Lista las reglas de todas las cadenas de la tabla filter."
+        ],
+        "respuesta_correcta": 3,
+        "comentarios": "La opción -L lista las reglas de la cadena indicada, o de todas si se omite. La tabla predeterminada es filter.",
+        "clasificacion": {
+          "A1": [
+            "A1-125"
+          ],
+          "A2": [
+            "A2-IV-12"
+          ],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [],
+        "revision": {
+          "estado": "corregida",
+          "fecha": "2026-12-04",
+          "fuentes": [
+            {
+              "url": "https://man7.org/linux/man-pages/man8/iptables.8.html",
+              "referencia": "Manual upstream de iptables(8), tablas y comandos"
+            }
+          ],
+          "observaciones": "La opción -L lista las reglas de la cadena indicada, o de todas si se omite. La tabla predeterminada es filter."
+        }
+      }
+    },
+    {
+      "id": 11554,
+      "original": {
+        "id": 11554,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "¿Cómo se utiliza un protocolo reto/respuesta con una implementación con un dispositivo de tokens?",
+        "opciones": [
+          "Este protocolo no se usa, se usa la criptografía",
+          "El servicio de autenticación genera un reto y el dispositivo inteligente genera una respuesta basado en el reto",
+          "El dispositivo pide el usuario y la contraseña",
+          "El dispositivo compara la contraseña del usuario contra una base de datos de credenciales"
+        ],
+        "respuesta_correcta": 1,
+        "comentarios": ""
+      },
+      "actualizada": {
+        "id": 11554,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "¿Cómo prueba un autenticador criptográfico que posee su clave en un protocolo de reto y respuesta?",
+        "opciones": [
+          "Enviando la clave privada al verificador.",
+          "Calculando una respuesta criptográfica a partir del reto del verificador.",
+          "Guardando localmente la contraseña del verificador.",
+          "Reutilizando la misma respuesta para todos los retos."
+        ],
+        "respuesta_correcta": 1,
+        "comentarios": "El verificador emite un reto y comprueba la respuesta calculada con la clave del autenticador. Un reto nuevo evita aceptar una respuesta antigua como prueba de posesión.",
+        "clasificacion": {
+          "A1": [
+            "A1-125"
+          ],
+          "A2": [
+            "A2-IV-12"
+          ],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [],
+        "revision": {
+          "estado": "corregida",
+          "fecha": "2026-12-04",
+          "fuentes": [
+            {
+              "url": "https://pages.nist.gov/800-63-4/sp800-63b/authenticators/",
+              "referencia": "NIST SP 800-63B-4, §3.1.7"
+            }
+          ],
+          "observaciones": "El verificador emite un reto y comprueba la respuesta calculada con la clave del autenticador. Un reto nuevo evita aceptar una respuesta antigua como prueba de posesión."
+        }
+      }
+    },
+    {
+      "id": 11555,
+      "original": {
+        "id": 11555,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "El protocolo de comunicaciones seguras en que el cliente genera aleatoriamente una clave simétrica, y la cifra con la clave pública del servidor receptor de la información, enviándosela cifrada a éste, y posteriormente el servidor la descifra, con lo cual ambas partes ya poseen la clave simétrica y se pueden comunicar con confidencialidad, es:",
+        "opciones": [
+          "IPSec (IP Security).",
+          "SSL/TLS (Secure sockets Layer/Transport Layer Security).",
+          "RSA (Rivest-Shamir-Adleman).",
+          "WEP (Wired Equivalent Privacy)."
+        ],
+        "respuesta_correcta": 1,
+        "comentarios": ""
+      },
+      "actualizada": {
+        "id": 11555,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "En TLS 1.2 con transporte de claves RSA, ¿qué cifraba el cliente con la clave pública RSA del servidor?",
+        "opciones": [
+          "El certificado del cliente.",
+          "El secreto premáster.",
+          "La clave privada del cliente.",
+          "La clave de tráfico ya derivada."
+        ],
+        "respuesta_correcta": 1,
+        "comentarios": "El cliente generaba un secreto premáster y lo enviaba cifrado. Ambos extremos derivaban después las claves de tráfico a partir de ese secreto. TLS 1.3 eliminó el transporte de claves RSA estático.",
+        "clasificacion": {
+          "A1": [
+            "A1-125"
+          ],
+          "A2": [
+            "A2-IV-12"
+          ],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [],
+        "revision": {
+          "estado": "historica",
+          "fecha": "2026-12-04",
+          "fuentes": [
+            {
+              "url": "https://www.rfc-editor.org/rfc/rfc5246#section-7.4.7.1",
+              "referencia": "RFC 5246, §7.4.7.1"
+            },
+            {
+              "url": "https://www.rfc-editor.org/rfc/rfc8446#section-1.2",
+              "referencia": "RFC 8446, §1.2"
+            }
+          ],
+          "observaciones": "El cliente generaba un secreto premáster y lo enviaba cifrado. Ambos extremos derivaban después las claves de tráfico a partir de ese secreto. TLS 1.3 eliminó el transporte de claves RSA estático."
+        }
+      }
+    }
+  ]
+}
