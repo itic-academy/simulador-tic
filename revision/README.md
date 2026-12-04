@@ -25333,3 +25333,9 @@ Revisión de 10926–10930 sobre HLR, TETRA, modulación HSDPA, handover y trans
 Revisión de 10931–10935 sobre cobertura celular, LMDS, interfaz Iu-PS, EDGE y Gn. Véase el [registro 2126](cambios-lote-2126.json). Queda pendiente el cotejo con la academia.
 
 **10.930 con revisión registrada**, incluidas 150 pendientes, y **1.193 sin revisar**.
+
+## Lote 2127 — 4 de diciembre de 2026
+
+Revisión de 10936–10940 sobre LTE, E-UTRAN, TETRA, medidas de emisiones y operación en modo directo. Véase el [registro 2127](cambios-lote-2127.json). Queda pendiente el cotejo con la academia.
+
+**10.935 con revisión registrada**, incluidas 150 pendientes, y **1.188 sin revisar**.
