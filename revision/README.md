@@ -25645,3 +25645,9 @@ Revisión de 11186–11190 sobre DataAdapter, CLS, CLR, CIL y lectura de XML en 
 Revisión de 11191–11195 sobre JVM, Web Forms, WPF, compilación JIT y recolección de basura. Véase el [registro 2178](cambios-lote-2178.json). Queda pendiente el cotejo con la academia.
 
 **11.190 con revisión registrada**, incluidas 150 pendientes, y **933 sin revisar**.
+
+## Lote 2179 — 4 de diciembre de 2026
+
+Revisión de 11196–11200 sobre .NET Framework, despliegue de ASP.NET Core, páginas maestras, WCF Data Services y DataSet desconectado. Véase el [registro 2179](cambios-lote-2179.json). Queda pendiente el cotejo con la academia.
+
+**11.195 con revisión registrada**, incluidas 150 pendientes, y **928 sin revisar**.
