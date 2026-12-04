@@ -26005,3 +26005,9 @@ Revisión de 11486–11490 sobre el plan de seguridad de MAGERIT, imparcialidad 
 Revisión de 11491–11495 sobre diagramas de flujo de datos, propiedades del software, implantación, SW-CMM y RED. Véase el [registro 2238](cambios-lote-2238.json). Queda pendiente el cotejo con la academia.
 
 **11.490 con revisión registrada**, incluidas 150 pendientes, y **633 sin revisar**.
+
+## Lote 2239 — 4 de diciembre de 2026
+
+Revisión de 11496–11500 sobre capas OSI, puentes Ethernet, HDSL, WiMAX y régimen sancionador histórico de telecomunicaciones. Véase el [registro 2239](cambios-lote-2239.json). Queda pendiente el cotejo con la academia.
+
+**11.495 con revisión registrada**, incluidas 150 pendientes, y **628 sin revisar**.
