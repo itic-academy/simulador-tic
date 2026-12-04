@@ -25765,3 +25765,9 @@ Revisión de 11286–11290 sobre España Digital 2025, JSR, revisión formal en 
 Revisión de 11291–11295 sobre LDAP, ARP, inspección de servicios de la AGE, controladores de memoria y cifrado simétrico. Véase el [registro 2198](cambios-lote-2198.json). Queda pendiente el cotejo con la academia.
 
 **11.290 con revisión registrada**, incluidas 150 pendientes, y **833 sin revisar**.
+
+## Lote 2199 — 4 de diciembre de 2026
+
+Revisión de 11296–11300 sobre SEO, TDD, prescripciones técnicas, competencias estatales y sector público institucional. Véase el [registro 2199](cambios-lote-2199.json). Queda pendiente el cotejo con la academia.
+
+**11.295 con revisión registrada**, incluidas 150 pendientes, y **828 sin revisar**.
