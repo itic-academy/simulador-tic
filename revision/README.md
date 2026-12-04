@@ -25921,3 +25921,9 @@ Revisión de 11416–11420 sobre gobernanza de lagos de datos, OCSP, módulos cr
 Revisión de 11421–11425 sobre SW-CMM, puntos de función Mk II, valor del servicio, continuidad del negocio y perfección de contratos. Véase el [registro 2224](cambios-lote-2224.json). Queda pendiente el cotejo con la academia.
 
 **11.420 con revisión registrada**, incluidas 150 pendientes, y **703 sin revisar**.
+
+## Lote 2225 — 4 de diciembre de 2026
+
+Revisión de 11426–11430 sobre gobernanza de la Administración digital, comunicación de proyectos, firma en Cl@ve, Java Web Start y WS-BPEL. Véase el [registro 2225](cambios-lote-2225.json). Queda pendiente el cotejo con la academia.
+
+**11.425 con revisión registrada**, incluidas 150 pendientes, y **698 sin revisar**.
