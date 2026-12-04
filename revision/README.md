@@ -25675,3 +25675,9 @@ Revisión de 11211–11215 sobre nulidad, fiscalización previa, colaboración p
 Revisión de 11216–11220 sobre pagos por representación, indemnización, convenios, contratación de defensa y silencio administrativo. Véase el [registro 2183](cambios-lote-2183.json). Queda pendiente el cotejo con la academia.
 
 **11.215 con revisión registrada**, incluidas 150 pendientes, y **908 sin revisar**.
+
+## Lote 2184 — 4 de diciembre de 2026
+
+Revisión de 11221–11225 sobre nulidad, incoación disciplinaria, jerarquía reglamentaria, lenguas de signos y caracterización de activos. Véase el [registro 2184](cambios-lote-2184.json). Queda pendiente el cotejo con la academia.
+
+**11.220 con revisión registrada**, incluidas 150 pendientes, y **903 sin revisar**.
