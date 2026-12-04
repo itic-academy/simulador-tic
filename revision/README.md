@@ -25831,3 +25831,9 @@ Revisión de 11341–11345 sobre reforma estatutaria, igualdad territorial, Trat
 Revisión de 11346–11350 sobre delegaciones del Gobierno, escalabilidad, topología geográfica, interconexión de redes administrativas y XPath. Véase el [registro 2209](cambios-lote-2209.json). Queda pendiente el cotejo con la academia.
 
 **11.345 con revisión registrada**, incluidas 150 pendientes, y **778 sin revisar**.
+
+## Lote 2210 — 4 de diciembre de 2026
+
+Revisión de 11351–11355 sobre WAVE, persistencia, análisis de procesos, actualización de vistas y requisitos funcionales. Véase el [registro 2210](cambios-lote-2210.json). Queda pendiente el cotejo con la academia.
+
+**11.350 con revisión registrada**, incluidas 150 pendientes, y **773 sin revisar**.
