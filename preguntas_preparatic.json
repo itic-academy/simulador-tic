@@ -560390,71 +560390,184 @@
       "id": 11411,
       "bloque": 0,
       "tema": 0,
-      "texto": "En un Directorio Activo, si se desea que un usuario determinado administre los usuarios de una Unidad Organizativa:",
+      "texto": "En Active Directory Domain Services, ¿cómo se autoriza a una persona a administrar las cuentas de usuario de una sola unidad organizativa con el menor alcance necesario?",
       "opciones": [
-        "El usuario debe ser administrador del dominio.",
-        "El usuario debe ser administrador del controlador del dominio.",
-        "Debe delegarse la gestión de los usuarios de dicha Unidad Organizativa al usuario.",
-        "La primera y la tercera son correctas."
+        "Incluyéndola en el grupo Administradores del dominio.",
+        "Concediéndole el control total del directorio.",
+        "Delegando las tareas de gestión de usuarios sobre esa unidad organizativa.",
+        "Concediéndole el derecho de iniciar sesión en el controlador de dominio."
       ],
       "respuesta_correcta": 2,
-      "comentarios": ""
+      "comentarios": "La delegación puede limitarse a tareas concretas sobre una unidad organizativa. Por ejemplo, se pueden otorgar al grupo de la persona permisos para crear, eliminar y administrar las cuentas de esa unidad.",
+      "clasificacion": {
+        "A1": [],
+        "A2": [
+          "A2-IV-5"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/delegating-administration-by-using-ou-objects",
+            "referencia": "Microsoft Learn, Delegating Administration by Using OU Objects"
+          }
+        ],
+        "observaciones": "La delegación puede limitarse a tareas concretas sobre una unidad organizativa. Por ejemplo, se pueden otorgar al grupo de la persona permisos para crear, eliminar y administrar las cuentas de esa unidad."
+      }
     },
     {
       "id": 11412,
       "bloque": 0,
       "tema": 0,
-      "texto": "La estructura secuencial encadenada:",
+      "texto": "¿Qué permite recorrer una lista simplemente enlazada desde su primer nodo?",
       "opciones": [
-        "Es una estructura de fácil gestión",
-        "La inserciones de datos se autogestionan sin variar la estructura lógica inicial",
-        "Es el elemento precursor de la estructura relacional de las bases de datos",
-        "La idea de apuntadores ha sido utilizada en los sistemas jerárquicos y en red"
+        "El enlace de cada nodo con el siguiente.",
+        "Un enlace obligatorio de cada nodo con el anterior.",
+        "La colocación de todos los nodos en direcciones de memoria contiguas.",
+        "Un índice directo por posición en cada nodo."
       ],
-      "respuesta_correcta": 3,
-      "comentarios": ""
+      "respuesta_correcta": 0,
+      "comentarios": "Se parte de la referencia al primer nodo y se avanza siguiendo el enlace al nodo siguiente.",
+      "clasificacion": {
+        "A1": [
+          "A1-65"
+        ],
+        "A2": [
+          "A2-III-10"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://xlinux.nist.gov/dads/HTML/linkedList.html",
+            "referencia": "NIST DADS, linked list"
+          }
+        ],
+        "observaciones": "Se parte de la referencia al primer nodo y se avanza siguiendo el enlace al nodo siguiente."
+      }
     },
     {
       "id": 11413,
       "bloque": 0,
       "tema": 0,
-      "texto": "No es un Sistema de Gestión de Base de Datos Relacional (SGBDR):",
+      "texto": "¿Cuál es la unidad básica de datos de MongoDB?",
       "opciones": [
-        "Oracle",
-        "MySQL",
-        "MongoDB",
-        "Microsoft SQL Server"
+        "Una fila relacional.",
+        "Un nodo de un árbol jerárquico.",
+        "Un documento BSON.",
+        "Un sector de disco."
       ],
       "respuesta_correcta": 2,
-      "comentarios": ""
+      "comentarios": "MongoDB almacena registros como documentos BSON compuestos por pares de campo y valor. Los valores pueden incluir matrices y documentos anidados.",
+      "clasificacion": {
+        "A1": [
+          "A1-58"
+        ],
+        "A2": [
+          "A2-II-5"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://www.mongodb.com/docs/manual/core/document/",
+            "referencia": "MongoDB Database Manual, Documents"
+          }
+        ],
+        "observaciones": "MongoDB almacena registros como documentos BSON compuestos por pares de campo y valor. Los valores pueden incluir matrices y documentos anidados."
+      }
     },
     {
       "id": 11414,
       "bloque": 0,
       "tema": 0,
-      "texto": "¿Cuál de los siguientes es un motor para la creación de servicios Web en Java?",
+      "texto": "¿Qué proyecto de Apache comenzó como un motor de procesamiento SOAP para prestar e invocar servicios web en Java?",
       "opciones": [
-        "Apache Axis2",
-        "Hibernate",
-        "Struts",
-        "TopLink"
+        "Apache Axis2.",
+        "Apache Ant.",
+        "Apache Maven.",
+        "Apache Lucene."
       ],
       "respuesta_correcta": 0,
-      "comentarios": ""
+      "comentarios": "Axis2 nació como motor de procesamiento SOAP en Java. Su arquitectura evolucionó para admitir otros protocolos además de SOAP.",
+      "clasificacion": {
+        "A1": [
+          "A1-65"
+        ],
+        "A2": [
+          "A2-III-10"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://axis.apache.org/axis2/java/core/docs/Axis2ArchitectureGuide.html",
+            "referencia": "Apache Axis2 Architecture Guide"
+          }
+        ],
+        "observaciones": "Axis2 nació como motor de procesamiento SOAP en Java. Su arquitectura evolucionó para admitir otros protocolos además de SOAP."
+      }
     },
     {
       "id": 11415,
       "bloque": 0,
       "tema": 0,
-      "texto": "El empaquetado de aplicaciones Java EE se realiza con ficheros con extensiones:",
+      "texto": "¿Qué extensiones corresponden, respectivamente, a un archivo empresarial, un módulo web y un módulo de enterprise beans de Jakarta EE?",
       "opciones": [
-        "ear, jar y war",
-        "zip, rar y war",
-        "jnlp, jlp y zip.",
-        "Ninguna de las anteriores"
+        ".ear, .war y .jar.",
+        ".war, .jar y .ear.",
+        ".rar, .ear y .war.",
+        ".jar, .rar y .war."
       ],
       "respuesta_correcta": 0,
-      "comentarios": ""
+      "comentarios": "El archivo empresarial es EAR. Los módulos web se empaquetan como WAR y los módulos de enterprise beans como JAR. Los adaptadores de recursos usan RAR.",
+      "clasificacion": {
+        "A1": [
+          "A1-65"
+        ],
+        "A2": [
+          "A2-III-10"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://jakarta.ee/learn/docs/jakartaee-tutorial/current/platform/packaging/packaging.html",
+            "referencia": "Jakarta EE Tutorial, Packaging"
+          }
+        ],
+        "observaciones": "El archivo empresarial es EAR. Los módulos web se empaquetan como WAR y los módulos de enterprise beans como JAR. Los adaptadores de recursos usan RAR."
+      }
     },
     {
       "id": 11416,

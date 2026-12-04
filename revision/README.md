@@ -25903,3 +25903,9 @@ Revisión de 11401–11405 sobre universidades públicas, Europa 2020, comunicac
 Revisión de 11406–11410 sobre la serie V de la UIT-T, especificaciones TIC en contratación pública, miembros de ISO, CASB y Multitasking DOS. Véase el [registro 2221](cambios-lote-2221.json). Queda pendiente el cotejo con la academia.
 
 **11.405 con revisión registrada**, incluidas 150 pendientes, y **718 sin revisar**.
+
+## Lote 2222 — 4 de diciembre de 2026
+
+Revisión de 11411–11415 sobre delegación en Active Directory, listas enlazadas, MongoDB, Axis2 y empaquetado Jakarta EE. Véase el [registro 2222](cambios-lote-2222.json). Queda pendiente el cotejo con la academia.
+
+**11.410 con revisión registrada**, incluidas 150 pendientes, y **713 sin revisar**.
