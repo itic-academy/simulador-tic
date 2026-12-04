@@ -25771,3 +25771,9 @@ Revisión de 11291–11295 sobre LDAP, ARP, inspección de servicios de la AGE, 
 Revisión de 11296–11300 sobre SEO, TDD, prescripciones técnicas, competencias estatales y sector público institucional. Véase el [registro 2199](cambios-lote-2199.json). Queda pendiente el cotejo con la academia.
 
 **11.295 con revisión registrada**, incluidas 150 pendientes, y **828 sin revisar**.
+
+## Lote 2200 — 4 de diciembre de 2026
+
+Revisión de 11301–11305 sobre Administraciones Públicas, grados de dependencia, cómputo en registros electrónicos, Puntos de Atención al Emprendedor y gestión de incidencias y solicitudes. Véase el [registro 2200](cambios-lote-2200.json). Queda pendiente el cotejo con la academia.
+
+**11.300 con revisión registrada**, incluidas 150 pendientes, y **823 sin revisar**.
