@@ -25717,3 +25717,9 @@ Revisión de 11246–11250 sobre AVC, SDP, CSMA no persistente, MVC y notificaci
 Revisión de 11251–11255 sobre VLR, EAP-TTLS, keyloggers, observación física y análisis del factor dolor. Véase el [registro 2190](cambios-lote-2190.json). Queda pendiente el cotejo con la academia.
 
 **11.250 con revisión registrada**, incluidas 150 pendientes, y **873 sin revisar**.
+
+## Lote 2191 — 4 de diciembre de 2026
+
+Revisión de 11256–11260 sobre RSS, CAF, Nueva Gestión Pública, Agencia Digital de Andalucía e impuestos indirectos. Véase el [registro 2191](cambios-lote-2191.json). Queda pendiente el cotejo con la academia.
+
+**11.255 con revisión registrada**, incluidas 150 pendientes, y **868 sin revisar**.
