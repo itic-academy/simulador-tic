@@ -25681,3 +25681,9 @@ Revisión de 11216–11220 sobre pagos por representación, indemnización, conv
 Revisión de 11221–11225 sobre nulidad, incoación disciplinaria, jerarquía reglamentaria, lenguas de signos y caracterización de activos. Véase el [registro 2184](cambios-lote-2184.json). Queda pendiente el cotejo con la academia.
 
 **11.220 con revisión registrada**, incluidas 150 pendientes, y **903 sin revisar**.
+
+## Lote 2185 — 4 de diciembre de 2026
+
+Revisión de 11226–11230 sobre participantes de MAGERIT, MTTR, WAL, CODASYL y SSRS. Véase el [registro 2185](cambios-lote-2185.json). Queda pendiente el cotejo con la academia.
+
+**11.225 con revisión registrada**, incluidas 150 pendientes, y **898 sin revisar**.
