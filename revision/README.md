@@ -25801,3 +25801,9 @@ Revisión de 11316–11320 sobre puntos de función, atenuación en espacio libr
 Revisión de 11321–11325 sobre SMTP, RTCP, diagramas de secuencia, gestión de la configuración y ciclo de vida del software. Véase el [registro 2204](cambios-lote-2204.json). Queda pendiente el cotejo con la academia.
 
 **11.320 con revisión registrada**, incluidas 150 pendientes, y **803 sin revisar**.
+
+## Lote 2205 — 4 de diciembre de 2026
+
+Revisión de 11326–11330 sobre evaluación de procesos, control de versiones, ocultación de información, generación de código y revisión técnica en MÉTRICA v3. Véase el [registro 2205](cambios-lote-2205.json). Queda pendiente el cotejo con la academia.
+
+**11.325 con revisión registrada**, incluidas 150 pendientes, y **798 sin revisar**.
