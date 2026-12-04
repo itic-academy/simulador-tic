@@ -25387,3 +25387,9 @@ Revisión de 10971–10975 sobre el marco financiero europeo, SOLID, COUNT, entr
 Revisión de 10976–10980 sobre normalización, cardinalidad, principios de actuación administrativa, recurso especial en contratación y participación autonómica en asuntos europeos. Véase el [registro 2135](cambios-lote-2135.json). Queda pendiente el cotejo con la academia.
 
 **10.975 con revisión registrada**, incluidas 150 pendientes, y **1.148 sin revisar**.
+
+## Lote 2136 — 4 de diciembre de 2026
+
+Revisión de 10981–10985 sobre contratación pública, referéndum consultivo, HSUPA, data marts y extensiones X.509. Véase el [registro 2136](cambios-lote-2136.json). Queda pendiente el cotejo con la academia.
+
+**10.980 con revisión registrada**, incluidas 150 pendientes, y **1.143 sin revisar**.
