@@ -25393,3 +25393,9 @@ Revisión de 10976–10980 sobre normalización, cardinalidad, principios de act
 Revisión de 10981–10985 sobre contratación pública, referéndum consultivo, HSUPA, data marts y extensiones X.509. Véase el [registro 2136](cambios-lote-2136.json). Queda pendiente el cotejo con la academia.
 
 **10.980 con revisión registrada**, incluidas 150 pendientes, y **1.143 sin revisar**.
+
+## Lote 2137 — 4 de diciembre de 2026
+
+Revisión de 10986–10990 sobre búferes, códecs de voz, responsables en el ENS, Erlang y cohesión de clases. Véase el [registro 2137](cambios-lote-2137.json). Queda pendiente el cotejo con la academia.
+
+**10.985 con revisión registrada**, incluidas 150 pendientes, y **1.138 sin revisar**.
