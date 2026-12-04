@@ -25603,3 +25603,9 @@ Revisión de 11151–11155 sobre prototipos, diagramas de flujo de datos, desarr
 Revisión de 11156–11160 sobre competencias de la UE, concesión de subvenciones, riesgos de proyecto, ROI y Directorio Común. Véase el [registro 2171](cambios-lote-2171.json). Queda pendiente el cotejo con la academia.
 
 **11.155 con revisión registrada**, incluidas 150 pendientes, y **968 sin revisar**.
+
+## Lote 2172 — 4 de diciembre de 2026
+
+Revisión de 11161–11165 sobre digitalización, eventos JSF, archivo electrónico, oráculos y cobertura de ramas. Véase el [registro 2172](cambios-lote-2172.json). Queda pendiente el cotejo con la academia.
+
+**11.160 con revisión registrada**, incluidas 150 pendientes, y **963 sin revisar**.
