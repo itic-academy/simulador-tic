@@ -25537,3 +25537,9 @@ Revisión de 11096–11100 sobre acceso por contención, IEEE 802.3, FDDI, lider
 Revisión de 11101–11105 sobre exclusión publicitaria, WCF dúplex, catálogo de estándares, definición de servicio en ITIL 4 y SOAP. Véase el [registro 2160](cambios-lote-2160.json). Queda pendiente el cotejo con la academia.
 
 **11.100 con revisión registrada**, incluidas 150 pendientes, y **1.023 sin revisar**.
+
+## Lote 2161 — 4 de diciembre de 2026
+
+Revisión de 11106–11110 sobre MAGERIT, presidencia de las CMAD, licencias de software, testigos de sesión OSI y objetivos del Plan de Digitalización 2021–2025. Véase el [registro 2161](cambios-lote-2161.json). Queda pendiente el cotejo con la academia.
+
+**11.105 con revisión registrada**, incluidas 150 pendientes, y **1.018 sin revisar**.
