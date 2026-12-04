@@ -25375,3 +25375,9 @@ Revisión de 10961–10965 sobre OLAP, puerto HTTP, localización GSM, restricci
 Revisión de 10966–10970 sobre MAGERIT, clasificación Tier, proceso forense digital, historia de vida de entidades y PLC. Véase el [registro 2133](cambios-lote-2133.json). Queda pendiente el cotejo con la academia.
 
 **10.965 con revisión registrada**, incluidas 150 pendientes, y **1.158 sin revisar**.
+
+## Lote 2134 — 4 de diciembre de 2026
+
+Revisión de 10971–10975 sobre el marco financiero europeo, SOLID, COUNT, entrevistas de requisitos y DOP. Véase el [registro 2134](cambios-lote-2134.json). Queda pendiente el cotejo con la academia.
+
+**10.970 con revisión registrada**, incluidas 150 pendientes, y **1.153 sin revisar**.
