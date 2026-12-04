@@ -26029,3 +26029,9 @@ Revisión de 11506–11510 sobre cardinalidades, estimación COCOMO II, flujo de
 Revisión de 11511–11515 sobre flujos de datos, riesgos en el modelo en espiral, diseño modular y multiplicidad UML. Véase el [registro 2242](cambios-lote-2242.json). Queda pendiente el cotejo con la academia.
 
 **11.510 con revisión registrada**, incluidas 150 pendientes, y **613 sin revisar**.
+
+## Lote 2243 — 4 de diciembre de 2026
+
+Revisión de 11516–11520 sobre COCOMO, TYPO3, BPMN, requisitos en MÉTRICA v3 y WS-BPEL. Véase el [registro 2243](cambios-lote-2243.json). Queda pendiente el cotejo con la academia.
+
+**11.515 con revisión registrada**, incluidas 150 pendientes, y **608 sin revisar**.
