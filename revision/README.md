@@ -25777,3 +25777,9 @@ Revisión de 11296–11300 sobre SEO, TDD, prescripciones técnicas, competencia
 Revisión de 11301–11305 sobre Administraciones Públicas, grados de dependencia, cómputo en registros electrónicos, Puntos de Atención al Emprendedor y gestión de incidencias y solicitudes. Véase el [registro 2200](cambios-lote-2200.json). Queda pendiente el cotejo con la academia.
 
 **11.300 con revisión registrada**, incluidas 150 pendientes, y **823 sin revisar**.
+
+## Lote 2201 — 4 de diciembre de 2026
+
+Revisión de 11306–11310 sobre el SDA 26/2021, recogida de cartuchos, AHP, @firma y los ejes de España Digital 2025. Véase el [registro 2201](cambios-lote-2201.json). Queda pendiente el cotejo con la academia.
+
+**11.305 con revisión registrada**, incluidas 150 pendientes, y **818 sin revisar**.
