@@ -25981,3 +25981,9 @@ Revisión de 11466–11470 sobre decretos-leyes, valor estimado de contratos, de
 Revisión de 11471–11475 sobre auditoría del ENI, temperatura en centros de datos, programación estructurada, proyecciones cartográficas y GLONASS. Véase el [registro 2234](cambios-lote-2234.json). Queda pendiente el cotejo con la academia.
 
 **11.470 con revisión registrada**, incluidas 150 pendientes, y **653 sin revisar**.
+
+## Lote 2235 — 4 de diciembre de 2026
+
+Revisión de 11476–11480 sobre sharding, gestión de riesgos del ENS, Oficina del Dato, composición del Senado y Coreper. Véase el [registro 2235](cambios-lote-2235.json). Queda pendiente el cotejo con la academia.
+
+**11.475 con revisión registrada**, incluidas 150 pendientes, y **648 sin revisar**.
