@@ -25519,3 +25519,9 @@ Revisión de 11081–11085 sobre topología en estrella, IEEE 802.3 y 802.18, DQ
 Revisión de 11086–11090 sobre recuperación FDDI, acceso Token Ring, Token Bus, SSH y BGP. Véase el [registro 2157](cambios-lote-2157.json). Queda pendiente el cotejo con la academia.
 
 **11.085 con revisión registrada**, incluidas 150 pendientes, y **1.038 sin revisar**.
+
+## Lote 2158 — 4 de diciembre de 2026
+
+Revisión de 11091–11095 sobre Ethernet dúplex, paso de testigo, IEEE 802.19, arquitectura SNMP y encaminamiento por vector de distancias. Véase el [registro 2158](cambios-lote-2158.json). Queda pendiente el cotejo con la academia.
+
+**11.090 con revisión registrada**, incluidas 150 pendientes, y **1.033 sin revisar**.

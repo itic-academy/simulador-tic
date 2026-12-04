@@ -548745,71 +548745,180 @@
       "id": 11091,
       "bloque": 0,
       "tema": 0,
-      "texto": "El protocolo CSMA/CD utilizado en el subnivel MAC de las LAN es propio de las redes:",
+      "texto": "¿En qué modo de un enlace Ethernet punto a punto se desactiva CSMA/CD y ambos extremos pueden transmitir simultáneamente?",
       "opciones": [
-        "Ethernet",
-        "Token ring",
-        "Token bus",
-        "Se puede emplear en cualquiera de las anteriores"
+        "Dúplex completo.",
+        "Semidúplex.",
+        "Símplex.",
+        "Paso de testigo."
       ],
       "respuesta_correcta": 0,
-      "comentarios": ""
+      "comentarios": "El dúplex completo permite transmisión y recepción simultáneas. CSMA/CD se usa para arbitrar el acceso en Ethernet semidúplex de medio compartido.",
+      "clasificacion": {
+        "A1": [
+          "A1-118"
+        ],
+        "A2": [
+          "A2-II-8"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://technav.ieee.org/topic/ieee-8023-standards/",
+            "referencia": "IEEE, 802.3 Standards"
+          }
+        ],
+        "observaciones": "El dúplex completo permite transmisión y recepción simultáneas. CSMA/CD se usa para arbitrar el acceso en Ethernet semidúplex de medio compartido."
+      }
     },
     {
       "id": 11092,
       "bloque": 0,
       "tema": 0,
-      "texto": "Los métodos de control de acceso al medio de transmisión en las redes de área local describen las reglas que gobiernan cuándo los dispositivos están autorizados a transmitir, evitándose así las colisiones. Estos métodos son:",
+      "texto": "¿Qué diferencia al paso de testigo de un método de acceso por contienda como CSMA/CD?",
       "opciones": [
-        "CSMA/CD y CSMA/CA",
-        "Selección o encuesta (“polling”), contienda o contención y reserva o paso de testigo (“token passing”)",
-        "Ethernet, IEEE 802.3 y IEEE 802.5",
-        "Bus, árbol y anillo"
+        "El paso de testigo asigna una frecuencia fija a cada estación.",
+        "El permiso para transmitir se concede al capturar el testigo.",
+        "El paso de testigo requiere que dos estaciones transmitan simultáneamente.",
+        "El acceso por contienda distribuye un testigo a cada estación."
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "El testigo coordina el turno de acceso. En un método por contienda, varias estaciones pueden intentar acceder al mismo medio.",
+      "clasificacion": {
+        "A1": [
+          "A1-118"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://www.cisco.com/en/US/docs/internetworking/troubleshooting/guide/tr1906.html",
+            "referencia": "Cisco, Token Ring, Token Passing"
+          }
+        ],
+        "observaciones": "El testigo coordina el turno de acceso. En un método por contienda, varias estaciones pueden intentar acceder al mismo medio."
+      }
     },
     {
       "id": 11093,
       "bloque": 0,
       "tema": 0,
-      "texto": "¿A qué se dedica el grupo de trabajo 802.19 del IEEE?",
+      "texto": "¿Qué ámbito aborda el grupo de trabajo IEEE 802.19?",
       "opciones": [
-        "Grupo asesor en regulación radioeléctrica",
-        "Grupo asesor en coexistencia de estándares 802",
-        "Resilient Packet Ring",
-        "Traspaso entre redes"
+        "La regulación radioeléctrica como grupo asesor 802.18.",
+        "La coexistencia de redes inalámbricas IEEE 802.",
+        "El anillo de paquetes resiliente.",
+        "El encaminamiento entre sistemas autónomos."
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "IEEE 802.19 trabaja en la coexistencia de sistemas inalámbricos, especialmente cuando comparten espectro.",
+      "clasificacion": {
+        "A1": [
+          "A1-129"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://www.ieee802.org/19/",
+            "referencia": "IEEE 802.19 Wireless Coexistence Working Group"
+          }
+        ],
+        "observaciones": "IEEE 802.19 trabaja en la coexistencia de sistemas inalámbricos, especialmente cuando comparten espectro."
+      }
     },
     {
       "id": 11094,
       "bloque": 0,
       "tema": 0,
-      "texto": "En relación con el protocolo SNMP.",
+      "texto": "En la arquitectura SNMP, ¿qué aplicación genera tradicionalmente las peticiones de gestión de un dispositivo?",
       "opciones": [
-        "Es un protocolo definido a nivel de enlace de red del modelo OSI.",
-        "No es necesario disponer de agentes para obtener la información de gestión.",
-        "Es un protocolo orientado a conexión.",
-        "Se compone de un conjunto de normas para gestión de la red."
+        "El generador de notificaciones del agente.",
+        "El protocolo de encaminamiento del dispositivo.",
+        "El controlador de capa física.",
+        "El generador de órdenes del gestor."
       ],
       "respuesta_correcta": 3,
-      "comentarios": ""
+      "comentarios": "El gestor ejecuta una aplicación generadora de órdenes. Una aplicación del agente procesa las peticiones y puede devolver respuestas con datos de gestión.",
+      "clasificacion": {
+        "A1": [
+          "A1-118"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://www.rfc-editor.org/rfc/rfc3411#section-2.1",
+            "referencia": "RFC 3411, arquitectura de gestión SNMP"
+          }
+        ],
+        "observaciones": "El gestor ejecuta una aplicación generadora de órdenes. Una aplicación del agente procesa las peticiones y puede devolver respuestas con datos de gestión."
+      }
     },
     {
       "id": 11095,
       "bloque": 0,
       "tema": 0,
-      "texto": "En el encaminamiento por vector-distancia cada router:",
+      "texto": "En el encaminamiento por vector de distancias, ¿qué información intercambia cada encaminador con sus vecinos?",
       "opciones": [
-        "Envía una tabla a sus routers vecinos con la distancia de él a todos los destinos.",
-        "Envía una tabla a todos los routers con la distancia de él a todos los destinos.",
-        "Envía una tabla a sus routers vecinos con la distancia de él a todos sus vecinos.",
-        "Envía una tabla a todos los routers con la distancia de él a todos sus vecinos."
+        "Destinos alcanzables y su métrica de distancia.",
+        "El estado detallado de cada enlace de toda la red.",
+        "Solo las direcciones de sus interfaces locales.",
+        "El contenido de los paquetes que ha reenviado."
       ],
       "respuesta_correcta": 0,
-      "comentarios": ""
+      "comentarios": "Cada encaminador anuncia a sus vecinos las distancias estimadas a los destinos. El receptor combina esas métricas con el coste de llegar al vecino que las anuncia.",
+      "clasificacion": {
+        "A1": [
+          "A1-108"
+        ],
+        "A2": [
+          "A2-II-8"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://www.rfc-editor.org/rfc/rfc2453#section-3.4",
+            "referencia": "RFC 2453, §3.4"
+          }
+        ],
+        "observaciones": "Cada encaminador anuncia a sus vecinos las distancias estimadas a los destinos. El receptor combina esas métricas con el coste de llegar al vecino que las anuncia."
+      }
     },
     {
       "id": 11096,
