@@ -25963,3 +25963,9 @@ Revisión de 11451–11455 sobre composición, mandato y presidencia del CGPJ, t
 Revisión de 11456–11460 sobre MAGERIT, protección de portátiles, administración de bases de datos, DTD y modelo en espiral. Véase el [registro 2231](cambios-lote-2231.json). Queda pendiente el cotejo con la academia.
 
 **11.455 con revisión registrada**, incluidas 150 pendientes, y **668 sin revisar**.
+
+## Lote 2232 — 4 de diciembre de 2026
+
+Revisión de 11461–11465 sobre descomposición funcional, transiciones de estado, análisis de sistemas, soberanía y leyes de armonización. Véase el [registro 2232](cambios-lote-2232.json). Queda pendiente el cotejo con la academia.
+
+**11.460 con revisión registrada**, incluidas 150 pendientes, y **663 sin revisar**.
