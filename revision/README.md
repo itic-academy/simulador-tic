@@ -25321,3 +25321,9 @@ Revisión de 10916–10920 sobre inteligencia de negocio, valor añadido sectori
 Revisión de 10921–10925 sobre antecedentes de UML, programación presupuestaria, RTO, participación digital y NFS. Véase el [registro 2124](cambios-lote-2124.json). Queda pendiente el cotejo con la academia.
 
 **10.920 con revisión registrada**, incluidas 150 pendientes, y **1.203 sin revisar**.
+
+## Lote 2125 — 4 de diciembre de 2026
+
+Revisión de 10926–10930 sobre HLR, TETRA, modulación HSDPA, handover y transporte Iu en UMTS Release 1999. Véase el [registro 2125](cambios-lote-2125.json). Queda pendiente el cotejo con la academia.
+
+**10.925 con revisión registrada**, incluidas 150 pendientes, y **1.198 sin revisar**.
