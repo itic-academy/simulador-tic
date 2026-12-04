@@ -558934,71 +558934,184 @@
       "id": 11371,
       "bloque": 0,
       "tema": 0,
-      "texto": "En relación con los Sistemas Operativos, ¿Qué se entiende por overhead?",
+      "texto": "¿Qué operación contribuye al coste de CPU de un cambio de contexto entre procesos?",
       "opciones": [
-        "Porcentaje de tiempo que transcurre entre la cabecera (header) del primer paquete y el siguiente",
-        "Porcentaje de tiempo en el que la CPU está atendiendo a tareas del propio sistema",
-        "Tiempo que tarda la cabeza del disco, una vez posicionada en la pista, en acceder al sector que le interesa",
-        "Porcentaje de tiempo que la CPU gasta en tratar los datos de entrada"
+        "Guardar los registros del proceso saliente y restaurar los del entrante.",
+        "Leer un sector del disco tras posicionar el cabezal.",
+        "Comprimir los datos de entrada de la aplicación.",
+        "Transmitir la cabecera de un paquete de red."
       ],
-      "respuesta_correcta": 1,
-      "comentarios": ""
+      "respuesta_correcta": 0,
+      "comentarios": "El sistema guarda el estado necesario para reanudar el proceso saliente y restaura el del entrante. Es trabajo de gestión que consume tiempo de CPU.",
+      "clasificacion": {
+        "A1": [
+          "A1-60"
+        ],
+        "A2": [
+          "A2-II-6"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-mechanisms.pdf#page=9",
+            "referencia": "Operating Systems: Three Easy Pieces, Mechanism: Limited Direct Execution"
+          }
+        ],
+        "observaciones": "El sistema guarda el estado necesario para reanudar el proceso saliente y restaura el del entrante. Es trabajo de gestión que consume tiempo de CPU."
+      }
     },
     {
       "id": 11372,
       "bloque": 0,
       "tema": 0,
-      "texto": "¿Cuál de los siguientes elementos de una base de datos Oracle almacena cada operación que se efectúe en la base de datos y se utiliza en las operaciones de recuperación hacia adelante, roll forward, durante las recuperaciones de la BD?",
+      "texto": "¿Qué ficheros de Oracle Database contienen los registros de cambios que se reaplican durante la recuperación hacia adelante?",
       "opciones": [
-        "Ficheros redo log",
-        "Shared SQL Pool",
-        "Segmento de rollback",
-        "Roll-forward recovery file"
+        "Ficheros redo log.",
+        "Ficheros de configuración de red.",
+        "Ficheros de auditoría.",
+        "Ficheros temporales de ordenación."
       ],
       "respuesta_correcta": 0,
-      "comentarios": ""
+      "comentarios": "Oracle recupera los vectores de cambio de los registros redo y los aplica de nuevo a los bloques correspondientes.",
+      "clasificacion": {
+        "A1": [
+          "A1-58"
+        ],
+        "A2": [
+          "A2-II-5"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://docs.oracle.com/en/database/oracle/oracle-database/19/admin/managing-the-redo-log.html",
+            "referencia": "Oracle Database Administrator’s Guide, Managing the Redo Log"
+          }
+        ],
+        "observaciones": "Oracle recupera los vectores de cambio de los registros redo y los aplica de nuevo a los bloques correspondientes."
+      }
     },
     {
       "id": 11373,
       "bloque": 0,
       "tema": 0,
-      "texto": "Señalar cual no es una característica de las restricciones:",
+      "texto": "En UML, ¿qué expresa una restricción (Constraint) sobre los elementos del modelo?",
       "opciones": [
-        "Permite sincronizar el comportamiento de los objetos buscando equilibrio entre sus atributos",
-        "Permiten expresar múltiples relaciones causa-efecto mediante ecuaciones",
-        "Pueden ser cualitativas (dominios discretos) o numéricas",
-        "Representan sentencias condicionales donde a partir de antecedentes pueden obtenerse los consecuentes"
+        "Una condición que deben satisfacer para que el modelo sea válido.",
+        "Una orden que inicia la ejecución de un método.",
+        "Una relación de herencia obligatoria entre dos clases.",
+        "Una secuencia temporal de mensajes."
       ],
-      "respuesta_correcta": 3,
-      "comentarios": ""
+      "respuesta_correcta": 0,
+      "comentarios": "La restricción expresa una condición sobre uno o más elementos del modelo. La especificación de la restricción se evalúa como un valor booleano.",
+      "clasificacion": {
+        "A1": [
+          "A1-75"
+        ],
+        "A2": [
+          "A2-III-9"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://www.omg.org/spec/UML/2.5.1/PDF",
+            "referencia": "OMG UML 2.5.1, §7.6, Constraints"
+          }
+        ],
+        "observaciones": "La restricción expresa una condición sobre uno o más elementos del modelo. La especificación de la restricción se evalúa como un valor booleano."
+      }
     },
     {
       "id": 11374,
       "bloque": 0,
       "tema": 0,
-      "texto": "En imágenes multiespectrales el análisis de componentes principales sirve para:",
+      "texto": "¿Para qué se puede aplicar el análisis de componentes principales a las bandas correlacionadas de una imagen multiespectral?",
       "opciones": [
-        "Eliminar ruidos.",
-        "Eliminación de información redundante.",
-        "Enmascaramiento o reducción de ciertos efectos atmosféricos o topográficos.",
-        "Poder superponer imágenes de cara a su posterior tratamiento."
+        "Para reducir el número de componentes necesarias para representar buena parte de la variabilidad.",
+        "Para asignar coordenadas geográficas a cada píxel.",
+        "Para corregir automáticamente la nubosidad en todas las bandas.",
+        "Para aumentar la resolución espacial original del sensor."
       ],
-      "respuesta_correcta": 1,
-      "comentarios": ""
+      "respuesta_correcta": 0,
+      "comentarios": "La transformación concentra parte de la variabilidad común en las primeras componentes. Conservar las más informativas reduce la dimensionalidad y la redundancia.",
+      "clasificacion": {
+        "A1": [
+          "A1-87"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://www.umesc.usgs.gov/documents/misc/umgap/98-g001.pdf#page=16",
+            "referencia": "USGS, Satellite Image Data"
+          }
+        ],
+        "observaciones": "La transformación concentra parte de la variabilidad común en las primeras componentes. Conservar las más informativas reduce la dimensionalidad y la redundancia."
+      }
     },
     {
       "id": 11375,
       "bloque": 0,
       "tema": 0,
-      "texto": "En la orientación a objetos, la propiedad que permite ocultar detalles de un objeto se denomina:",
+      "texto": "¿Qué principio de la orientación a objetos permite ocultar el estado interno y controlar el acceso a él mediante métodos?",
       "opciones": [
-        "Singularidad.",
+        "Herencia.",
         "Polimorfismo.",
-        "Reusabilidad.",
+        "Sobrecarga.",
         "Encapsulación."
       ],
       "respuesta_correcta": 3,
-      "comentarios": ""
+      "comentarios": "La encapsulación protege el estado interno y permite que otros objetos interactúen a través de los métodos que se exponen.",
+      "clasificacion": {
+        "A1": [
+          "A1-75"
+        ],
+        "A2": [
+          "A2-III-9"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://docs.oracle.com/javase/tutorial/java/concepts/object.html",
+            "referencia": "Oracle Java Tutorials, What Is an Object?"
+          }
+        ],
+        "observaciones": "La encapsulación protege el estado interno y permite que otros objetos interactúen a través de los métodos que se exponen."
+      }
     },
     {
       "id": 11376,

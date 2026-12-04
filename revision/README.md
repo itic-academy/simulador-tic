@@ -25855,3 +25855,9 @@ Revisión de 11361–11365 sobre entrada en vigor del Tratado de Maastricht, not
 Revisión de 11366–11370 sobre WCAG 2.2, Red SARA, RUN, CEPT y utilización de recursos. Véase el [registro 2213](cambios-lote-2213.json). Queda pendiente el cotejo con la academia.
 
 **11.365 con revisión registrada**, incluidas 150 pendientes, y **758 sin revisar**.
+
+## Lote 2214 — 4 de diciembre de 2026
+
+Revisión de 11371–11375 sobre cambio de contexto, recuperación en Oracle, restricciones UML, análisis multiespectral y encapsulación. Véase el [registro 2214](cambios-lote-2214.json). Queda pendiente el cotejo con la academia.
+
+**11.370 con revisión registrada**, incluidas 150 pendientes, y **753 sin revisar**.
