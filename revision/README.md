@@ -25459,3 +25459,9 @@ Revisión de 11031–11035 sobre detección de rectas, hora oficial del ENI, Dal
 Revisión de 11036–11040 sobre ART, Cocoa Touch, XNU, Android Marshmallow y Xcode. Véase el [registro 2147](cambios-lote-2147.json). Queda pendiente el cotejo con la academia.
 
 **11.035 con revisión registrada**, incluidas 150 pendientes, y **1.088 sin revisar**.
+
+## Lote 2148 — 4 de diciembre de 2026
+
+Revisión de 11041–11045 sobre JIT en Dalvik, versiones de OS X, RecyclerView, Core Motion y acceso al medio en Token Ring. Véase el [registro 2148](cambios-lote-2148.json). Queda pendiente el cotejo con la academia.
+
+**11.040 con revisión registrada**, incluidas 150 pendientes, y **1.083 sin revisar**.
