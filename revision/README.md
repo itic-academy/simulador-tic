@@ -25849,3 +25849,9 @@ Revisión de 11356–11360 sobre SIP, SMTP, asignación de dominios .es, NAT y t
 Revisión de 11361–11365 sobre entrada en vigor del Tratado de Maastricht, notificaciones electrónicas, EGATUR 2019, acceso a bienes y servicios y declaración de servicios compartidos. Véase el [registro 2212](cambios-lote-2212.json). Queda pendiente el cotejo con la academia.
 
 **11.360 con revisión registrada**, incluidas 150 pendientes, y **763 sin revisar**.
+
+## Lote 2213 — 4 de diciembre de 2026
+
+Revisión de 11366–11370 sobre WCAG 2.2, Red SARA, RUN, CEPT y utilización de recursos. Véase el [registro 2213](cambios-lote-2213.json). Queda pendiente el cotejo con la academia.
+
+**11.365 con revisión registrada**, incluidas 150 pendientes, y **758 sin revisar**.
