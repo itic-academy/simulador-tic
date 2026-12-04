@@ -26011,3 +26011,9 @@ Revisión de 11491–11495 sobre diagramas de flujo de datos, propiedades del so
 Revisión de 11496–11500 sobre capas OSI, puentes Ethernet, HDSL, WiMAX y régimen sancionador histórico de telecomunicaciones. Véase el [registro 2239](cambios-lote-2239.json). Queda pendiente el cotejo con la academia.
 
 **11.495 con revisión registrada**, incluidas 150 pendientes, y **628 sin revisar**.
+
+## Lote 2240 — 4 de diciembre de 2026
+
+Revisión de 11501–11505 sobre arquitectura de tres niveles, modelo en espiral, entidades débiles, COBIT 5 y calidad del producto. Véase el [registro 2240](cambios-lote-2240.json). Queda pendiente el cotejo con la academia.
+
+**11.500 con revisión registrada**, incluidas 150 pendientes, y **623 sin revisar**.
