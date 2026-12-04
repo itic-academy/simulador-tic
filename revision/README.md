@@ -25381,3 +25381,9 @@ Revisión de 10966–10970 sobre MAGERIT, clasificación Tier, proceso forense d
 Revisión de 10971–10975 sobre el marco financiero europeo, SOLID, COUNT, entrevistas de requisitos y DOP. Véase el [registro 2134](cambios-lote-2134.json). Queda pendiente el cotejo con la academia.
 
 **10.970 con revisión registrada**, incluidas 150 pendientes, y **1.153 sin revisar**.
+
+## Lote 2135 — 4 de diciembre de 2026
+
+Revisión de 10976–10980 sobre normalización, cardinalidad, principios de actuación administrativa, recurso especial en contratación y participación autonómica en asuntos europeos. Véase el [registro 2135](cambios-lote-2135.json). Queda pendiente el cotejo con la academia.
+
+**10.975 con revisión registrada**, incluidas 150 pendientes, y **1.148 sin revisar**.
