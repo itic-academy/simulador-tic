@@ -25465,3 +25465,9 @@ Revisión de 11036–11040 sobre ART, Cocoa Touch, XNU, Android Marshmallow y Xc
 Revisión de 11041–11045 sobre JIT en Dalvik, versiones de OS X, RecyclerView, Core Motion y acceso al medio en Token Ring. Véase el [registro 2148](cambios-lote-2148.json). Queda pendiente el cotejo con la academia.
 
 **11.040 con revisión registrada**, incluidas 150 pendientes, y **1.083 sin revisar**.
+
+## Lote 2149 — 4 de diciembre de 2026
+
+Revisión de 11046–11050 sobre Ethernet compartido, slow start de TCP, IEEE 802.6, notificaciones SNMP y Gigabit Ethernet. Véase el [registro 2149](cambios-lote-2149.json). Queda pendiente el cotejo con la academia.
+
+**11.045 con revisión registrada**, incluidas 150 pendientes, y **1.078 sin revisar**.
