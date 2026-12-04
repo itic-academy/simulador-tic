@@ -25633,3 +25633,9 @@ Revisión de 11176–11180 sobre DCOM, Windows Forms, enlace de datos, bibliotec
 Revisión de 11181–11185 sobre ASP clásico, Azure, POCO, conexiones ADO.NET y ASP.NET Core. Véase el [registro 2176](cambios-lote-2176.json). Queda pendiente el cotejo con la academia.
 
 **11.180 con revisión registrada**, incluidas 150 pendientes, y **943 sin revisar**.
+
+## Lote 2177 — 4 de diciembre de 2026
+
+Revisión de 11186–11190 sobre DataAdapter, CLS, CLR, CIL y lectura de XML en ADO.NET. Véase el [registro 2177](cambios-lote-2177.json). Queda pendiente el cotejo con la academia.
+
+**11.185 con revisión registrada**, incluidas 150 pendientes, y **938 sin revisar**.
