@@ -26023,3 +26023,9 @@ Revisión de 11501–11505 sobre arquitectura de tres niveles, modelo en espiral
 Revisión de 11506–11510 sobre cardinalidades, estimación COCOMO II, flujo de datos, requisitos funcionales y modularidad. Véase el [registro 2241](cambios-lote-2241.json). Queda pendiente el cotejo con la academia.
 
 **11.505 con revisión registrada**, incluidas 150 pendientes, y **618 sin revisar**.
+
+## Lote 2242 — 4 de diciembre de 2026
+
+Revisión de 11511–11515 sobre flujos de datos, riesgos en el modelo en espiral, diseño modular y multiplicidad UML. Véase el [registro 2242](cambios-lote-2242.json). Queda pendiente el cotejo con la academia.
+
+**11.510 con revisión registrada**, incluidas 150 pendientes, y **613 sin revisar**.
