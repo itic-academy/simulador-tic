@@ -1,0 +1,272 @@
+{
+  "fecha": "2026-12-04",
+  "alcance": "IDs 11021–11025; revisión individual con fuentes y pendientes explícitos.",
+  "cambios": [
+    {
+      "id": 11021,
+      "original": {
+        "id": 11021,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "Cuando se transforma un modelo E/R a modelo relacional las relaciones 1:N:",
+        "opciones": [
+          "Se transforman por el mecanismo de propagación de clave ajena.",
+          "Generan una tabla igual que una relación N:M.",
+          "Dependiendo del tipo de consultas posteriores se genera o no la tabla.",
+          "Si el volumen de datos es muy grande se genera la tabla."
+        ],
+        "respuesta_correcta": 0,
+        "comentarios": ""
+      },
+      "actualizada": {
+        "id": 11021,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "Cada pedido pertenece a un cliente y cada cliente puede tener varios pedidos. ¿Dónde se coloca la clave ajena al transformar esta asociación 1:N en tablas?",
+        "opciones": [
+          "En Pedido, con referencia a Cliente.",
+          "En Cliente, con referencia a Pedido.",
+          "En ambas tablas como referencia a sí mismas.",
+          "En una tabla independiente con una fila por cliente, sin referencia a Pedido."
+        ],
+        "respuesta_correcta": 0,
+        "comentarios": "Se propaga la clave del lado uno al lado muchos. Cada fila de Pedido guarda así la referencia a su cliente.",
+        "clasificacion": {
+          "A1": [
+            "A1-64"
+          ],
+          "A2": [
+            "A2-II-5"
+          ],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [],
+        "revision": {
+          "estado": "corregida",
+          "fecha": "2026-12-04",
+          "fuentes": [
+            {
+              "url": "https://administracionelectronica.gob.es/pae_Home/dam/jcr%3Ada7d91fa-d6bd-467c-be32-a72e27c603b3/METRICA_V3_Tecnicas.pdf#page=78",
+              "referencia": "MÉTRICA v3, transformación del modelo E/R al relacional"
+            }
+          ],
+          "observaciones": "Se propaga la clave del lado uno al lado muchos. Cada fila de Pedido guarda así la referencia a su cliente."
+        }
+      }
+    },
+    {
+      "id": 11022,
+      "original": {
+        "id": 11022,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "La técnica de acceso al medio utilizada en redes Ethernet se denomina:",
+        "opciones": [
+          "CSMA",
+          "CSMA/CD",
+          "CSMA/CA",
+          "Ninguna de las anteriores"
+        ],
+        "respuesta_correcta": 1,
+        "comentarios": ""
+      },
+      "actualizada": {
+        "id": 11022,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "¿Qué método arbitra el acceso al medio en Ethernet clásico de medio compartido y semidúplex?",
+        "opciones": [
+          "Paso de testigo.",
+          "CSMA/CD.",
+          "CSMA/CA.",
+          "Sondeo centralizado."
+        ],
+        "respuesta_correcta": 1,
+        "comentarios": "CSMA/CD comprueba si el medio está libre y detecta las colisiones. En los enlaces Ethernet punto a punto a dúplex completo no se activa ese algoritmo.",
+        "clasificacion": {
+          "A1": [
+            "A1-118"
+          ],
+          "A2": [
+            "A2-II-8"
+          ],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [],
+        "revision": {
+          "estado": "corregida",
+          "fecha": "2026-12-04",
+          "fuentes": [
+            {
+              "url": "https://technav.ieee.org/topic/ieee-8023-standards/",
+              "referencia": "IEEE, 802.3 Standards"
+            }
+          ],
+          "observaciones": "CSMA/CD comprueba si el medio está libre y detecta las colisiones. En los enlaces Ethernet punto a punto a dúplex completo no se activa ese algoritmo."
+        }
+      }
+    },
+    {
+      "id": 11023,
+      "original": {
+        "id": 11023,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "En un sistema de transmisión digital…",
+        "opciones": [
+          "El ruido es acumulativo.",
+          "Cada repetidor puede regenerar la señal.",
+          "No tiene influencia el ruido.",
+          "Ninguna de las anteriores."
+        ],
+        "respuesta_correcta": 1,
+        "comentarios": ""
+      },
+      "actualizada": {
+        "id": 11023,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "¿Qué hace un repetidor regenerativo al recibir una señal digital degradada?",
+        "opciones": [
+          "Entrega una copia amplificada de toda la forma de onda recibida.",
+          "Reconstruye la señal dentro de los límites especificados de amplitud, forma y temporización.",
+          "Cambia el protocolo de aplicación utilizado en origen.",
+          "Reduce el número de símbolos que forman cada mensaje."
+        ],
+        "respuesta_correcta": 1,
+        "comentarios": "La regeneración reconstruye los elementos de la señal digital dentro de márgenes definidos. Una degradación excesiva aún puede provocar decisiones de símbolo erróneas.",
+        "clasificacion": {
+          "A1": [
+            "A1-108"
+          ],
+          "A2": [],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [],
+        "revision": {
+          "estado": "corregida",
+          "fecha": "2026-12-04",
+          "fuentes": [
+            {
+              "url": "https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/4.260.43.en.1014.pdf#page=23",
+              "referencia": "CCITT, volumen III, fascículo III.4, regeneración digital"
+            }
+          ],
+          "observaciones": "La regeneración reconstruye los elementos de la señal digital dentro de márgenes definidos. Una degradación excesiva aún puede provocar decisiones de símbolo erróneas."
+        }
+      }
+    },
+    {
+      "id": 11024,
+      "original": {
+        "id": 11024,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "¿Cuál de las siguientes no se corresponde con una guía de accesibilidad WAI?",
+        "opciones": [
+          "ATAG",
+          "UAAG",
+          "WAI-ARIA",
+          "FAAG"
+        ],
+        "respuesta_correcta": 3,
+        "comentarios": ""
+      },
+      "actualizada": {
+        "id": 11024,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "¿Qué directrices del W3C se centran en hacer accesibles las herramientas de autor y en facilitar que estas produzcan contenido web accesible?",
+        "opciones": [
+          "ATAG.",
+          "UAAG.",
+          "WAI-ARIA.",
+          "WCAG."
+        ],
+        "respuesta_correcta": 0,
+        "comentarios": "ATAG aborda tanto la accesibilidad de la herramienta para quienes crean contenido como el apoyo que ofrece para producir contenido accesible.",
+        "clasificacion": {
+          "A1": [
+            "A1-44"
+          ],
+          "A2": [
+            "A2-III-14"
+          ],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [],
+        "revision": {
+          "estado": "corregida",
+          "fecha": "2026-12-04",
+          "fuentes": [
+            {
+              "url": "https://www.w3.org/TR/ATAG/",
+              "referencia": "W3C, ATAG 2.0"
+            }
+          ],
+          "observaciones": "ATAG aborda tanto la accesibilidad de la herramienta para quienes crean contenido como el apoyo que ofrece para producir contenido accesible."
+        }
+      }
+    },
+    {
+      "id": 11025,
+      "original": {
+        "id": 11025,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "¿Qué algoritmo utiliza el cifrado por bloques?",
+        "opciones": [
+          "ElGamal",
+          "DSA",
+          "RSA",
+          "DES"
+        ],
+        "respuesta_correcta": 3,
+        "comentarios": ""
+      },
+      "actualizada": {
+        "id": 11025,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "¿Qué algoritmo histórico de cifrado simétrico por bloques especificaba FIPS 46-3?",
+        "opciones": [
+          "ElGamal.",
+          "DSA.",
+          "RSA.",
+          "DES."
+        ],
+        "respuesta_correcta": 3,
+        "comentarios": "DES cifra bloques de 64 bits con una clave efectiva de 56 bits. NIST retiró FIPS 46-3 en 2005.",
+        "clasificacion": {
+          "A1": [
+            "A1-79"
+          ],
+          "A2": [],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [],
+        "revision": {
+          "estado": "historica",
+          "fecha": "2026-12-04",
+          "fuentes": [
+            {
+              "url": "https://csrc.nist.gov/pubs/fips/46-3/final",
+              "referencia": "NIST, FIPS 46-3, retirado en 2005"
+            }
+          ],
+          "observaciones": "DES cifra bloques de 64 bits con una clave efectiva de 56 bits. NIST retiró FIPS 46-3 en 2005."
+        }
+      }
+    }
+  ]
+}

@@ -25435,3 +25435,9 @@ Revisión de 11011–11015 sobre nombramiento del fiscal general, contratos patr
 Revisión de 11016–11020 sobre CMIP, pruebas de aceptación, compilación AOT en Android, arquitectura medallion e historial dimensional. Véase el [registro 2143](cambios-lote-2143.json). Queda pendiente el cotejo con la academia.
 
 **11.015 con revisión registrada**, incluidas 150 pendientes, y **1.108 sin revisar**.
+
+## Lote 2144 — 4 de diciembre de 2026
+
+Revisión de 11021–11025 sobre claves ajenas, acceso al medio en Ethernet, regeneración de señales, ATAG y DES. Véase el [registro 2144](cambios-lote-2144.json). Queda pendiente el cotejo con la academia.
+
+**11.020 con revisión registrada**, incluidas 150 pendientes, y **1.103 sin revisar**.
