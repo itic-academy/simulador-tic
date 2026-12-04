@@ -25471,3 +25471,9 @@ Revisión de 11041–11045 sobre JIT en Dalvik, versiones de OS X, RecyclerView,
 Revisión de 11046–11050 sobre Ethernet compartido, slow start de TCP, IEEE 802.6, notificaciones SNMP y Gigabit Ethernet. Véase el [registro 2149](cambios-lote-2149.json). Queda pendiente el cotejo con la academia.
 
 **11.045 con revisión registrada**, incluidas 150 pendientes, y **1.078 sin revisar**.
+
+## Lote 2150 — 4 de diciembre de 2026
+
+Revisión de 11051–11055 sobre IEEE 802.1X, comprobaciones activas de Zabbix, paso de testigo, WAN y 10BASE-T. Véase el [registro 2150](cambios-lote-2150.json). Queda pendiente el cotejo con la academia.
+
+**11.050 con revisión registrada**, incluidas 150 pendientes, y **1.073 sin revisar**.

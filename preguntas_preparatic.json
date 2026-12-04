@@ -547319,71 +547319,176 @@
       "id": 11051,
       "bloque": 0,
       "tema": 0,
-      "texto": "¿Cuál de las siguientes normas del IEEE se utiliza para el control de acceso a red basada en puertos?",
+      "texto": "¿Qué norma IEEE especifica el control de acceso a la red basado en puertos?",
       "opciones": [
-        "802.1x",
-        "802.3.ay",
-        "802.11",
-        "802.3.q"
+        "IEEE 802.1X.",
+        "IEEE 802.1Q.",
+        "IEEE 802.11.",
+        "IEEE 802.3."
       ],
       "respuesta_correcta": 0,
-      "comentarios": ""
+      "comentarios": "IEEE 802.1X define el control de acceso basado en puertos y utiliza EAP sobre redes locales para el intercambio de autenticación.",
+      "clasificacion": {
+        "A1": [
+          "A1-118"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://1.ieee802.org/security/802-1x/",
+            "referencia": "IEEE 802.1X-2020"
+          }
+        ],
+        "observaciones": "IEEE 802.1X define el control de acceso basado en puertos y utiliza EAP sobre redes locales para el intercambio de autenticación."
+      }
     },
     {
       "id": 11052,
       "bloque": 0,
       "tema": 0,
-      "texto": "En un sistema de monitorización con Zabbix, indique la opción correcta si estamos haciendo un chequeo activo con los puertos por defecto",
+      "texto": "En Zabbix, ¿quién inicia la conexión para obtener la configuración de comprobaciones activas directamente del servidor y qué puerto TCP usa como destino por defecto?",
       "opciones": [
-        "Del servidor Zabbix al agente en el puerto 10051",
-        "Del servidor Zabbix al agente en el puerto 10050",
-        "Del agente (puerto aleatorio) al servidor Zabbix en el puerto 10051",
-        "Del agente (puerto aleatorio) al servidor Zabbix en el puerto 10050"
+        "El servidor, hacia el agente en el 10051.",
+        "El servidor, hacia el agente en el 10050.",
+        "El agente, hacia el servidor en el 10051.",
+        "El agente, hacia el servidor en el 10050."
       ],
       "respuesta_correcta": 2,
-      "comentarios": ""
+      "comentarios": "El agente solicita la configuración al destino indicado en ServerActive. Cuando se conecta directamente al servidor con el puerto predeterminado, usa el 10051.",
+      "clasificacion": {
+        "A1": [
+          "A1-118"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://www.zabbix.com/documentation/current/en/manual/installation/guides/more/monitor_active",
+            "referencia": "Zabbix, monitorización con comprobaciones activas"
+          }
+        ],
+        "observaciones": "El agente solicita la configuración al destino indicado en ServerActive. Cuando se conecta directamente al servidor con el puerto predeterminado, usa el 10051."
+      }
     },
     {
       "id": 11053,
       "bloque": 0,
       "tema": 0,
-      "texto": "En las LAN el proceso 'token passing' o paso de testigo supone:",
+      "texto": "En una red clásica Token Ring, ¿qué hace una estación que recibe el testigo libre y carece de datos para enviar?",
       "opciones": [
-        "Escuchar el tráfico del testigo y transmitir si no se detecta nada",
-        "Utilizar la posesión del testigo para garantizar el derecho a transmitir",
-        "Añadir tramas de testigo a las tramas de datos para acceder a la red",
-        "El testigo circula en un anillo hasta que alcanza su destino"
+        "Transmite una trama de datos vacía.",
+        "Pasa el testigo a la siguiente estación.",
+        "Conserva el testigo hasta recibir datos.",
+        "Envía el testigo directamente a la estación de destino de la última trama."
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "Las estaciones sin datos pendientes pasan el testigo para que otra estación pueda capturarlo y transmitir.",
+      "clasificacion": {
+        "A1": [
+          "A1-118"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "historica",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://www.cisco.com/en/US/docs/internetworking/troubleshooting/guide/tr1906.html",
+            "referencia": "Cisco, Troubleshooting Token Ring, Token Passing"
+          }
+        ],
+        "observaciones": "Las estaciones sin datos pendientes pasan el testigo para que otra estación pueda capturarlo y transmitir."
+      }
     },
     {
       "id": 11054,
       "bloque": 0,
       "tema": 0,
-      "texto": "En una red de área extensa (WAN):",
+      "texto": "Una empresa conecta las redes locales de sus oficinas situadas en distintas ciudades. ¿Cómo se clasifica la red que las interconecta por su alcance?",
       "opciones": [
-        "Los tiempos de propagación son bajos",
-        "Las velocidades de transmisión de datos son lentas, sobre todo comparadas con las LAN",
-        "Baja tasa de errores, haciendo innecesario procedimientos efectivos para la detección y su recuperación",
-        "Los retrasos son predecibles"
+        "PAN.",
+        "WAN.",
+        "LAN.",
+        "VLAN."
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "Una WAN interconecta redes o emplazamientos separados geográficamente. Su velocidad depende de los enlaces y tecnologías utilizados.",
+      "clasificacion": {
+        "A1": [
+          "A1-118"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://www.cisco.com/site/us/en/learn/topics/networking/what-is-a-wan-wide-area-network.html",
+            "referencia": "Cisco, What is a WAN?"
+          }
+        ],
+        "observaciones": "Una WAN interconecta redes o emplazamientos separados geográficamente. Su velocidad depende de los enlaces y tecnologías utilizados."
+      }
     },
     {
       "id": 11055,
       "bloque": 0,
       "tema": 0,
-      "texto": "La tecnología de red de área local 10Base-T:",
+      "texto": "¿Qué medio y velocidad nominal utiliza 10BASE-T?",
       "opciones": [
-        "Requiere cableado coaxial delgado",
-        "Requiere cableado de pares trenzados de categoría 5 como mínimo",
-        "Cumple el estándar IEEE 802.3",
-        "Son ciertas las respuestas 'b' y 'c'"
+        "Coaxial delgado a 10 Mb/s.",
+        "Par trenzado a 100 Mb/s.",
+        "Par trenzado a 10 Mb/s.",
+        "Fibra óptica a 10 Gb/s."
       ],
       "respuesta_correcta": 2,
-      "comentarios": ""
+      "comentarios": "10BASE-T es una variante de Ethernet IEEE 802.3 a 10 Mb/s sobre par trenzado. El coaxial delgado corresponde a 10BASE2.",
+      "clasificacion": {
+        "A1": [
+          "A1-118"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://standards.ieee.org/ieee/802.3/10422/",
+            "referencia": "IEEE 802.3, interfaces de 10 Mb/s"
+          }
+        ],
+        "observaciones": "10BASE-T es una variante de Ethernet IEEE 802.3 a 10 Mb/s sobre par trenzado. El coaxial delgado corresponde a 10BASE2."
+      }
     },
     {
       "id": 11056,
