@@ -25891,3 +25891,9 @@ Revisión de 11391–11395 sobre la escala AHP, digitalización sanitaria, MySQL
 Revisión de 11396–11400 sobre Putnam, interoperabilidad temporal, SNMPv3, OpenID Connect y ELECTRE. Véase el [registro 2219](cambios-lote-2219.json). Queda pendiente el cotejo con la academia.
 
 **11.395 con revisión registrada**, incluidas 150 pendientes, y **728 sin revisar**.
+
+## Lote 2220 — 4 de diciembre de 2026
+
+Revisión de 11401–11405 sobre universidades públicas, Europa 2020, comunicaciones comerciales, amortización y predictibilidad en WCAG. Véase el [registro 2220](cambios-lote-2220.json). Queda pendiente el cotejo con la academia.
+
+**11.400 con revisión registrada**, incluidas 150 pendientes, y **723 sin revisar**.
