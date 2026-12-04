@@ -25627,3 +25627,9 @@ Revisión de 11171–11175 sobre ASP clásico, esquema de Active Directory, ODBC
 Revisión de 11176–11180 sobre DCOM, Windows Forms, enlace de datos, biblioteca de clases y normalización de C#. Véase el [registro 2175](cambios-lote-2175.json). Queda pendiente el cotejo con la academia.
 
 **11.175 con revisión registrada**, incluidas 150 pendientes, y **948 sin revisar**.
+
+## Lote 2176 — 4 de diciembre de 2026
+
+Revisión de 11181–11185 sobre ASP clásico, Azure, POCO, conexiones ADO.NET y ASP.NET Core. Véase el [registro 2176](cambios-lote-2176.json). Queda pendiente el cotejo con la academia.
+
+**11.180 con revisión registrada**, incluidas 150 pendientes, y **943 sin revisar**.
