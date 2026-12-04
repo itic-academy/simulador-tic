@@ -25615,3 +25615,9 @@ Revisión de 11161–11165 sobre digitalización, eventos JSF, archivo electrón
 Revisión de 11166–11170 sobre portales Liferay, prefijos del SI, Content-Type, widgets de Android y serialización XML en ADO.NET. Véase el [registro 2173](cambios-lote-2173.json). Queda pendiente el cotejo con la academia.
 
 **11.165 con revisión registrada**, incluidas 150 pendientes, y **958 sin revisar**.
+
+## Lote 2174 — 4 de diciembre de 2026
+
+Revisión de 11171–11175 sobre ASP clásico, esquema de Active Directory, ODBC y versiones de ensamblados. Véase el [registro 2174](cambios-lote-2174.json). Queda pendiente el cotejo con la academia.
+
+**11.170 con revisión registrada**, incluidas 150 pendientes, y **953 sin revisar**.
