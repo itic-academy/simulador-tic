@@ -25555,3 +25555,9 @@ Revisión de 11111–11115 sobre Scrum, desarrollo iterativo, PXE, puentes y acc
 Revisión de 11116–11120 sobre UMTS, metadatos del expediente, técnicas de MAGERIT, retardo de propagación y convocatoria de referéndum. Véase el [registro 2163](cambios-lote-2163.json). Queda pendiente el cotejo con la academia.
 
 **11.115 con revisión registrada**, incluidas 150 pendientes, y **1.008 sin revisar**.
+
+## Lote 2164 — 4 de diciembre de 2026
+
+Revisión de 11121–11125 sobre el SMI de 2023, Parlamento Europeo, contratación electrónica, información registral y reenvío de tramas. Véase el [registro 2164](cambios-lote-2164.json). Queda pendiente el cotejo con la academia.
+
+**11.120 con revisión registrada**, incluidas 150 pendientes, y **1.003 sin revisar**.
