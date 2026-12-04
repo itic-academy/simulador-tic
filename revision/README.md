@@ -25531,3 +25531,9 @@ Revisión de 11091–11095 sobre Ethernet dúplex, paso de testigo, IEEE 802.19,
 Revisión de 11096–11100 sobre acceso por contención, IEEE 802.3, FDDI, liderazgo y mandato del fiscal general del Estado. Véase el [registro 2159](cambios-lote-2159.json). Queda pendiente el cotejo con la academia.
 
 **11.095 con revisión registrada**, incluidas 150 pendientes, y **1.028 sin revisar**.
+
+## Lote 2160 — 4 de diciembre de 2026
+
+Revisión de 11101–11105 sobre exclusión publicitaria, WCF dúplex, catálogo de estándares, definición de servicio en ITIL 4 y SOAP. Véase el [registro 2160](cambios-lote-2160.json). Queda pendiente el cotejo con la academia.
+
+**11.100 con revisión registrada**, incluidas 150 pendientes, y **1.023 sin revisar**.
