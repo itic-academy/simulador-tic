@@ -25723,3 +25723,9 @@ Revisión de 11251–11255 sobre VLR, EAP-TTLS, keyloggers, observación física
 Revisión de 11256–11260 sobre RSS, CAF, Nueva Gestión Pública, Agencia Digital de Andalucía e impuestos indirectos. Véase el [registro 2191](cambios-lote-2191.json). Queda pendiente el cotejo con la academia.
 
 **11.255 con revisión registrada**, incluidas 150 pendientes, y **868 sin revisar**.
+
+## Lote 2192 — 4 de diciembre de 2026
+
+Revisión de 11261–11265 sobre controles ISO, riesgo acumulado, consulta de declaraciones, AJAX y Kanban. Véase el [registro 2192](cambios-lote-2192.json). Queda pendiente el cotejo con la academia.
+
+**11.260 con revisión registrada**, incluidas 150 pendientes, y **863 sin revisar**.
