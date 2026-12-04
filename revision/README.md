@@ -25417,3 +25417,9 @@ Revisión de 10996–11000 sobre el DNI, Apache HTTP Server, la transición del 
 Revisión de 11001–11005 sobre diseño web adaptable, continuidad del negocio, publicidad de licitaciones, desplazamiento de bits en Java y direccionamiento IPv4 privado. Véase el [registro 2140](cambios-lote-2140.json). Queda pendiente el cotejo con la academia.
 
 **11.000 con revisión registrada**, incluidas 150 pendientes, y **1.123 sin revisar**.
+
+## Lote 2141 — 4 de diciembre de 2026
+
+Revisión de 11006–11010 sobre drill-across, STORK, mantenimiento correctivo, adaptadores Fibre Channel y transferencias internacionales. Véase el [registro 2141](cambios-lote-2141.json). Queda pendiente el cotejo con la academia.
+
+**11.005 con revisión registrada**, incluidas 150 pendientes, y **1.118 sin revisar**.
