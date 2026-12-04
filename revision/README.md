@@ -25477,3 +25477,9 @@ Revisión de 11046–11050 sobre Ethernet compartido, slow start de TCP, IEEE 80
 Revisión de 11051–11055 sobre IEEE 802.1X, comprobaciones activas de Zabbix, paso de testigo, WAN y 10BASE-T. Véase el [registro 2150](cambios-lote-2150.json). Queda pendiente el cotejo con la academia.
 
 **11.050 con revisión registrada**, incluidas 150 pendientes, y **1.073 sin revisar**.
+
+## Lote 2151 — 4 de diciembre de 2026
+
+Revisión de 11056–11060 sobre X.75, PoE+, WAN, Nagios Core y gestión activa de colas. Véase el [registro 2151](cambios-lote-2151.json). Queda pendiente el cotejo con la academia.
+
+**11.055 con revisión registrada**, incluidas 150 pendientes, y **1.068 sin revisar**.
