@@ -25591,3 +25591,9 @@ Revisión de 11141–11145 sobre planificación normativa, representación contr
 Revisión de 11146–11150 sobre la AEPD, cadena crítica, Apache Struts, firma con tarjeta y reconocimiento del habla. Véase el [registro 2169](cambios-lote-2169.json). Queda pendiente el cotejo con la academia.
 
 **11.145 con revisión registrada**, incluidas 150 pendientes, y **978 sin revisar**.
+
+## Lote 2170 — 4 de diciembre de 2026
+
+Revisión de 11151–11155 sobre prototipos, diagramas de flujo de datos, desarrollo seguro, encaminamiento OSI y códecs de voz. Véase el [registro 2170](cambios-lote-2170.json). Queda pendiente el cotejo con la academia.
+
+**11.150 con revisión registrada**, incluidas 150 pendientes, y **973 sin revisar**.
