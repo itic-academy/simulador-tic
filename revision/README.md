@@ -25279,3 +25279,9 @@ Revisión de 10881–10885 sobre modo de usuario, herencia en Java, procesos de 
 Revisión de 10886–10890 sobre Portafirmas, código objeto, @firma, netstat y portabilidad POSIX. Véase el [registro 2117](cambios-lote-2117.json). Queda pendiente el cotejo con la academia.
 
 **10.885 con revisión registrada**, incluidas 150 pendientes, y **1.238 sin revisar**.
+
+## Lote 2118 — 4 de diciembre de 2026
+
+Revisión de 10891–10895 sobre cadena de valor ITIL 4, iSCSI, certificados cualificados eIDAS, créditos de gasto y álgebra relacional. Véase el [registro 2118](cambios-lote-2118.json). Queda pendiente el cotejo con la academia.
+
+**10.890 con revisión registrada**, incluidas 150 pendientes, y **1.233 sin revisar**.
