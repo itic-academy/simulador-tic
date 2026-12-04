@@ -25285,3 +25285,9 @@ Revisión de 10886–10890 sobre Portafirmas, código objeto, @firma, netstat y 
 Revisión de 10891–10895 sobre cadena de valor ITIL 4, iSCSI, certificados cualificados eIDAS, créditos de gasto y álgebra relacional. Véase el [registro 2118](cambios-lote-2118.json). Queda pendiente el cotejo con la academia.
 
 **10.890 con revisión registrada**, incluidas 150 pendientes, y **1.233 sin revisar**.
+
+## Lote 2119 — 4 de diciembre de 2026
+
+Revisión de 10896–10900 sobre Lean, throughput de red, apoderamientos, balance de DFD y responsabilidades de Scrum. Véase el [registro 2119](cambios-lote-2119.json). Queda pendiente el cotejo con la academia.
+
+**10.895 con revisión registrada**, incluidas 150 pendientes, y **1.228 sin revisar**.
