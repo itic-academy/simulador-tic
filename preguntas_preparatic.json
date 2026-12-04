@@ -547852,71 +547852,180 @@
       "id": 11066,
       "bloque": 0,
       "tema": 0,
-      "texto": "Indicar cuál de los siguientes NO es un modo de transferencia de datos utilizado por el protocolo HDLC (High Level Data Link Control):",
+      "texto": "En HDLC, ¿qué modo establece la orden SABM?",
       "opciones": [
-        "Modo de respuesta normal (NRM, Normal Response Mode).",
-        "Modo balanceado asíncrono (ABM, Asynchronous Balanced Mode).",
-        "Modo de respuesta asíncrono (ARM, Asynchronous Response Mode).",
-        "Modo balanceado síncrono (SBM, Synchronous Balanced Mode)."
+        "Modo de respuesta normal.",
+        "Modo balanceado asíncrono.",
+        "Modo de respuesta asíncrono.",
+        "Modo de desconexión."
       ],
-      "respuesta_correcta": 3,
-      "comentarios": ""
+      "respuesta_correcta": 1,
+      "comentarios": "SABM significa Set Asynchronous Balanced Mode y establece el modo ABM entre estaciones combinadas.",
+      "clasificacion": {
+        "A1": [
+          "A1-111"
+        ],
+        "A2": [
+          "A2-II-8"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://www.iso.org/standard/37010.html",
+            "referencia": "ISO/IEC 13239:2002, §5.5.3.3.3"
+          }
+        ],
+        "observaciones": "SABM significa Set Asynchronous Balanced Mode y establece el modo ABM entre estaciones combinadas."
+      }
     },
     {
       "id": 11067,
       "bloque": 0,
       "tema": 0,
-      "texto": "¿Cuál es el sistema para prevenir que los interfaces LAN se inunden con paquetes de broadcast?",
+      "texto": "¿Qué función de un conmutador Cisco limita las tramas de difusión cuando su tasa supera el umbral configurado en un puerto?",
       "opciones": [
-        "Multicast control",
-        "Brain control",
-        "Storm control",
-        "Stack control"
+        "Agregación de enlaces.",
+        "Duplicación de puertos.",
+        "Storm control.",
+        "Negociación automática."
       ],
       "respuesta_correcta": 2,
-      "comentarios": ""
+      "comentarios": "Storm control mide la tasa de tráfico de la clase configurada. Al superar el umbral, puede suprimir ese tráfico y limitar el efecto de una tormenta de difusión.",
+      "clasificacion": {
+        "A1": [
+          "A1-118"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/c9000/lyr2-fwd/flowcontrol-stormcontrol/flow-control-and-storm-control-configuration-guide/m-storm-control.html",
+            "referencia": "Cisco IOS XE, Configure Storm Control"
+          }
+        ],
+        "observaciones": "Storm control mide la tasa de tráfico de la clase configurada. Al superar el umbral, puede suprimir ese tráfico y limitar el efecto de una tormenta de difusión."
+      }
     },
     {
       "id": 11068,
       "bloque": 0,
       "tema": 0,
-      "texto": "El estándar X.25 usa, a nivel de enlace, el protocolo:",
+      "texto": "¿Qué procedimiento pertenece a la capa de enlace de X.25 y corresponde a su modo balanceado?",
       "opciones": [
-        "SDLC",
-        "LAP-B",
-        "Ethernet",
-        "SAP"
+        "SDLC.",
+        "LAPB.",
+        "Ethernet.",
+        "LAPD."
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "LAPB, Link Access Procedure Balanced, proporciona el enlace entre el equipo terminal y el equipo de terminación del circuito.",
+      "clasificacion": {
+        "A1": [
+          "A1-111"
+        ],
+        "A2": [
+          "A2-II-8"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://www.itu.int/rec/T-REC-X.222",
+            "referencia": "UIT-T X.222, procedimientos compatibles con X.25 LAPB"
+          }
+        ],
+        "observaciones": "LAPB, Link Access Procedure Balanced, proporciona el enlace entre el equipo terminal y el equipo de terminación del circuito."
+      }
     },
     {
       "id": 11069,
       "bloque": 0,
       "tema": 0,
-      "texto": "La topología más común de diseño de redes SDH es:",
+      "texto": "¿Qué topología SDH forma un circuito cerrado de nodos y permite aprovechar el recorrido alternativo en arquitecturas de protección como las contempladas en G.841?",
       "opciones": [
-        "malla completa o parcial",
-        "anillo",
-        "estrella",
-        "árbol"
+        "Malla completa.",
+        "Anillo.",
+        "Estrella.",
+        "Árbol."
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "En un anillo, los enlaces forman un camino cerrado. G.841 contempla arquitecturas de protección que aprovechan esa estructura para mantener el servicio ante fallos.",
+      "clasificacion": {
+        "A1": [
+          "A1-108"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://www.itu.int/ITU-T/recommendations/rec.aspx?lang=en&rec=4522",
+            "referencia": "UIT-T G.841, protección de redes SDH"
+          }
+        ],
+        "observaciones": "En un anillo, los enlaces forman un camino cerrado. G.841 contempla arquitecturas de protección que aprovechan esa estructura para mantener el servicio ante fallos."
+      }
     },
     {
       "id": 11070,
       "bloque": 0,
       "tema": 0,
-      "texto": "El estándar conocido como WRAN (Wireless Regional Área Network) pertenece al grupo de trabajo del IEEE:",
+      "texto": "¿Qué familia IEEE identifica las redes inalámbricas de área regional (WRAN) que usan acceso dinámico al espectro?",
       "opciones": [
-        "802.19",
-        "802.2",
-        "802.21",
-        "802.22"
+        "IEEE 802.19.",
+        "IEEE 802.2.",
+        "IEEE 802.21.",
+        "IEEE 802.22."
       ],
       "respuesta_correcta": 3,
-      "comentarios": ""
+      "comentarios": "IEEE 802.22 especifica aspectos de la capa física y de control de acceso al medio para redes WRAN con acceso dinámico al espectro.",
+      "clasificacion": {
+        "A1": [
+          "A1-108"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://standards.ieee.org/ieee/802.22/5896/",
+            "referencia": "IEEE 802.22-2019"
+          }
+        ],
+        "observaciones": "IEEE 802.22 especifica aspectos de la capa física y de control de acceso al medio para redes WRAN con acceso dinámico al espectro."
+      }
     },
     {
       "id": 11071,
