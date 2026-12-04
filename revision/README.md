@@ -26059,3 +26059,9 @@ Revisión de 11531–11535 sobre HTTP, ARP, QPSK, DHCP y seguimiento de la reput
 Revisión de 11536–11540 sobre TLS, transferencias DNS, Symbian, alimentación de teléfonos IP y detección y prevención de intrusiones. Véase el [registro 2247](cambios-lote-2247.json). Queda pendiente el cotejo con la academia.
 
 **11.535 con revisión registrada**, incluidas 150 pendientes, y **588 sin revisar**.
+
+## Lote 2248 — 4 de diciembre de 2026
+
+Revisión de 11541–11545 sobre OSPF, Snort, núcleo UMTS, modulación digital y teorema de muestreo. Véase el [registro 2248](cambios-lote-2248.json). Queda pendiente el cotejo con la academia.
+
+**11.540 con revisión registrada**, incluidas 150 pendientes, y **583 sin revisar**.
