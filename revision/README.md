@@ -25957,3 +25957,9 @@ Revisión de 11446–11450 sobre la Presidencia del Tribunal Constitucional, el 
 Revisión de 11451–11455 sobre composición, mandato y presidencia del CGPJ, título VI de la Constitución y motivación y publicidad de las sentencias. Véase el [registro 2230](cambios-lote-2230.json). Queda pendiente el cotejo con la academia.
 
 **11.450 con revisión registrada**, incluidas 150 pendientes, y **673 sin revisar**.
+
+## Lote 2231 — 4 de diciembre de 2026
+
+Revisión de 11456–11460 sobre MAGERIT, protección de portátiles, administración de bases de datos, DTD y modelo en espiral. Véase el [registro 2231](cambios-lote-2231.json). Queda pendiente el cotejo con la academia.
+
+**11.455 con revisión registrada**, incluidas 150 pendientes, y **668 sin revisar**.
