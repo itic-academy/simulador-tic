@@ -25513,3 +25513,9 @@ Revisión de 11076–11080 sobre banda base, conmutación de circuitos, SAN, Eth
 Revisión de 11081–11085 sobre topología en estrella, IEEE 802.3 y 802.18, DQDB y ventana de transmisión. Véase el [registro 2156](cambios-lote-2156.json). Queda pendiente el cotejo con la academia.
 
 **11.080 con revisión registrada**, incluidas 150 pendientes, y **1.043 sin revisar**.
+
+## Lote 2157 — 4 de diciembre de 2026
+
+Revisión de 11086–11090 sobre recuperación FDDI, acceso Token Ring, Token Bus, SSH y BGP. Véase el [registro 2157](cambios-lote-2157.json). Queda pendiente el cotejo con la academia.
+
+**11.085 con revisión registrada**, incluidas 150 pendientes, y **1.038 sin revisar**.

@@ -548566,71 +548566,180 @@
       "id": 11086,
       "bloque": 0,
       "tema": 0,
-      "texto": "Topología de una red (indicar la respuesta errónea):",
+      "texto": "En el doble anillo de FDDI, ¿cómo puede recuperarse la conectividad tras un corte simple del cable entre estaciones?",
       "opciones": [
-        "Se distingue entre topología física y topología lógica",
-        "En una configuración en estrella se pueden utilizar medios y velocidades de transmisión diferentes a lo largo de la red",
-        "En una configuración en Bus, todas las estaciones están conectadas a un único canal de comunicaciones",
-        "En una configuración en anillo, la avería de una estación no afecta al servicio"
+        "Duplicando las direcciones MAC.",
+        "Reconfigurando ambos anillos para cerrar el recorrido alrededor del corte.",
+        "Desactivando la circulación del testigo.",
+        "Convirtiendo el medio en un bus coaxial."
       ],
-      "respuesta_correcta": 3,
-      "comentarios": ""
+      "respuesta_correcta": 1,
+      "comentarios": "Las estaciones adyacentes pueden unir los recorridos primario y secundario para formar un anillo operativo que evita el tramo cortado.",
+      "clasificacion": {
+        "A1": [
+          "A1-118"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "historica",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://www.cisco.com/en/US/docs/internetworking/troubleshooting/guide/tr1905.html",
+            "referencia": "Cisco, Troubleshooting FDDI"
+          }
+        ],
+        "observaciones": "Las estaciones adyacentes pueden unir los recorridos primario y secundario para formar un anillo operativo que evita el tramo cortado."
+      }
     },
     {
       "id": 11087,
       "bloque": 0,
       "tema": 0,
-      "texto": "El tiempo que tarda un terminal en poner una trama en la red:",
+      "texto": "¿Qué propiedad del mecanismo clásico Token Ring ayuda a acotar la espera de acceso al medio en funcionamiento normal?",
       "opciones": [
-        "En las redes Ethernet no depende de la ocupación de su segmento de red",
-        "Es mejor en una red Token Ring que en una Ethernet si la red está muy cargada",
-        "No tiene cota máxima en una red Token Bus",
-        "Tiene una cota máxima en una red Ethernet"
+        "Cada estación puede retener el testigo durante un tiempo máximo.",
+        "El testigo permanece siempre en la estación con más tráfico.",
+        "Las estaciones transmiten al detectar el medio libre.",
+        "Las colisiones se repiten hasta que una estación consigue transmitir."
       ],
-      "respuesta_correcta": 1,
-      "comentarios": ""
+      "respuesta_correcta": 0,
+      "comentarios": "El testigo circula y su retención está limitada, lo que permite calcular una cota para la espera en condiciones normales.",
+      "clasificacion": {
+        "A1": [
+          "A1-118"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "historica",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://www.cisco.com/en/US/docs/internetworking/troubleshooting/guide/tr1906.html",
+            "referencia": "Cisco, Troubleshooting Token Ring"
+          }
+        ],
+        "observaciones": "El testigo circula y su retención está limitada, lo que permite calcular una cota para la espera en condiciones normales."
+      }
     },
     {
       "id": 11088,
       "bloque": 0,
       "tema": 0,
-      "texto": "La norma IEEE 802.4 es la especificación que define la redes:",
+      "texto": "¿Qué método de acceso al medio especificaba la norma histórica IEEE 802.4?",
       "opciones": [
-        "Ethernet",
-        "Token bus",
-        "Token ring",
-        "FDDI"
+        "Ethernet.",
+        "Token Bus.",
+        "Token Ring.",
+        "FDDI."
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "IEEE 802.4 especificó el paso de testigo en bus, conocido como Token Bus.",
+      "clasificacion": {
+        "A1": [
+          "A1-118"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "historica",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://standards.ieee.org/ieee/802.4/1091/",
+            "referencia": "IEEE 802.4"
+          }
+        ],
+        "observaciones": "IEEE 802.4 especificó el paso de testigo en bus, conocido como Token Bus."
+      }
     },
     {
       "id": 11089,
       "bloque": 0,
       "tema": 0,
-      "texto": "En caso de necesitar configurar manualmente algún switch, se podrá realizar mediante puerto de consola RJ45 o remotamente mediante conexión SSH, ¿qué puerto se usa habitualmente para ello?",
+      "texto": "Si un conmutador ofrece administración remota por SSH y utiliza el puerto estándar, ¿a qué puerto TCP se conecta el cliente?",
       "opciones": [
-        "25",
-        "22",
-        "110",
-        "80"
+        "25.",
+        "22.",
+        "110.",
+        "80."
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "El servidor SSH escucha habitualmente en TCP 22. El puerto puede cambiarse mediante configuración.",
+      "clasificacion": {
+        "A1": [
+          "A1-118"
+        ],
+        "A2": [
+          "A2-IV-13"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://www.rfc-editor.org/rfc/rfc4253#section-4.1",
+            "referencia": "RFC 4253, §4.1"
+          }
+        ],
+        "observaciones": "El servidor SSH escucha habitualmente en TCP 22. El puerto puede cambiarse mediante configuración."
+      }
     },
     {
       "id": 11090,
       "bloque": 0,
       "tema": 0,
-      "texto": "Cuál de los siguientes es un protocolo de encaminamiento externo:",
+      "texto": "¿Qué protocolo se utiliza para intercambiar información de encaminamiento entre sistemas autónomos?",
       "opciones": [
-        "RIP",
-        "OSPF",
-        "BGP",
-        "ISIS"
+        "RIP.",
+        "OSPF.",
+        "BGP.",
+        "IS-IS."
       ],
       "respuesta_correcta": 2,
-      "comentarios": ""
+      "comentarios": "BGP es un protocolo de encaminamiento entre sistemas autónomos. RIP, OSPF e IS-IS se emplean como protocolos interiores.",
+      "clasificacion": {
+        "A1": [
+          "A1-108"
+        ],
+        "A2": [
+          "A2-II-8"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://www.rfc-editor.org/rfc/rfc4271#section-1",
+            "referencia": "RFC 4271, §1"
+          }
+        ],
+        "observaciones": "BGP es un protocolo de encaminamiento entre sistemas autónomos. RIP, OSPF e IS-IS se emplean como protocolos interiores."
+      }
     },
     {
       "id": 11091,
