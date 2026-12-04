@@ -25579,3 +25579,9 @@ Revisión de 11131–11135 sobre funciones resumen, detección en host, oficinas
 Revisión de 11136–11140 sobre bloqueos SQL, Struts 1.3, Tribunal Supremo, leyes marco y competencias de Andalucía. Véase el [registro 2167](cambios-lote-2167.json). Queda pendiente el cotejo con la academia.
 
 **11.135 con revisión registrada**, incluidas 150 pendientes, y **988 sin revisar**.
+
+## Lote 2168 — 4 de diciembre de 2026
+
+Revisión de 11141–11145 sobre planificación normativa, representación contractual, principios de contratación, datos de igualdad y medidas de empleo de 2020. Véase el [registro 2168](cambios-lote-2168.json). Queda pendiente el cotejo con la academia.
+
+**11.140 con revisión registrada**, incluidas 150 pendientes, y **983 sin revisar**.
