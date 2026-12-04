@@ -25441,3 +25441,9 @@ Revisión de 11016–11020 sobre CMIP, pruebas de aceptación, compilación AOT 
 Revisión de 11021–11025 sobre claves ajenas, acceso al medio en Ethernet, regeneración de señales, ATAG y DES. Véase el [registro 2144](cambios-lote-2144.json). Queda pendiente el cotejo con la academia.
 
 **11.020 con revisión registrada**, incluidas 150 pendientes, y **1.103 sin revisar**.
+
+## Lote 2145 — 4 de diciembre de 2026
+
+Revisión de 11026–11030 sobre principios del ENS, intermediación de datos, racionalización de la contratación, prefijos decimales y TLS 1.3. Véase el [registro 2145](cambios-lote-2145.json). Queda pendiente el cotejo con la academia.
+
+**11.025 con revisión registrada**, incluidas 150 pendientes, y **1.098 sin revisar**.
