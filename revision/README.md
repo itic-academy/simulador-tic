@@ -25987,3 +25987,9 @@ Revisión de 11471–11475 sobre auditoría del ENI, temperatura en centros de d
 Revisión de 11476–11480 sobre sharding, gestión de riesgos del ENS, Oficina del Dato, composición del Senado y Coreper. Véase el [registro 2235](cambios-lote-2235.json). Queda pendiente el cotejo con la academia.
 
 **11.475 con revisión registrada**, incluidas 150 pendientes, y **648 sin revisar**.
+
+## Lote 2236 — 4 de diciembre de 2026
+
+Revisión de 11481–11485 sobre el Plan Juncker, la Ley 11/2013, umbrales de saciedad, inversión local en equipos informáticos y estándares de interoperabilidad. Véase el [registro 2236](cambios-lote-2236.json). Queda pendiente el cotejo con la academia.
+
+**11.480 con revisión registrada**, incluidas 150 pendientes, y **643 sin revisar**.
