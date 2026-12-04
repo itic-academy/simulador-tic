@@ -25807,3 +25807,9 @@ Revisión de 11321–11325 sobre SMTP, RTCP, diagramas de secuencia, gestión de
 Revisión de 11326–11330 sobre evaluación de procesos, control de versiones, ocultación de información, generación de código y revisión técnica en MÉTRICA v3. Véase el [registro 2205](cambios-lote-2205.json). Queda pendiente el cotejo con la academia.
 
 **11.325 con revisión registrada**, incluidas 150 pendientes, y **798 sin revisar**.
+
+## Lote 2206 — 4 de diciembre de 2026
+
+Revisión de 11331–11335 sobre Subversion, ISO/IEC/IEEE 26512, multiplicidad UML, PDF/A-1 e interfaces WIMP. Véase el [registro 2206](cambios-lote-2206.json). Queda pendiente el cotejo con la academia.
+
+**11.330 con revisión registrada**, incluidas 150 pendientes, y **793 sin revisar**.
