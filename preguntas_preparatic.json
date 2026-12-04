@@ -554573,70 +554573,178 @@
       "id": 11251,
       "bloque": 0,
       "tema": 0,
-      "texto": "El VLR en una arquitectura de red móvil, es una base de datos:",
+      "texto": "En la arquitectura GSM, ¿qué registro asociado al MSC conserva información temporal de los abonados que se encuentran en su área?",
       "opciones": [
-        "Donde están inscritos todos los clientes de un operador, que se utiliza para la gestión de abonados móviles.",
-        "Asociada a un MSC, donde se almacena información dinámica sobre los usuarios transeúntes en el área geográfica cubierta por la MSC.",
-        "Donde se guardan las identidades IMSI de los clientes junto con la clave secreta de identificación de cada usuario.",
-        "Que contiene las identidades de los equipos móviles, el IMEI que permite identificar de forma inequívoca a un terminal a escala internacional."
+        "HLR.",
+        "VLR.",
+        "AuC.",
+        "EIR."
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "El Visitor Location Register mantiene información sobre los abonados presentes en el área atendida. El HLR conserva los datos de suscripción en la red de origen.",
+      "clasificacion": {
+        "A1": [
+          "A1-123"
+        ],
+        "A2": [
+          "A2-IV-15"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123002/05.12.00_60/ts_123002v051200p.pdf#page=18",
+            "referencia": "ETSI TS 123 002, Visitor Location Register"
+          }
+        ],
+        "observaciones": "El Visitor Location Register mantiene información sobre los abonados presentes en el área atendida. El HLR conserva los datos de suscripción en la red de origen."
+      }
     },
     {
       "id": 11252,
       "bloque": 0,
       "tema": 0,
-      "texto": "Señale cuales de las siguiente afirmaciones NO es una característica del protocolo EAP-TTLS:",
+      "texto": "¿Qué tipo de método puede utilizar EAP-TTLSv0 para autenticar al cliente dentro del túnel TLS?",
       "opciones": [
-        "En la creación del túnel TLS el servidor se autentica mediante certificado.",
-        "El cliente puede usar un método de autenticación distinto a EAP.",
-        "Está soportado de forma nativa en sistemas operativos Windows 7.",
-        "Los mensajes de autenticación del cliente son enviados cifrados al servidor."
+        "Solo certificados de cliente en todos los casos.",
+        "Solo métodos sin cifrado fuera del túnel.",
+        "Métodos EAP o determinados métodos que no son EAP.",
+        "Únicamente la dirección MAC del cliente."
       ],
       "respuesta_correcta": 2,
-      "comentarios": ""
+      "comentarios": "El túnel TLS protege el intercambio de autenticación interno. EAP-TTLSv0 permite transportar métodos EAP y determinados protocolos de autenticación alternativos.",
+      "clasificacion": {
+        "A1": [
+          "A1-114"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://www.rfc-editor.org/rfc/rfc5281",
+            "referencia": "RFC 5281, EAP-TTLSv0"
+          }
+        ],
+        "observaciones": "El túnel TLS protege el intercambio de autenticación interno. EAP-TTLSv0 permite transportar métodos EAP y determinados protocolos de autenticación alternativos."
+      }
     },
     {
       "id": 11253,
       "bloque": 0,
       "tema": 0,
-      "texto": "¿Cuál es el objetivo principal perseguido por un keylogger?",
+      "texto": "¿Qué actividad caracteriza a un keylogger?",
       "opciones": [
-        "Suplantación de identidad.",
-        "Denegación de servicio.",
-        "Manipulación de un recurso."
+        "Registrar las pulsaciones del teclado.",
+        "Interrumpir conexiones saturando la red.",
+        "Cifrar todo el almacenamiento.",
+        "Reemplazar las respuestas de un servidor DNS."
       ],
       "respuesta_correcta": 0,
-      "comentarios": ""
+      "comentarios": "Un keylogger registra entradas del teclado. En un incidente de seguridad, esa captura puede exponer credenciales y otros datos introducidos por el usuario.",
+      "clasificacion": {
+        "A1": [
+          "A1-47"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://csrc.nist.gov/glossary/term/Key_Logger",
+            "referencia": "NIST, glosario, Key Logger"
+          }
+        ],
+        "observaciones": "Un keylogger registra entradas del teclado. En un incidente de seguridad, esa captura puede exponer credenciales y otros datos introducidos por el usuario."
+      }
     },
     {
       "id": 11254,
       "bloque": 0,
       "tema": 0,
-      "texto": "En el contexto de la seguridad, el shoulder surfing consiste en:",
+      "texto": "¿Qué describe el término shoulder surfing en seguridad?",
       "opciones": [
-        "Espiar a los usuarios modificando los navegadores web para obtener sus claves de acceso",
-        "Uso de aplicaciones intermedias llamadas shoulders para la obtención de los datos de navegación",
-        "Espiar físicamente a los usuarios, para obtener generalmente claves de acceso al sistema",
-        "Es un sinónimo del ataque man in the middle"
+        "La alteración del navegador para cambiar el destino de una solicitud.",
+        "El análisis de registros de acceso.",
+        "La observación física de datos privados mientras alguien los introduce o visualiza.",
+        "La modificación de paquetes entre dos sistemas."
       ],
       "respuesta_correcta": 2,
-      "comentarios": ""
+      "comentarios": "El término se refiere a observar directamente información sensible, por ejemplo, un PIN tecleado en un lugar público.",
+      "clasificacion": {
+        "A1": [
+          "A1-47"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://stopthinkfraud.campaign.gov.uk/protect-yourself-from-fraud/protecting-against-fraud-in-public-places/",
+            "referencia": "Gobierno del Reino Unido, protección frente al fraude en lugares públicos"
+          }
+        ],
+        "observaciones": "El término se refiere a observar directamente información sensible, por ejemplo, un PIN tecleado en un lugar público."
+      }
     },
     {
       "id": 11255,
       "bloque": 0,
       "tema": 0,
-      "texto": "Indique la sentencia correcta respecto al análisis del factor dolor (Pain Value Analysis), es una técnica:",
+      "texto": "En la gestión de problemas de ITIL 2011, ¿qué ayuda a determinar el análisis del factor dolor (pain value analysis)?",
       "opciones": [
-        "Para ayudar a identificar el impacto en el negocio de uno o más problemas.",
-        "Para calcular el límite máximo de usuarios que el sistema es capaz de gestionar, teniendo en cuenta la capacidad del hardware y el número de peticiones de cada usuario.",
-        "Para la asignación de prioridades a diferentes actividades, dice que el 80% del valor de una actividad es generado por el 20% del esfuerzo.",
-        "Acuñada en los años 80, cuya finalidad era calcular la capacidad física de los usuarios del sistema informático."
+        "El impacto en el negocio de uno o más problemas.",
+        "La capacidad máxima teórica del procesador.",
+        "La duración de las pruebas unitarias.",
+        "La caducidad de un certificado."
       ],
       "respuesta_correcta": 0,
-      "comentarios": ""
+      "comentarios": "La técnica valora las consecuencias de los problemas para el negocio y ayuda a decidir cuáles merecen atención prioritaria.",
+      "clasificacion": {
+        "A1": [
+          "A1-106"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "historica",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://s3.amazonaws.com/Quint.Redwood/Foundation/ITIL_2011_English_glossary_v1.0.pdf#page=52",
+            "referencia": "Glosario oficial de ITIL 2011, pain value analysis"
+          }
+        ],
+        "observaciones": "La técnica valora las consecuencias de los problemas para el negocio y ayuda a decidir cuáles merecen atención prioritaria."
+      }
     },
     {
       "id": 11256,

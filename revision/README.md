@@ -25711,3 +25711,9 @@ Revisión de 11241–11245 sobre Subversion, OpenKM, RIPE NCC, Bluetooth y jitte
 Revisión de 11246–11250 sobre AVC, SDP, CSMA no persistente, MVC y notificaciones SNMP. Véase el [registro 2189](cambios-lote-2189.json). Queda pendiente el cotejo con la academia.
 
 **11.245 con revisión registrada**, incluidas 150 pendientes, y **878 sin revisar**.
+
+## Lote 2190 — 4 de diciembre de 2026
+
+Revisión de 11251–11255 sobre VLR, EAP-TTLS, keyloggers, observación física y análisis del factor dolor. Véase el [registro 2190](cambios-lote-2190.json). Queda pendiente el cotejo con la academia.
+
+**11.250 con revisión registrada**, incluidas 150 pendientes, y **873 sin revisar**.
