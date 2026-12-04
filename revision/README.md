@@ -26047,3 +26047,9 @@ Revisión de 11521–11525 sobre entidades débiles, generación de código, cor
 Revisión de 11526–11530 sobre DVB-T, TDMA en GSM, ataques pasivos, Iridium y DNS interno. Véase el [registro 2245](cambios-lote-2245.json). Queda pendiente el cotejo con la academia.
 
 **11.525 con revisión registrada**, incluidas 150 pendientes, y **598 sin revisar**.
+
+## Lote 2246 — 4 de diciembre de 2026
+
+Revisión de 11531–11535 sobre HTTP, ARP, QPSK, DHCP y seguimiento de la reputación digital. Véase el [registro 2246](cambios-lote-2246.json). Queda pendiente el cotejo con la academia.
+
+**11.530 con revisión registrada**, incluidas 150 pendientes, y **593 sin revisar**.
