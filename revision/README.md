@@ -25297,3 +25297,9 @@ Revisión de 10896–10900 sobre Lean, throughput de red, apoderamientos, balanc
 Revisión de 10901–10905 sobre representación electrónica, PostgreSQL, Regencia, colaboración en política de empleo y dictámenes de la UE. Véase el [registro 2120](cambios-lote-2120.json). Queda pendiente el cotejo con la academia.
 
 **10.900 con revisión registrada**, incluidas 150 pendientes, y **1.223 sin revisar**.
+
+## Lote 2121 — 4 de diciembre de 2026
+
+Revisión de 10906–10910 sobre OSPF, TLS, TRUNCATE, imagen institucional y conciliación en concursos de provisión. Véase el [registro 2121](cambios-lote-2121.json). Queda pendiente el cotejo con la academia.
+
+**10.905 con revisión registrada**, incluidas 150 pendientes, y **1.218 sin revisar**.
