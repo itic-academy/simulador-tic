@@ -25885,3 +25885,9 @@ Revisión de 11386–11390 sobre el Tribunal Constitucional, EUI-48, cuantificac
 Revisión de 11391–11395 sobre la escala AHP, digitalización sanitaria, MySQL, privilegios en Oracle y recorridos de árboles binarios. Véase el [registro 2218](cambios-lote-2218.json). Queda pendiente el cotejo con la academia.
 
 **11.390 con revisión registrada**, incluidas 150 pendientes, y **733 sin revisar**.
+
+## Lote 2219 — 4 de diciembre de 2026
+
+Revisión de 11396–11400 sobre Putnam, interoperabilidad temporal, SNMPv3, OpenID Connect y ELECTRE. Véase el [registro 2219](cambios-lote-2219.json). Queda pendiente el cotejo con la academia.
+
+**11.395 con revisión registrada**, incluidas 150 pendientes, y **728 sin revisar**.
