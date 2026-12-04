@@ -25897,3 +25897,9 @@ Revisión de 11396–11400 sobre Putnam, interoperabilidad temporal, SNMPv3, Ope
 Revisión de 11401–11405 sobre universidades públicas, Europa 2020, comunicaciones comerciales, amortización y predictibilidad en WCAG. Véase el [registro 2220](cambios-lote-2220.json). Queda pendiente el cotejo con la academia.
 
 **11.400 con revisión registrada**, incluidas 150 pendientes, y **723 sin revisar**.
+
+## Lote 2221 — 4 de diciembre de 2026
+
+Revisión de 11406–11410 sobre la serie V de la UIT-T, especificaciones TIC en contratación pública, miembros de ISO, CASB y Multitasking DOS. Véase el [registro 2221](cambios-lote-2221.json). Queda pendiente el cotejo con la academia.
+
+**11.405 con revisión registrada**, incluidas 150 pendientes, y **718 sin revisar**.
