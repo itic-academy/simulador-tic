@@ -25345,3 +25345,9 @@ Revisión de 10936–10940 sobre LTE, E-UTRAN, TETRA, medidas de emisiones y ope
 Revisión de 10941–10945 sobre banda I de UMTS, televisión por satélite, canales LTE, pasarelas de telefonía y GPRS. Véase el [registro 2128](cambios-lote-2128.json). Queda pendiente el cotejo con la academia.
 
 **10.940 con revisión registrada**, incluidas 150 pendientes, y **1.183 sin revisar**.
+
+## Lote 2129 — 4 de diciembre de 2026
+
+Revisión de 10946–10950 sobre portabilidad móvil, reutilización en LMDS, búsqueda GSM, clases GPRS y modulación FM. Véase el [registro 2129](cambios-lote-2129.json). Queda pendiente el cotejo con la academia.
+
+**10.945 con revisión registrada**, incluidas 150 pendientes, y **1.178 sin revisar**.
