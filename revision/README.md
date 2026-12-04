@@ -25507,3 +25507,9 @@ Revisión de 11071–11075 sobre delimitación de tramas, VLAN, ASN.1 XER, apren
 Revisión de 11076–11080 sobre banda base, conmutación de circuitos, SAN, Ethernet sobre MPLS y FDDI. Véase el [registro 2155](cambios-lote-2155.json). Queda pendiente el cotejo con la academia.
 
 **11.075 con revisión registrada**, incluidas 150 pendientes, y **1.048 sin revisar**.
+
+## Lote 2156 — 4 de diciembre de 2026
+
+Revisión de 11081–11085 sobre topología en estrella, IEEE 802.3 y 802.18, DQDB y ventana de transmisión. Véase el [registro 2156](cambios-lote-2156.json). Queda pendiente el cotejo con la academia.
+
+**11.080 con revisión registrada**, incluidas 150 pendientes, y **1.043 sin revisar**.
