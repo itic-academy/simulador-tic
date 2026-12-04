@@ -25501,3 +25501,9 @@ Revisión de 11066–11070 sobre HDLC, control de tormentas, LAPB, protección S
 Revisión de 11071–11075 sobre delimitación de tramas, VLAN, ASN.1 XER, aprendizaje de direcciones MAC y GetBulkRequest. Véase el [registro 2154](cambios-lote-2154.json). Queda pendiente el cotejo con la academia.
 
 **11.070 con revisión registrada**, incluidas 150 pendientes, y **1.053 sin revisar**.
+
+## Lote 2155 — 4 de diciembre de 2026
+
+Revisión de 11076–11080 sobre banda base, conmutación de circuitos, SAN, Ethernet sobre MPLS y FDDI. Véase el [registro 2155](cambios-lote-2155.json). Queda pendiente el cotejo con la academia.
+
+**11.075 con revisión registrada**, incluidas 150 pendientes, y **1.048 sin revisar**.

@@ -548210,71 +548210,180 @@
       "id": 11076,
       "bloque": 0,
       "tema": 0,
-      "texto": "En los módems en banda base:",
+      "texto": "¿Qué tipo de señalización indica BASE en la denominación 10BASE-T?",
       "opciones": [
-        "No se realiza modulación ni demodulación.",
-        "Emplean modulación de amplitud con banda lateral única.",
-        "Emplean modulación QAM (modulación en amplitud de cuadratura).",
-        "Usan modulación PSK y ASK combinadas."
+        "Banda base.",
+        "Banda ancha sobre portadora.",
+        "Banda lateral única.",
+        "Modulación de frecuencia en radio."
       ],
       "respuesta_correcta": 0,
-      "comentarios": ""
+      "comentarios": "BASE identifica la señalización en banda base. El 10 indica la tasa nominal de 10 Mb/s y la T señala el uso de par trenzado.",
+      "clasificacion": {
+        "A1": [
+          "A1-108"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://www.cisco.com/c/en/us/td/docs/interfaces_modules/port_adapters/install_upgrade/ethernet/pa-4e_10baset_install_config/pa_4e/3493over.pdf#page=2",
+            "referencia": "Cisco, 10BASE-T Product Overview"
+          }
+        ],
+        "observaciones": "BASE identifica la señalización en banda base. El 10 indica la tasa nominal de 10 Mb/s y la T señala el uso de par trenzado."
+      }
     },
     {
       "id": 11077,
       "bloque": 0,
       "tema": 0,
-      "texto": "Para una red de conmutación de circuitos, ¿qué tipo de encaminamiento no utilizaría?",
+      "texto": "¿Qué debe hacerse antes de transmitir información en una red de conmutación de circuitos?",
       "opciones": [
-        "Encaminamiento fijo",
-        "Encaminamiento aleatorio",
-        "Encaminamiento adaptativo",
-        "Encaminamiento por inundación"
+        "Establecer un circuito entre origen y destino.",
+        "Difundir cada mensaje por todos los enlaces.",
+        "Asignar una ruta independiente a cada datagrama.",
+        "Esperar a que el destino reciba el primer bloque para establecer el circuito."
       ],
-      "respuesta_correcta": 3,
-      "comentarios": ""
+      "respuesta_correcta": 0,
+      "comentarios": "La red establece el circuito antes de transferir la información. Los recursos del circuito se mantienen asignados mientras dura la comunicación.",
+      "clasificacion": {
+        "A1": [
+          "A1-108"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://www.itu.int/itudoc/itu-d/publicat/guid_man.pdf#page=17",
+            "referencia": "UIT-D, guía de tecnologías de red, conmutación de circuitos"
+          }
+        ],
+        "observaciones": "La red establece el circuito antes de transferir la información. Los recursos del circuito se mantienen asignados mientras dura la comunicación."
+      }
     },
     {
       "id": 11078,
       "bloque": 0,
       "tema": 0,
-      "texto": "En la clasificación de las redes de comunicación por su extensión no se incluye:",
+      "texto": "¿Qué describe una SAN en infraestructura informática?",
       "opciones": [
-        "MAN (Metropolitan Area Network",
-        "LAN (Local Area Network)",
-        "SAN (State Areal Network)",
-        "WAN (Wide Area Network)"
+        "Una red cuyo alcance se limita a una ciudad.",
+        "Una red para conectar periféricos personales.",
+        "Una red especializada que facilita el acceso de servidores a almacenamiento.",
+        "Una red definida por cubrir varios países."
       ],
       "respuesta_correcta": 2,
-      "comentarios": ""
+      "comentarios": "SAN significa Storage Area Network. Su nombre describe su función de acceso al almacenamiento.",
+      "clasificacion": {
+        "A1": [
+          "A1-56"
+        ],
+        "A2": [
+          "A2-IV-5"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://www.snia.org/education/storage_networking_primer/san/what_san",
+            "referencia": "SNIA, definición de SAN"
+          }
+        ],
+        "observaciones": "SAN significa Storage Area Network. Su nombre describe su función de acceso al almacenamiento."
+      }
     },
     {
       "id": 11079,
       "bloque": 0,
       "tema": 0,
-      "texto": "En una red metropolitana Ethernet basada en MPLS:",
+      "texto": "En el servicio Ethernet sobre MPLS descrito por RFC 4448, ¿qué unidad del cliente se transporta por el pseudowire?",
       "opciones": [
-        "En la red del operador se transportan tramas de Ethernet sobre MPLS.",
-        "Las tramas de Ethernet se transportan sobre MPLS y en la red del operador se vuelve a utilizar Ethernet como tecnología para el transporte de MPLS.",
-        "En la salida de las diferentes redes de área local que componen la red metropolitana, se añade una cabecera IP sobre la que se aplican las etiquetas MPLS.",
-        "Ninguna de las respuestas es correcta."
+        "Una trama Ethernet.",
+        "Un segmento TCP sin cabecera de enlace.",
+        "Un mensaje DNS.",
+        "Una trama PPP obligatoriamente."
       ],
-      "respuesta_correcta": 1,
-      "comentarios": ""
+      "respuesta_correcta": 0,
+      "comentarios": "El operador encapsula la trama Ethernet para transportarla por el pseudowire sobre MPLS. El procedimiento no exige añadir una cabecera IP al tráfico del cliente.",
+      "clasificacion": {
+        "A1": [
+          "A1-108"
+        ],
+        "A2": [
+          "A2-II-8"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://www.rfc-editor.org/rfc/rfc4448",
+            "referencia": "RFC 4448, encapsulación Ethernet sobre MPLS"
+          }
+        ],
+        "observaciones": "El operador encapsula la trama Ethernet para transportarla por el pseudowire sobre MPLS. El procedimiento no exige añadir una cabecera IP al tráfico del cliente."
+      }
     },
     {
       "id": 11080,
       "bloque": 0,
       "tema": 0,
-      "texto": "¿Cuál de las siguientes respuestas caracteriza FDDI?",
+      "texto": "¿Qué combinación caracteriza a FDDI clásico?",
       "opciones": [
-        "Consiste en el control de dispositivos y datos que funcionan por desplazameinto de frecuencia",
-        "Consiste en la técnica de control de los dispositivos para filtraje de datos en las redes de área local",
-        "Consiste en dos bucles de fibra óptica con protocolo de paso de testigo",
-        "Consiste en un bucle de fibra óptica que funciona como Ethernet (por contención) pero a 100 Mbits/seg, y hay otro bucle como backup del primero"
+        "Una estrella con acceso por sondeo.",
+        "Un bus coaxial con CSMA/CD.",
+        "Un doble anillo de fibra óptica con paso de testigo.",
+        "Un anillo inalámbrico con CSMA/CA."
       ],
       "respuesta_correcta": 2,
-      "comentarios": ""
+      "comentarios": "FDDI especifica una red de 100 Mb/s que usa paso de testigo y dos anillos de fibra que circulan en sentidos opuestos.",
+      "clasificacion": {
+        "A1": [
+          "A1-118"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "historica",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://www.cisco.com/en/US/docs/internetworking/troubleshooting/guide/tr1905.html",
+            "referencia": "Cisco, Troubleshooting Fiber Distributed Data Interface"
+          }
+        ],
+        "observaciones": "FDDI especifica una red de 100 Mb/s que usa paso de testigo y dos anillos de fibra que circulan en sentidos opuestos."
+      }
     },
     {
       "id": 11081,
