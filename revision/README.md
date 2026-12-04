@@ -25945,3 +25945,9 @@ Revisión de 11436–11440 sobre filtrado de origen, WS-Security, virtualizació
 Revisión de 11441–11445 sobre amparo, Ministerio Fiscal, asociaciones profesionales, oralidad judicial y conflictos de competencia. Véase el [registro 2228](cambios-lote-2228.json). Queda pendiente el cotejo con la academia.
 
 **11.440 con revisión registrada**, incluidas 150 pendientes, y **683 sin revisar**.
+
+## Lote 2229 — 4 de diciembre de 2026
+
+Revisión de 11446–11450 sobre la Presidencia del Tribunal Constitucional, el CGPJ, los tribunales superiores de justicia, la función jurisdiccional y el Tribunal del Jurado. Véase el [registro 2229](cambios-lote-2229.json). Queda pendiente el cotejo con la academia.
+
+**11.445 con revisión registrada**, incluidas 150 pendientes, y **678 sin revisar**.
