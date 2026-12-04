@@ -25423,3 +25423,9 @@ Revisión de 11001–11005 sobre diseño web adaptable, continuidad del negocio,
 Revisión de 11006–11010 sobre drill-across, STORK, mantenimiento correctivo, adaptadores Fibre Channel y transferencias internacionales. Véase el [registro 2141](cambios-lote-2141.json). Queda pendiente el cotejo con la academia.
 
 **11.005 con revisión registrada**, incluidas 150 pendientes, y **1.118 sin revisar**.
+
+## Lote 2142 — 4 de diciembre de 2026
+
+Revisión de 11011–11015 sobre nombramiento del fiscal general, contratos patrimoniales, intereses legítimos colectivos, transición justa y Red SARA. Véase el [registro 2142](cambios-lote-2142.json). Queda pendiente el cotejo con la academia.
+
+**11.010 con revisión registrada**, incluidas 150 pendientes, y **1.113 sin revisar**.
