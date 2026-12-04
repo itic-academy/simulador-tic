@@ -25735,3 +25735,9 @@ Revisión de 11261–11265 sobre controles ISO, riesgo acumulado, consulta de de
 Revisión de 11266–11270 sobre extrapolación, ramas hotfix, herramientas de autor, ECAB y satisfacción en soporte. Véase el [registro 2193](cambios-lote-2193.json). Queda pendiente el cotejo con la academia.
 
 **11.265 con revisión registrada**, incluidas 150 pendientes, y **858 sin revisar**.
+
+## Lote 2194 — 4 de diciembre de 2026
+
+Revisión de 11271–11275 sobre alimentación por Ethernet, NEREA, ASN.1, Writer y archivos de Teams. Véase el [registro 2194](cambios-lote-2194.json). Queda pendiente el cotejo con la academia.
+
+**11.270 con revisión registrada**, incluidas 150 pendientes, y **853 sin revisar**.
