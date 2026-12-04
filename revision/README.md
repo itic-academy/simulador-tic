@@ -25273,3 +25273,9 @@ Revisión de 10876–10880 sobre DOCSIS 3.0, el aviso histórico de Blaster, H.3
 Revisión de 10881–10885 sobre modo de usuario, herencia en Java, procesos de MÉTRICA, flujos de valor y Daily Scrum. Véase el [registro 2116](cambios-lote-2116.json). Queda pendiente el cotejo con la academia.
 
 **10.880 con revisión registrada**, incluidas 150 pendientes, y **1.243 sin revisar**.
+
+## Lote 2117 — 4 de diciembre de 2026
+
+Revisión de 10886–10890 sobre Portafirmas, código objeto, @firma, netstat y portabilidad POSIX. Véase el [registro 2117](cambios-lote-2117.json). Queda pendiente el cotejo con la academia.
+
+**10.885 con revisión registrada**, incluidas 150 pendientes, y **1.238 sin revisar**.
