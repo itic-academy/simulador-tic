@@ -25495,3 +25495,9 @@ Revisión de 11061–11065 sobre datagramas IPv4, DQDB, Resilient Packet Ring, H
 Revisión de 11066–11070 sobre HDLC, control de tormentas, LAPB, protección SDH y redes WRAN. Véase el [registro 2153](cambios-lote-2153.json). Queda pendiente el cotejo con la academia.
 
 **11.065 con revisión registrada**, incluidas 150 pendientes, y **1.058 sin revisar**.
+
+## Lote 2154 — 4 de diciembre de 2026
+
+Revisión de 11071–11075 sobre delimitación de tramas, VLAN, ASN.1 XER, aprendizaje de direcciones MAC y GetBulkRequest. Véase el [registro 2154](cambios-lote-2154.json). Queda pendiente el cotejo con la academia.
+
+**11.070 con revisión registrada**, incluidas 150 pendientes, y **1.053 sin revisar**.
