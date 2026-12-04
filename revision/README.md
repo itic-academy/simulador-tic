@@ -25309,3 +25309,9 @@ Revisión de 10906–10910 sobre OSPF, TLS, TRUNCATE, imagen institucional y con
 Revisión de 10911–10915 sobre RPO, clasificación de IDS, capa de registros TLS, seguridad de SNMPv3 y edad ordinaria de jubilación. Véase el [registro 2122](cambios-lote-2122.json). Queda pendiente el cotejo con la academia.
 
 **10.910 con revisión registrada**, incluidas 150 pendientes, y **1.213 sin revisar**.
+
+## Lote 2123 — 4 de diciembre de 2026
+
+Revisión de 10916–10920 sobre inteligencia de negocio, valor añadido sectorial, AES, equidad intergeneracional y disolución de las Cámaras. Véase el [registro 2123](cambios-lote-2123.json). Queda pendiente el cotejo con la academia.
+
+**10.915 con revisión registrada**, incluidas 150 pendientes, y **1.208 sin revisar**.
