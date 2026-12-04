@@ -25543,3 +25543,9 @@ Revisión de 11101–11105 sobre exclusión publicitaria, WCF dúplex, catálogo
 Revisión de 11106–11110 sobre MAGERIT, presidencia de las CMAD, licencias de software, testigos de sesión OSI y objetivos del Plan de Digitalización 2021–2025. Véase el [registro 2161](cambios-lote-2161.json). Queda pendiente el cotejo con la academia.
 
 **11.105 con revisión registrada**, incluidas 150 pendientes, y **1.018 sin revisar**.
+
+## Lote 2162 — 4 de diciembre de 2026
+
+Revisión de 11111–11115 sobre Scrum, desarrollo iterativo, PXE, puentes y acceso al correo. Véase el [registro 2162](cambios-lote-2162.json). Queda pendiente el cotejo con la academia.
+
+**11.110 con revisión registrada**, incluidas 150 pendientes, y **1.013 sin revisar**.
