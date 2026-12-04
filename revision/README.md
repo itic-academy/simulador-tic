@@ -25525,3 +25525,9 @@ Revisión de 11086–11090 sobre recuperación FDDI, acceso Token Ring, Token Bu
 Revisión de 11091–11095 sobre Ethernet dúplex, paso de testigo, IEEE 802.19, arquitectura SNMP y encaminamiento por vector de distancias. Véase el [registro 2158](cambios-lote-2158.json). Queda pendiente el cotejo con la academia.
 
 **11.090 con revisión registrada**, incluidas 150 pendientes, y **1.033 sin revisar**.
+
+## Lote 2159 — 4 de diciembre de 2026
+
+Revisión de 11096–11100 sobre acceso por contención, IEEE 802.3, FDDI, liderazgo y mandato del fiscal general del Estado. Véase el [registro 2159](cambios-lote-2159.json). Queda pendiente el cotejo con la academia.
+
+**11.095 con revisión registrada**, incluidas 150 pendientes, y **1.028 sin revisar**.
