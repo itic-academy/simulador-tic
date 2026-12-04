@@ -25999,3 +25999,9 @@ Revisión de 11481–11485 sobre el Plan Juncker, la Ley 11/2013, umbrales de sa
 Revisión de 11486–11490 sobre el plan de seguridad de MAGERIT, imparcialidad en certificación, ALU, servicios de red INSPIRE y etiquetas XML. Véase el [registro 2237](cambios-lote-2237.json). Queda pendiente el cotejo con la academia.
 
 **11.485 con revisión registrada**, incluidas 150 pendientes, y **638 sin revisar**.
+
+## Lote 2238 — 4 de diciembre de 2026
+
+Revisión de 11491–11495 sobre diagramas de flujo de datos, propiedades del software, implantación, SW-CMM y RED. Véase el [registro 2238](cambios-lote-2238.json). Queda pendiente el cotejo con la academia.
+
+**11.490 con revisión registrada**, incluidas 150 pendientes, y **633 sin revisar**.
