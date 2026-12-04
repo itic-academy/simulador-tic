@@ -25573,3 +25573,9 @@ Revisión de 11126–11130 sobre privilegios SQL, datos vectoriales, DMARC, audi
 Revisión de 11131–11135 sobre funciones resumen, detección en host, oficinas de proyectos, cabecera IPv4 y Kerberos. Véase el [registro 2166](cambios-lote-2166.json). Queda pendiente el cotejo con la academia.
 
 **11.130 con revisión registrada**, incluidas 150 pendientes, y **993 sin revisar**.
+
+## Lote 2167 — 4 de diciembre de 2026
+
+Revisión de 11136–11140 sobre bloqueos SQL, Struts 1.3, Tribunal Supremo, leyes marco y competencias de Andalucía. Véase el [registro 2167](cambios-lote-2167.json). Queda pendiente el cotejo con la academia.
+
+**11.135 con revisión registrada**, incluidas 150 pendientes, y **988 sin revisar**.
