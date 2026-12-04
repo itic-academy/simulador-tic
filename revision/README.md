@@ -26089,3 +26089,9 @@ Revisión de 11556–11560 sobre disponibilidad de direcciones DHCPv4, IPsec, vi
 Revisión de 11561–11565 sobre suplantación, cortafuegos de aplicación, NGFW, Ryuk y troyanos. Véase el [registro 2252](cambios-lote-2252.json). Queda pendiente el cotejo con la academia.
 
 **11.560 con revisión registrada**, incluidas 150 pendientes, y **563 sin revisar**.
+
+## Lote 2253 — 5 de diciembre de 2026
+
+Revisión de 11566–11570 sobre cortafuegos, EAP-TTLS, L2TP y normalización de TLS. Véase el [registro 2253](cambios-lote-2253.json). Queda pendiente el cotejo con la academia.
+
+**11.565 con revisión registrada**, incluidas 150 pendientes, y **558 sin revisar**.
