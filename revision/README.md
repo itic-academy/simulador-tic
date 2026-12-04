@@ -25861,3 +25861,9 @@ Revisión de 11366–11370 sobre WCAG 2.2, Red SARA, RUN, CEPT y utilización de
 Revisión de 11371–11375 sobre cambio de contexto, recuperación en Oracle, restricciones UML, análisis multiespectral y encapsulación. Véase el [registro 2214](cambios-lote-2214.json). Queda pendiente el cotejo con la academia.
 
 **11.370 con revisión registrada**, incluidas 150 pendientes, y **753 sin revisar**.
+
+## Lote 2215 — 4 de diciembre de 2026
+
+Revisión de 11376–11380 sobre gestión documental, textiles electrónicos, segundo dividendo digital, OpenSAML y Kubernetes. Véase el [registro 2215](cambios-lote-2215.json). Queda pendiente el cotejo con la academia.
+
+**11.375 con revisión registrada**, incluidas 150 pendientes, y **748 sin revisar**.
