@@ -26083,3 +26083,9 @@ Revisión de 11551–11555 sobre cabeceras IPv6, ARP, consulta de reglas de cort
 Revisión de 11556–11560 sobre disponibilidad de direcciones DHCPv4, IPsec, virus y troyanos, ataques de día cero y seguridad TEMPEST. Véase el [registro 2251](cambios-lote-2251.json). Queda pendiente el cotejo con la academia.
 
 **11.555 con revisión registrada**, incluidas 150 pendientes, y **568 sin revisar**.
+
+## Lote 2252 — 4 de diciembre de 2026
+
+Revisión de 11561–11565 sobre suplantación, cortafuegos de aplicación, NGFW, Ryuk y troyanos. Véase el [registro 2252](cambios-lote-2252.json). Queda pendiente el cotejo con la academia.
+
+**11.560 con revisión registrada**, incluidas 150 pendientes, y **563 sin revisar**.
