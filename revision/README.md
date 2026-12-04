@@ -25609,3 +25609,9 @@ Revisión de 11156–11160 sobre competencias de la UE, concesión de subvencion
 Revisión de 11161–11165 sobre digitalización, eventos JSF, archivo electrónico, oráculos y cobertura de ramas. Véase el [registro 2172](cambios-lote-2172.json). Queda pendiente el cotejo con la academia.
 
 **11.160 con revisión registrada**, incluidas 150 pendientes, y **963 sin revisar**.
+
+## Lote 2173 — 4 de diciembre de 2026
+
+Revisión de 11166–11170 sobre portales Liferay, prefijos del SI, Content-Type, widgets de Android y serialización XML en ADO.NET. Véase el [registro 2173](cambios-lote-2173.json). Queda pendiente el cotejo con la academia.
+
+**11.165 con revisión registrada**, incluidas 150 pendientes, y **958 sin revisar**.
