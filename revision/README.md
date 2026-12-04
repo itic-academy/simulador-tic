@@ -25873,3 +25873,9 @@ Revisión de 11376–11380 sobre gestión documental, textiles electrónicos, se
 Revisión de 11381–11385 sobre trabajo a distancia, privacidad desde el diseño, personal directivo de agencias, archivo electrónico único y contratación electrónica. Véase el [registro 2216](cambios-lote-2216.json). Queda pendiente el cotejo con la academia.
 
 **11.380 con revisión registrada**, incluidas 150 pendientes, y **743 sin revisar**.
+
+## Lote 2217 — 4 de diciembre de 2026
+
+Revisión de 11386–11390 sobre el Tribunal Constitucional, EUI-48, cuantificación, contenedores y Floyd–Warshall. Véase el [registro 2217](cambios-lote-2217.json). Queda pendiente el cotejo con la academia.
+
+**11.385 con revisión registrada**, incluidas 150 pendientes, y **738 sin revisar**.
