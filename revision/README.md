@@ -25357,3 +25357,9 @@ Revisión de 10946–10950 sobre portabilidad móvil, reutilización en LMDS, b�
 Revisión de 10951–10955 sobre radiomensajería, HSDPA, UMTS, WirelessMAN-Advanced y GSM. Véase el [registro 2130](cambios-lote-2130.json). Queda pendiente el cotejo con la academia.
 
 **10.950 con revisión registrada**, incluidas 150 pendientes, y **1.173 sin revisar**.
+
+## Lote 2131 — 4 de diciembre de 2026
+
+Revisión de 10956–10960 sobre SIM, protección de datos, verificación de documentos, liderazgo situacional e IEEE 802.11ac. Véase el [registro 2131](cambios-lote-2131.json). Queda pendiente el cotejo con la academia.
+
+**10.955 con revisión registrada**, incluidas 150 pendientes, y **1.168 sin revisar**.
