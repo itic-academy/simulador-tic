@@ -26119,3 +26119,9 @@ Revisión de 11581–11585 sobre ámbito del TREBEP, la transición del CCITT a 
 Revisión de 11586–11590 sobre validación de requisitos, mejora continua, interfaces OSI, IEEE 802.11a y objetos de vecindad sin contacto. Véase el [registro 2257](cambios-lote-2257.json). Queda pendiente el cotejo con la academia.
 
 **11.585 con revisión registrada**, incluidas 150 pendientes, y **538 sin revisar**.
+
+## Lote 2258 — 5 de diciembre de 2026
+
+Revisión de 11591–11595 sobre el origen de IPv4, direccionamiento privado, DOCSIS 3.1, la ampliación europea de 1995 y la protección de infraestructuras críticas. Véase el [registro 2258](cambios-lote-2258.json). Queda pendiente el cotejo con la academia.
+
+**11.590 con revisión registrada**, incluidas 150 pendientes, y **533 sin revisar**.
