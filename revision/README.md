@@ -25291,3 +25291,9 @@ Revisión de 10891–10895 sobre cadena de valor ITIL 4, iSCSI, certificados cua
 Revisión de 10896–10900 sobre Lean, throughput de red, apoderamientos, balance de DFD y responsabilidades de Scrum. Véase el [registro 2119](cambios-lote-2119.json). Queda pendiente el cotejo con la academia.
 
 **10.895 con revisión registrada**, incluidas 150 pendientes, y **1.228 sin revisar**.
+
+## Lote 2120 — 4 de diciembre de 2026
+
+Revisión de 10901–10905 sobre representación electrónica, PostgreSQL, Regencia, colaboración en política de empleo y dictámenes de la UE. Véase el [registro 2120](cambios-lote-2120.json). Queda pendiente el cotejo con la academia.
+
+**10.900 con revisión registrada**, incluidas 150 pendientes, y **1.223 sin revisar**.
