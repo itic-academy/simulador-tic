@@ -25339,3 +25339,9 @@ Revisión de 10931–10935 sobre cobertura celular, LMDS, interfaz Iu-PS, EDGE y
 Revisión de 10936–10940 sobre LTE, E-UTRAN, TETRA, medidas de emisiones y operación en modo directo. Véase el [registro 2127](cambios-lote-2127.json). Queda pendiente el cotejo con la academia.
 
 **10.935 con revisión registrada**, incluidas 150 pendientes, y **1.188 sin revisar**.
+
+## Lote 2128 — 4 de diciembre de 2026
+
+Revisión de 10941–10945 sobre banda I de UMTS, televisión por satélite, canales LTE, pasarelas de telefonía y GPRS. Véase el [registro 2128](cambios-lote-2128.json). Queda pendiente el cotejo con la academia.
+
+**10.940 con revisión registrada**, incluidas 150 pendientes, y **1.183 sin revisar**.
