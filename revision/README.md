@@ -25741,3 +25741,9 @@ Revisión de 11266–11270 sobre extrapolación, ramas hotfix, herramientas de a
 Revisión de 11271–11275 sobre alimentación por Ethernet, NEREA, ASN.1, Writer y archivos de Teams. Véase el [registro 2194](cambios-lote-2194.json). Queda pendiente el cotejo con la academia.
 
 **11.270 con revisión registrada**, incluidas 150 pendientes, y **853 sin revisar**.
+
+## Lote 2195 — 4 de diciembre de 2026
+
+Revisión de 11276–11280 sobre políticas de empleo, decisiones automatizadas, conflictos de intereses, lugar de los contratos electrónicos y SIA. Véase el [registro 2195](cambios-lote-2195.json). Queda pendiente el cotejo con la academia.
+
+**11.275 con revisión registrada**, incluidas 150 pendientes, y **848 sin revisar**.
