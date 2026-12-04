@@ -25315,3 +25315,9 @@ Revisión de 10911–10915 sobre RPO, clasificación de IDS, capa de registros T
 Revisión de 10916–10920 sobre inteligencia de negocio, valor añadido sectorial, AES, equidad intergeneracional y disolución de las Cámaras. Véase el [registro 2123](cambios-lote-2123.json). Queda pendiente el cotejo con la academia.
 
 **10.915 con revisión registrada**, incluidas 150 pendientes, y **1.208 sin revisar**.
+
+## Lote 2124 — 4 de diciembre de 2026
+
+Revisión de 10921–10925 sobre antecedentes de UML, programación presupuestaria, RTO, participación digital y NFS. Véase el [registro 2124](cambios-lote-2124.json). Queda pendiente el cotejo con la academia.
+
+**10.920 con revisión registrada**, incluidas 150 pendientes, y **1.203 sin revisar**.
