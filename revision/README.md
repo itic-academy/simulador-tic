@@ -25669,3 +25669,9 @@ Revisión de 11206–11210 sobre alojamiento en IIS, relaciones ADO.NET, CLR, de
 Revisión de 11211–11215 sobre nulidad, fiscalización previa, colaboración público-privada histórica, sujeción constitucional y garantía definitiva. Véase el [registro 2182](cambios-lote-2182.json). Queda pendiente el cotejo con la academia.
 
 **11.210 con revisión registrada**, incluidas 150 pendientes, y **913 sin revisar**.
+
+## Lote 2183 — 4 de diciembre de 2026
+
+Revisión de 11216–11220 sobre pagos por representación, indemnización, convenios, contratación de defensa y silencio administrativo. Véase el [registro 2183](cambios-lote-2183.json). Queda pendiente el cotejo con la academia.
+
+**11.215 con revisión registrada**, incluidas 150 pendientes, y **908 sin revisar**.
