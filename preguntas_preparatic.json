@@ -560573,71 +560573,184 @@
       "id": 11416,
       "bloque": 0,
       "tema": 0,
-      "texto": "¿Qué escenario se produce cuando una organización recopila y almacena grandes cantidades de datos sin un plan o procesos efectivos de gestión y clasificación?",
+      "texto": "¿Cómo se denomina un lago de datos mal gestionado cuya falta de gobernanza y calidad dificulta aprovechar los datos almacenados?",
       "opciones": [
-        "Data Swrings.",
-        "Data Swamps",
-        "Data filling.",
-        "Data Sparsing."
+        "Data mart.",
+        "Data swamp.",
+        "Data warehouse.",
+        "Data mesh."
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "Data swamp describe un lago de datos que pierde utilidad por carencias en la gestión, la calidad o la gobernanza de sus datos.",
+      "clasificacion": {
+        "A1": [
+          "A1-85"
+        ],
+        "A2": [
+          "A2-III-5"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://www.ibm.com/think/topics/data-democratization",
+            "referencia": "IBM, Risk of data swamps"
+          }
+        ],
+        "observaciones": "Data swamp describe un lago de datos que pierde utilidad por carencias en la gestión, la calidad o la gobernanza de sus datos."
+      }
     },
     {
       "id": 11417,
       "bloque": 0,
       "tema": 0,
-      "texto": "En una PKI:",
+      "texto": "¿Qué protocolo permite consultar el estado de revocación de un certificado X.509 sin que el cliente tenga que descargar una lista de revocación?",
       "opciones": [
-        "Un certificado se añade a una CRL en cuanto se tiene conocimiento de que hay motivos para su revocación.",
-        "Las CRLs incluyen todos los certificados emitidos por una CA.",
-        "Un certificado revocado es eliminado de una CRL en cuanto se emite un nuevo certificado de las mismas características para el titular del certificado revocado.",
-        "No es obligatorio que una CA emita CRLs si proporciona otro mecanismo de consulta del estado de los certificados."
+        "LDAP.",
+        "DNSSEC.",
+        "OCSP.",
+        "SAML."
       ],
-      "respuesta_correcta": 3,
-      "comentarios": ""
+      "respuesta_correcta": 2,
+      "comentarios": "El cliente OCSP consulta al respondedor por un certificado concreto. La respuesta permite conocer el estado comunicado sin descargar una CRL.",
+      "clasificacion": {
+        "A1": [
+          "A1-45"
+        ],
+        "A2": [
+          "A2-I-7"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://www.rfc-editor.org/rfc/rfc6960#section-2",
+            "referencia": "RFC 6960, §2, Online Certificate Status Protocol"
+          }
+        ],
+        "observaciones": "El cliente OCSP consulta al respondedor por un certificado concreto. La respuesta permite conocer el estado comunicado sin descargar una CRL."
+      }
     },
     {
       "id": 11418,
       "bloque": 0,
       "tema": 0,
-      "texto": "Señale la opción verdadera en relación a las infraestructuras de clave pública…",
+      "texto": "¿A qué se aplican los requisitos de seguridad de FIPS 140-3 en una infraestructura que utiliza un módulo criptográfico para proteger claves?",
       "opciones": [
-        "Se ha de garantizar que ningún usuario, salvo aquel para quien se ha generado una pareja de claves de un certificado, pueda jamás llegar a disponer de ellas.",
-        "La utilización de hardware criptográfico (HSM) tiene sentido en las Autoridades de Certificación (CA) pero no así en las Autoridades de Registro (RA).",
-        "Es importante que la CA disponga de certificación FIPS 140-2.",
-        "EMV es un tipo de certificado que no responde al estándar X.509."
+        "Al módulo criptográfico.",
+        "Al formato de todos los certificados emitidos.",
+        "Al nombre de dominio de la autoridad de certificación.",
+        "Al catálogo de servicios de la autoridad de registro."
       ],
-      "respuesta_correcta": 3,
-      "comentarios": ""
+      "respuesta_correcta": 0,
+      "comentarios": "FIPS 140-3 establece requisitos sobre el diseño, la implementación y la operación de módulos criptográficos. Sustituye a FIPS 140-2.",
+      "clasificacion": {
+        "A1": [
+          "A1-45"
+        ],
+        "A2": [
+          "A2-IV-12"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://csrc.nist.gov/pubs/fips/140-3/final",
+            "referencia": "NIST, FIPS 140-3, Security Requirements for Cryptographic Modules"
+          }
+        ],
+        "observaciones": "FIPS 140-3 establece requisitos sobre el diseño, la implementación y la operación de módulos criptográficos. Sustituye a FIPS 140-2."
+      }
     },
     {
       "id": 11419,
       "bloque": 0,
       "tema": 0,
-      "texto": "¿Qué es Hyperledger Fabric?",
+      "texto": "¿Qué conjunto de lenguajes y entornos admite Hyperledger Fabric para escribir chaincode según su documentación?",
       "opciones": [
-        "Una plataforma modularizada que permite el despliegue de SmartContracts desarrollados en Java.",
-        "Un proyecto cuyo principal objetivo es proporcionar solución de Identidad Digital.",
-        "Una plataforma que permite el despliegue de chaincodes desarrollados en Golang.",
-        "Se trata de una blockchain privada que permite el despliegue de SmartContracts mediante el lenguaje Solidity."
+        "Go, Java y JavaScript en Node.js.",
+        "Solo Go.",
+        "Solo Java.",
+        "Solidity y Vyper."
       ],
-      "respuesta_correcta": 2,
-      "comentarios": ""
+      "respuesta_correcta": 0,
+      "comentarios": "Hyperledger Fabric admite chaincode escrito en Go, Java y JavaScript mediante Node.js.",
+      "clasificacion": {
+        "A1": [
+          "A1-55"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://hyperledger-fabric.readthedocs.io/en/latest/Fabric-FAQ.html",
+            "referencia": "Hyperledger Fabric Docs, Which languages are supported for writing chaincode?"
+          }
+        ],
+        "observaciones": "Hyperledger Fabric admite chaincode escrito en Go, Java y JavaScript mediante Node.js."
+      }
     },
     {
       "id": 11420,
       "bloque": 0,
       "tema": 0,
-      "texto": "Cuál no es una característica que deben cumplir todos los requisitos:",
+      "texto": "Al redactar un requisito funcional, ¿qué recomienda la guía de ingeniería de sistemas de la NASA cuando la implementación concreta queda a elección del equipo de diseño?",
       "opciones": [
-        "Organizado y Referenciado",
-        "Modificable",
-        "Consistente",
-        "Dependiente del diseño"
+        "Describir qué debe conseguir el sistema sin imponer el modo de implementarlo.",
+        "Prescribir el algoritmo desde el primer borrador.",
+        "Definir únicamente el producto comercial que se instalará.",
+        "Posponer toda descripción hasta que el sistema esté construido."
       ],
-      "respuesta_correcta": 3,
-      "comentarios": ""
+      "respuesta_correcta": 0,
+      "comentarios": "La guía recomienda expresar la necesidad que debe satisfacer el sistema. Las decisiones de implementación se detallan cuando son restricciones justificadas o forman parte del diseño.",
+      "clasificacion": {
+        "A1": [
+          "A1-70"
+        ],
+        "A2": [
+          "A2-III-2"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://www.nasa.gov/reference/system-engineering-handbook-appendix/",
+            "referencia": "NASA Systems Engineering Handbook, Requirements Validation Checklist"
+          }
+        ],
+        "observaciones": "La guía recomienda expresar la necesidad que debe satisfacer el sistema. Las decisiones de implementación se detallan cuando son restricciones justificadas o forman parte del diseño."
+      }
     },
     {
       "id": 11421,

@@ -25909,3 +25909,9 @@ Revisión de 11406–11410 sobre la serie V de la UIT-T, especificaciones TIC en
 Revisión de 11411–11415 sobre delegación en Active Directory, listas enlazadas, MongoDB, Axis2 y empaquetado Jakarta EE. Véase el [registro 2222](cambios-lote-2222.json). Queda pendiente el cotejo con la academia.
 
 **11.410 con revisión registrada**, incluidas 150 pendientes, y **713 sin revisar**.
+
+## Lote 2223 — 4 de diciembre de 2026
+
+Revisión de 11416–11420 sobre gobernanza de lagos de datos, OCSP, módulos criptográficos, Hyperledger Fabric y requisitos funcionales. Véase el [registro 2223](cambios-lote-2223.json). Queda pendiente el cotejo con la academia.
+
+**11.415 con revisión registrada**, incluidas 150 pendientes, y **708 sin revisar**.
