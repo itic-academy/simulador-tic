@@ -25399,3 +25399,9 @@ Revisión de 10981–10985 sobre contratación pública, referéndum consultivo,
 Revisión de 10986–10990 sobre búferes, códecs de voz, responsables en el ENS, Erlang y cohesión de clases. Véase el [registro 2137](cambios-lote-2137.json). Queda pendiente el cotejo con la academia.
 
 **10.985 con revisión registrada**, incluidas 150 pendientes, y **1.138 sin revisar**.
+
+## Lote 2138 — 4 de diciembre de 2026
+
+Revisión de 10991–10995 sobre la Agencia Estatal de Administración Digital, OCL, validación de requisitos, captura documental y sintaxis de URL. Véase el [registro 2138](cambios-lote-2138.json). Queda pendiente el cotejo con la academia.
+
+**10.990 con revisión registrada**, incluidas 150 pendientes, y **1.133 sin revisar**.
