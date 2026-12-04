@@ -25699,3 +25699,9 @@ Revisión de 11231–11235 sobre Entity Framework Core, QSOS, SAFER, funciones e
 Revisión de 11236–11240 sobre actores UML, documentación de usuario, dependencias de entidades débiles, técnicas matriciales y COCOMO II. Véase el [registro 2187](cambios-lote-2187.json). Queda pendiente el cotejo con la academia.
 
 **11.235 con revisión registrada**, incluidas 150 pendientes, y **888 sin revisar**.
+
+## Lote 2188 — 4 de diciembre de 2026
+
+Revisión de 11241–11245 sobre Subversion, OpenKM, RIPE NCC, Bluetooth y jitter en RTP. Véase el [registro 2188](cambios-lote-2188.json). Queda pendiente el cotejo con la academia.
+
+**11.240 con revisión registrada**, incluidas 150 pendientes, y **883 sin revisar**.
