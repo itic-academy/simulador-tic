@@ -25927,3 +25927,9 @@ Revisión de 11421–11425 sobre SW-CMM, puntos de función Mk II, valor del ser
 Revisión de 11426–11430 sobre gobernanza de la Administración digital, comunicación de proyectos, firma en Cl@ve, Java Web Start y WS-BPEL. Véase el [registro 2225](cambios-lote-2225.json). Queda pendiente el cotejo con la academia.
 
 **11.425 con revisión registrada**, incluidas 150 pendientes, y **698 sin revisar**.
+
+## Lote 2226 — 4 de diciembre de 2026
+
+Revisión de 11431–11435 sobre planificación en MÉTRICA v3, ISO/IEC 20000-1, COBIT 5, asignación de ASN y HDLC. Véase el [registro 2226](cambios-lote-2226.json). Queda pendiente el cotejo con la academia.
+
+**11.430 con revisión registrada**, incluidas 150 pendientes, y **693 sin revisar**.
