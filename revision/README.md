@@ -25753,3 +25753,9 @@ Revisión de 11276–11280 sobre políticas de empleo, decisiones automatizadas,
 Revisión de 11281–11285 sobre Vulkan, segmentación, herencia repetida, RSS y blogosfera. Véase el [registro 2196](cambios-lote-2196.json). Queda pendiente el cotejo con la academia.
 
 **11.280 con revisión registrada**, incluidas 150 pendientes, y **843 sin revisar**.
+
+## Lote 2197 — 4 de diciembre de 2026
+
+Revisión de 11286–11290 sobre España Digital 2025, JSR, revisión formal en MÉTRICA v3, XACML y certificación de productos. Véase el [registro 2197](cambios-lote-2197.json). Queda pendiente el cotejo con la academia.
+
+**11.285 con revisión registrada**, incluidas 150 pendientes, y **838 sin revisar**.
