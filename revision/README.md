@@ -25411,3 +25411,9 @@ Revisión de 10991–10995 sobre la Agencia Estatal de Administración Digital, 
 Revisión de 10996–11000 sobre el DNI, Apache HTTP Server, la transición del servicio en ITIL v3, DHCP y la dimensión temporal del ENI. Véase el [registro 2139](cambios-lote-2139.json). Queda pendiente el cotejo con la academia.
 
 **10.995 con revisión registrada**, incluidas 150 pendientes, y **1.128 sin revisar**.
+
+## Lote 2140 — 4 de diciembre de 2026
+
+Revisión de 11001–11005 sobre diseño web adaptable, continuidad del negocio, publicidad de licitaciones, desplazamiento de bits en Java y direccionamiento IPv4 privado. Véase el [registro 2140](cambios-lote-2140.json). Queda pendiente el cotejo con la academia.
+
+**11.000 con revisión registrada**, incluidas 150 pendientes, y **1.123 sin revisar**.
