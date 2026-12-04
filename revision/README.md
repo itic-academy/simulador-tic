@@ -25639,3 +25639,9 @@ Revisión de 11181–11185 sobre ASP clásico, Azure, POCO, conexiones ADO.NET y
 Revisión de 11186–11190 sobre DataAdapter, CLS, CLR, CIL y lectura de XML en ADO.NET. Véase el [registro 2177](cambios-lote-2177.json). Queda pendiente el cotejo con la academia.
 
 **11.185 con revisión registrada**, incluidas 150 pendientes, y **938 sin revisar**.
+
+## Lote 2178 — 4 de diciembre de 2026
+
+Revisión de 11191–11195 sobre JVM, Web Forms, WPF, compilación JIT y recolección de basura. Véase el [registro 2178](cambios-lote-2178.json). Queda pendiente el cotejo con la academia.
+
+**11.190 con revisión registrada**, incluidas 150 pendientes, y **933 sin revisar**.
