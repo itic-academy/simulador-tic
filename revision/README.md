@@ -25447,3 +25447,9 @@ Revisión de 11021–11025 sobre claves ajenas, acceso al medio en Ethernet, reg
 Revisión de 11026–11030 sobre principios del ENS, intermediación de datos, racionalización de la contratación, prefijos decimales y TLS 1.3. Véase el [registro 2145](cambios-lote-2145.json). Queda pendiente el cotejo con la academia.
 
 **11.025 con revisión registrada**, incluidas 150 pendientes, y **1.098 sin revisar**.
+
+## Lote 2146 — 4 de diciembre de 2026
+
+Revisión de 11031–11035 sobre detección de rectas, hora oficial del ENI, Dalvik, el boletín de Stagefright y OS X Mavericks. Véase el [registro 2146](cambios-lote-2146.json). Queda pendiente el cotejo con la academia.
+
+**11.030 con revisión registrada**, incluidas 150 pendientes, y **1.093 sin revisar**.
