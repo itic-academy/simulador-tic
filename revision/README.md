@@ -25939,3 +25939,9 @@ Revisión de 11431–11435 sobre planificación en MÉTRICA v3, ISO/IEC 20000-1,
 Revisión de 11436–11440 sobre filtrado de origen, WS-Security, virtualización, Presidencia del Tribunal Constitucional e independencia judicial. Véase el [registro 2227](cambios-lote-2227.json). Queda pendiente el cotejo con la academia.
 
 **11.435 con revisión registrada**, incluidas 150 pendientes, y **688 sin revisar**.
+
+## Lote 2228 — 4 de diciembre de 2026
+
+Revisión de 11441–11445 sobre amparo, Ministerio Fiscal, asociaciones profesionales, oralidad judicial y conflictos de competencia. Véase el [registro 2228](cambios-lote-2228.json). Queda pendiente el cotejo con la academia.
+
+**11.440 con revisión registrada**, incluidas 150 pendientes, y **683 sin revisar**.
