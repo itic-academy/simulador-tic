@@ -25879,3 +25879,9 @@ Revisión de 11381–11385 sobre trabajo a distancia, privacidad desde el diseñ
 Revisión de 11386–11390 sobre el Tribunal Constitucional, EUI-48, cuantificación, contenedores y Floyd–Warshall. Véase el [registro 2217](cambios-lote-2217.json). Queda pendiente el cotejo con la academia.
 
 **11.385 con revisión registrada**, incluidas 150 pendientes, y **738 sin revisar**.
+
+## Lote 2218 — 4 de diciembre de 2026
+
+Revisión de 11391–11395 sobre la escala AHP, digitalización sanitaria, MySQL, privilegios en Oracle y recorridos de árboles binarios. Véase el [registro 2218](cambios-lote-2218.json). Queda pendiente el cotejo con la academia.
+
+**11.390 con revisión registrada**, incluidas 150 pendientes, y **733 sin revisar**.
