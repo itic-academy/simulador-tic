@@ -25783,3 +25783,9 @@ Revisión de 11301–11305 sobre Administraciones Públicas, grados de dependenc
 Revisión de 11306–11310 sobre el SDA 26/2021, recogida de cartuchos, AHP, @firma y los ejes de España Digital 2025. Véase el [registro 2201](cambios-lote-2201.json). Queda pendiente el cotejo con la academia.
 
 **11.305 con revisión registrada**, incluidas 150 pendientes, y **818 sin revisar**.
+
+## Lote 2202 — 4 de diciembre de 2026
+
+Revisión de 11311–11315 sobre compilación cruzada, ETL, documentación del diseño, generalización UML y planificación en MÉTRICA v3. Véase el [registro 2202](cambios-lote-2202.json). Queda pendiente el cotejo con la academia.
+
+**11.310 con revisión registrada**, incluidas 150 pendientes, y **813 sin revisar**.
