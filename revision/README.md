@@ -25561,3 +25561,9 @@ Revisión de 11116–11120 sobre UMTS, metadatos del expediente, técnicas de MA
 Revisión de 11121–11125 sobre el SMI de 2023, Parlamento Europeo, contratación electrónica, información registral y reenvío de tramas. Véase el [registro 2164](cambios-lote-2164.json). Queda pendiente el cotejo con la academia.
 
 **11.120 con revisión registrada**, incluidas 150 pendientes, y **1.003 sin revisar**.
+
+## Lote 2165 — 4 de diciembre de 2026
+
+Revisión de 11126–11130 sobre privilegios SQL, datos vectoriales, DMARC, auditoría de nivel medio y señalización MAP. Véase el [registro 2165](cambios-lote-2165.json). Queda pendiente el cotejo con la academia.
+
+**11.125 con revisión registrada**, incluidas 150 pendientes, y **998 sin revisar**.
