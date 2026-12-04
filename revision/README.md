@@ -25993,3 +25993,9 @@ Revisión de 11476–11480 sobre sharding, gestión de riesgos del ENS, Oficina 
 Revisión de 11481–11485 sobre el Plan Juncker, la Ley 11/2013, umbrales de saciedad, inversión local en equipos informáticos y estándares de interoperabilidad. Véase el [registro 2236](cambios-lote-2236.json). Queda pendiente el cotejo con la academia.
 
 **11.480 con revisión registrada**, incluidas 150 pendientes, y **643 sin revisar**.
+
+## Lote 2237 — 4 de diciembre de 2026
+
+Revisión de 11486–11490 sobre el plan de seguridad de MAGERIT, imparcialidad en certificación, ALU, servicios de red INSPIRE y etiquetas XML. Véase el [registro 2237](cambios-lote-2237.json). Queda pendiente el cotejo con la academia.
+
+**11.485 con revisión registrada**, incluidas 150 pendientes, y **638 sin revisar**.
