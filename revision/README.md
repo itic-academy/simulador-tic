@@ -25585,3 +25585,9 @@ Revisión de 11136–11140 sobre bloqueos SQL, Struts 1.3, Tribunal Supremo, ley
 Revisión de 11141–11145 sobre planificación normativa, representación contractual, principios de contratación, datos de igualdad y medidas de empleo de 2020. Véase el [registro 2168](cambios-lote-2168.json). Queda pendiente el cotejo con la academia.
 
 **11.140 con revisión registrada**, incluidas 150 pendientes, y **983 sin revisar**.
+
+## Lote 2169 — 4 de diciembre de 2026
+
+Revisión de 11146–11150 sobre la AEPD, cadena crítica, Apache Struts, firma con tarjeta y reconocimiento del habla. Véase el [registro 2169](cambios-lote-2169.json). Queda pendiente el cotejo con la academia.
+
+**11.145 con revisión registrada**, incluidas 150 pendientes, y **978 sin revisar**.
