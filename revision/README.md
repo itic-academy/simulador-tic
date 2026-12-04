@@ -25813,3 +25813,9 @@ Revisión de 11326–11330 sobre evaluación de procesos, control de versiones, 
 Revisión de 11331–11335 sobre Subversion, ISO/IEC/IEEE 26512, multiplicidad UML, PDF/A-1 e interfaces WIMP. Véase el [registro 2206](cambios-lote-2206.json). Queda pendiente el cotejo con la academia.
 
 **11.330 con revisión registrada**, incluidas 150 pendientes, y **793 sin revisar**.
+
+## Lote 2207 — 4 de diciembre de 2026
+
+Revisión de 11336–11340 sobre catalogación de requisitos, ajuste de puntos de función, especificación de requisitos en MÉTRICA v3, reforma constitucional y régimen local. Véase el [registro 2207](cambios-lote-2207.json). Queda pendiente el cotejo con la academia.
+
+**11.335 con revisión registrada**, incluidas 150 pendientes, y **788 sin revisar**.
