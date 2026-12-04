@@ -26035,3 +26035,9 @@ Revisión de 11511–11515 sobre flujos de datos, riesgos en el modelo en espira
 Revisión de 11516–11520 sobre COCOMO, TYPO3, BPMN, requisitos en MÉTRICA v3 y WS-BPEL. Véase el [registro 2243](cambios-lote-2243.json). Queda pendiente el cotejo con la academia.
 
 **11.515 con revisión registrada**, incluidas 150 pendientes, y **608 sin revisar**.
+
+## Lote 2244 — 4 de diciembre de 2026
+
+Revisión de 11521–11525 sobre entidades débiles, generación de código, correo asíncrono, datos enlazados y CARMEN. Véase el [registro 2244](cambios-lote-2244.json). Queda pendiente el cotejo con la academia.
+
+**11.520 con revisión registrada**, incluidas 150 pendientes, y **603 sin revisar**.
