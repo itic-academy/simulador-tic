@@ -26113,3 +26113,9 @@ Revisión de 11576–11580 sobre señuelos de seguridad, suplantación de origen
 Revisión de 11581–11585 sobre ámbito del TREBEP, la transición del CCITT a UIT-T, el monitor IBSYS, dependencias de GTK 3 y el proyecto STORK. Véase el [registro 2256](cambios-lote-2256.json). Queda pendiente el cotejo con la academia.
 
 **11.580 con revisión registrada**, incluidas 150 pendientes, y **543 sin revisar**.
+
+## Lote 2257 — 5 de diciembre de 2026
+
+Revisión de 11586–11590 sobre validación de requisitos, mejora continua, interfaces OSI, IEEE 802.11a y objetos de vecindad sin contacto. Véase el [registro 2257](cambios-lote-2257.json). Queda pendiente el cotejo con la academia.
+
+**11.585 con revisión registrada**, incluidas 150 pendientes, y **538 sin revisar**.
