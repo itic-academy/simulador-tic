@@ -25789,3 +25789,9 @@ Revisión de 11306–11310 sobre el SDA 26/2021, recogida de cartuchos, AHP, @fi
 Revisión de 11311–11315 sobre compilación cruzada, ETL, documentación del diseño, generalización UML y planificación en MÉTRICA v3. Véase el [registro 2202](cambios-lote-2202.json). Queda pendiente el cotejo con la academia.
 
 **11.310 con revisión registrada**, incluidas 150 pendientes, y **813 sin revisar**.
+
+## Lote 2203 — 4 de diciembre de 2026
+
+Revisión de 11316–11320 sobre puntos de función, atenuación en espacio libre, cobertura satelital, RTP y GPON. Véase el [registro 2203](cambios-lote-2203.json). Queda pendiente el cotejo con la academia.
+
+**11.315 con revisión registrada**, incluidas 150 pendientes, y **808 sin revisar**.
