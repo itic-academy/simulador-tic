@@ -25693,3 +25693,9 @@ Revisión de 11226–11230 sobre participantes de MAGERIT, MTTR, WAL, CODASYL y 
 Revisión de 11231–11235 sobre Entity Framework Core, QSOS, SAFER, funciones electrónicas del DNI y Declaración de Aplicabilidad del ENS. Véase el [registro 2186](cambios-lote-2186.json). Queda pendiente el cotejo con la academia.
 
 **11.230 con revisión registrada**, incluidas 150 pendientes, y **893 sin revisar**.
+
+## Lote 2187 — 4 de diciembre de 2026
+
+Revisión de 11236–11240 sobre actores UML, documentación de usuario, dependencias de entidades débiles, técnicas matriciales y COCOMO II. Véase el [registro 2187](cambios-lote-2187.json). Queda pendiente el cotejo con la academia.
+
+**11.235 con revisión registrada**, incluidas 150 pendientes, y **888 sin revisar**.
