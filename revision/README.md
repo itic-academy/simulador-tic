@@ -25327,3 +25327,9 @@ Revisión de 10921–10925 sobre antecedentes de UML, programación presupuestar
 Revisión de 10926–10930 sobre HLR, TETRA, modulación HSDPA, handover y transporte Iu en UMTS Release 1999. Véase el [registro 2125](cambios-lote-2125.json). Queda pendiente el cotejo con la academia.
 
 **10.925 con revisión registrada**, incluidas 150 pendientes, y **1.198 sin revisar**.
+
+## Lote 2126 — 4 de diciembre de 2026
+
+Revisión de 10931–10935 sobre cobertura celular, LMDS, interfaz Iu-PS, EDGE y Gn. Véase el [registro 2126](cambios-lote-2126.json). Queda pendiente el cotejo con la academia.
+
+**10.930 con revisión registrada**, incluidas 150 pendientes, y **1.193 sin revisar**.
