@@ -25663,3 +25663,9 @@ Revisión de 11201–11205 sobre proveedores ADO.NET, LINQ, DataRow, reutilizaci
 Revisión de 11206–11210 sobre alojamiento en IIS, relaciones ADO.NET, CLR, derechos de la Hacienda Pública y responsabilidad patrimonial. Véase el [registro 2181](cambios-lote-2181.json). Queda pendiente el cotejo con la academia.
 
 **11.205 con revisión registrada**, incluidas 150 pendientes, y **918 sin revisar**.
+
+## Lote 2182 — 4 de diciembre de 2026
+
+Revisión de 11211–11215 sobre nulidad, fiscalización previa, colaboración público-privada histórica, sujeción constitucional y garantía definitiva. Véase el [registro 2182](cambios-lote-2182.json). Queda pendiente el cotejo con la academia.
+
+**11.210 con revisión registrada**, incluidas 150 pendientes, y **913 sin revisar**.
