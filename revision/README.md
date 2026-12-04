@@ -25747,3 +25747,9 @@ Revisión de 11271–11275 sobre alimentación por Ethernet, NEREA, ASN.1, Write
 Revisión de 11276–11280 sobre políticas de empleo, decisiones automatizadas, conflictos de intereses, lugar de los contratos electrónicos y SIA. Véase el [registro 2195](cambios-lote-2195.json). Queda pendiente el cotejo con la academia.
 
 **11.275 con revisión registrada**, incluidas 150 pendientes, y **848 sin revisar**.
+
+## Lote 2196 — 4 de diciembre de 2026
+
+Revisión de 11281–11285 sobre Vulkan, segmentación, herencia repetida, RSS y blogosfera. Véase el [registro 2196](cambios-lote-2196.json). Queda pendiente el cotejo con la academia.
+
+**11.280 con revisión registrada**, incluidas 150 pendientes, y **843 sin revisar**.
