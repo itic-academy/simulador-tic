@@ -25549,3 +25549,9 @@ Revisión de 11106–11110 sobre MAGERIT, presidencia de las CMAD, licencias de 
 Revisión de 11111–11115 sobre Scrum, desarrollo iterativo, PXE, puentes y acceso al correo. Véase el [registro 2162](cambios-lote-2162.json). Queda pendiente el cotejo con la academia.
 
 **11.110 con revisión registrada**, incluidas 150 pendientes, y **1.013 sin revisar**.
+
+## Lote 2163 — 4 de diciembre de 2026
+
+Revisión de 11116–11120 sobre UMTS, metadatos del expediente, técnicas de MAGERIT, retardo de propagación y convocatoria de referéndum. Véase el [registro 2163](cambios-lote-2163.json). Queda pendiente el cotejo con la academia.
+
+**11.115 con revisión registrada**, incluidas 150 pendientes, y **1.008 sin revisar**.
