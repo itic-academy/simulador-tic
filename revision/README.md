@@ -25453,3 +25453,9 @@ Revisión de 11026–11030 sobre principios del ENS, intermediación de datos, r
 Revisión de 11031–11035 sobre detección de rectas, hora oficial del ENI, Dalvik, el boletín de Stagefright y OS X Mavericks. Véase el [registro 2146](cambios-lote-2146.json). Queda pendiente el cotejo con la academia.
 
 **11.030 con revisión registrada**, incluidas 150 pendientes, y **1.093 sin revisar**.
+
+## Lote 2147 — 4 de diciembre de 2026
+
+Revisión de 11036–11040 sobre ART, Cocoa Touch, XNU, Android Marshmallow y Xcode. Véase el [registro 2147](cambios-lote-2147.json). Queda pendiente el cotejo con la academia.
+
+**11.035 con revisión registrada**, incluidas 150 pendientes, y **1.088 sin revisar**.
