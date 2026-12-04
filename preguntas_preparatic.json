@@ -565704,71 +565704,194 @@
       "id": 11556,
       "bloque": 0,
       "tema": 0,
-      "texto": "Starvation es:",
+      "texto": "¿Qué efecto tiene el agotamiento del conjunto de direcciones disponibles para nuevas concesiones DHCPv4?",
       "opciones": [
-        "un ataque al servidor DHCP consistente en inundar con peticiones DHCP REQUEST, con direcciones MAC falseadas con el objetivo de agotar su espacio de direcciones asignables.",
-        "un ataque al servidor DNS donde el atacante logra alterar los servidores DNS para que las consultas de resolución de nombres se resuelvan incorrectamente y redirijan a los usuarios a sitios maliciosos.",
-        "un ataque que consiste en suplantar al servidor de DHCP de una red y modificar los parámetros de red que reciben los equipos conectados al renovar o solicitar una nueva IP.",
-        "un ataque al servidor DHCP consistente en inundar con peticiones DHCPOFFER, con direcciones MAC falseadas con el objetivo de agotar su espacio de direcciones asignables."
+        "Los clientes nuevos pueden quedarse sin una dirección IPv4 asignada por el servidor.",
+        "El servidor convierte las concesiones vigentes en reservas manuales.",
+        "El servidor pasa a resolver nombres DNS.",
+        "Las direcciones IPv6 quedan revocadas."
       ],
       "respuesta_correcta": 0,
-      "comentarios": ""
+      "comentarios": "El servidor toma las nuevas direcciones de un conjunto disponible. Cuando ese conjunto se agota, puede fallar la asignación a clientes que carecen de una concesión reutilizable.",
+      "clasificacion": {
+        "A1": [
+          "A1-125"
+        ],
+        "A2": [
+          "A2-IV-12"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://www.rfc-editor.org/rfc/rfc2131#section-2.2",
+            "referencia": "RFC 2131, §2.2 y §3.1"
+          }
+        ],
+        "observaciones": "El servidor toma las nuevas direcciones de un conjunto disponible. Cuando ese conjunto se agota, puede fallar la asignación a clientes que carecen de una concesión reutilizable."
+      }
     },
     {
       "id": 11557,
       "bloque": 0,
       "tema": 0,
-      "texto": "Existen diversas técnicas para garantizar la seguridad en una red TCP/IP. ¿Cuál es la diferencia fundamental entre utilizar la técnica IPSEC u otras tales como SSL, TSL o SSH?",
+      "texto": "¿En qué nivel aplica IPsec sus servicios de seguridad?",
       "opciones": [
-        "SSL es una técnica más segura al utilizar certificados de 256 bits.",
-        "SSL, TSL y SSH precisan de una conexión IPSEC subyacente.",
-        "IPSEC funciona en el nivel de red de la pila TCP/IP mientras que las otras lo hacen en el nivel de aplicación.",
-        "IPSEC no funciona a través de routers y las demás sí."
+        "En la capa física.",
+        "En la capa de enlace Ethernet.",
+        "En la capa IP.",
+        "En la aplicación que genera el contenido."
       ],
       "respuesta_correcta": 2,
-      "comentarios": ""
+      "comentarios": "IPsec ofrece servicios de seguridad para tráfico IPv4 o IPv6 en la capa IP. TLS protege un canal utilizado por protocolos de nivel superior.",
+      "clasificacion": {
+        "A1": [
+          "A1-125"
+        ],
+        "A2": [
+          "A2-IV-12"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://www.rfc-editor.org/rfc/rfc4301#section-2.1",
+            "referencia": "RFC 4301, §2.1"
+          },
+          {
+            "url": "https://www.rfc-editor.org/rfc/rfc8446#section-1",
+            "referencia": "RFC 8446, §1"
+          }
+        ],
+        "observaciones": "IPsec ofrece servicios de seguridad para tráfico IPv4 o IPv6 en la capa IP. TLS protege un canal utilizado por protocolos de nivel superior."
+      }
     },
     {
       "id": 11558,
       "bloque": 0,
       "tema": 0,
-      "texto": "Diferencia entre un virus y un “Caballo de Troya”:",
+      "texto": "¿Qué rasgo caracteriza a un virus informático?",
       "opciones": [
-        "El virus suele utilizar canales encubiertos.",
-        "El virus presenta un mecanismo de replicación.",
-        "El “Caballo de Troya” advierte de su presencia.",
-        "El “Caballo de Troya” no esconde funciones potencialmente maliciosas."
+        "Depende de un canal encubierto.",
+        "Se replica infectando otros programas o archivos.",
+        "Anuncia su presencia antes de ejecutarse.",
+        "Siempre se disfraza de una aplicación de utilidad aparente."
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "La replicación por infección de otro código o archivo caracteriza al virus. Un troyano aparenta ofrecer una función útil y oculta otra potencialmente maliciosa.",
+      "clasificacion": {
+        "A1": [
+          "A1-125"
+        ],
+        "A2": [
+          "A2-IV-12"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://csrc.nist.gov/glossary/term/virus",
+            "referencia": "NIST CSRC, virus"
+          },
+          {
+            "url": "https://csrc.nist.gov/glossary/term/trojan_horse",
+            "referencia": "NIST CSRC, Trojan horse"
+          }
+        ],
+        "observaciones": "La replicación por infección de otro código o archivo caracteriza al virus. Un troyano aparenta ofrecer una función útil y oculta otra potencialmente maliciosa."
+      }
     },
     {
       "id": 11559,
       "bloque": 0,
       "tema": 0,
-      "texto": "Un ataque Zero-day:",
+      "texto": "Según el glosario de NIST, ¿qué caracteriza a un ataque de día cero?",
       "opciones": [
-        "aprovecha una vulnerabilidad de un software antes de que se publiquen y apliquen los parches que la corrigen",
-        "intercepta mensajes entre dos victimas poniéndose el atacante en medio de la comunicación",
-        "es el uso de la línea telefónica convencional y de la ingeniería social para engañar personas y obtener información delicada como puede ser información financiera o información útil para el robo de identidad",
-        "es un conjunto de técnicas que persiguen el engaño a una víctima ganándose su confianza haciéndose pasar por una persona, empresa o servicio de confianza, para manipularla y hacer que realice acciones que no debería realizar"
+        "Aprovecha una vulnerabilidad previamente desconocida.",
+        "Aprovecha cualquier fallo con parche disponible.",
+        "Depende exclusivamente de una llamada telefónica.",
+        "Consiste en el envío masivo de correo no solicitado."
       ],
       "respuesta_correcta": 0,
-      "comentarios": ""
+      "comentarios": "La definición de NIST se refiere a una vulnerabilidad previamente desconocida de hardware, firmware o software. Que un equipo siga sin aplicar un parche disponible no basta para caracterizar un ataque como de día cero.",
+      "clasificacion": {
+        "A1": [
+          "A1-125"
+        ],
+        "A2": [
+          "A2-IV-12"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://csrc.nist.gov/glossary/term/zero_day_attack",
+            "referencia": "NIST CSRC, zero-day attack"
+          }
+        ],
+        "observaciones": "La definición de NIST se refiere a una vulnerabilidad previamente desconocida de hardware, firmware o software. Que un equipo siga sin aplicar un parche disponible no basta para caracterizar un ataque como de día cero."
+      }
     },
     {
       "id": 11560,
       "bloque": 0,
       "tema": 0,
-      "texto": "Referente a las radiaciones electromagnéticas espurias emitidas por los equipos basados en tecnologías de la información:",
+      "texto": "¿Qué riesgo trata de reducir la seguridad TEMPEST?",
       "opciones": [
-        "TEMPEST es el acrónimo de Telecommunications Electronics Material Protected from Emanating Spurious Transmissions.",
-        "En el ámbito del Ministerio de Defensa la certificación TEMPEST es emitida por el CCN (Centro Criptológico Nacional).",
-        "El nivel 3 de certificación TEMPEST corresponde a equipos cuyas radiaciones son imperceptibles a distancias superiores a los 15 metros.",
-        "Se pueden prevenir apantallando los equipos mediante una jaula de Faraday."
+        "La pérdida de datos por fallos del almacenamiento.",
+        "La fuga de información por emisiones electromagnéticas involuntarias de equipos electrónicos.",
+        "La saturación de direcciones de red.",
+        "La pérdida de disponibilidad por falta de copias de seguridad."
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "La seguridad TEMPEST comprende medidas frente a emanaciones electromagnéticas que podrían revelar información procesada por los equipos.",
+      "clasificacion": {
+        "A1": [
+          "A1-125"
+        ],
+        "A2": [
+          "A2-IV-12"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-04",
+        "fuentes": [
+          {
+            "url": "https://www.ccn-cert.cni.es/publico/seriesCCN-STIC/series/400-Guias_Generales/401-glosario_abreviaturas/topics/837.html",
+            "referencia": "CCN-STIC-401, Seguridad de las Emanaciones o Seguridad TEMPEST"
+          }
+        ],
+        "observaciones": "La seguridad TEMPEST comprende medidas frente a emanaciones electromagnéticas que podrían revelar información procesada por los equipos."
+      }
     },
     {
       "id": 11561,

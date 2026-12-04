@@ -26077,3 +26077,9 @@ Revisión de 11546–11550 sobre capas OSI, huellas de red en inventarios, IEEE 
 Revisión de 11551–11555 sobre cabeceras IPv6, ARP, consulta de reglas de cortafuegos, autenticación por reto y respuesta y transporte de claves en TLS 1.2. Véase el [registro 2250](cambios-lote-2250.json). Queda pendiente el cotejo con la academia.
 
 **11.550 con revisión registrada**, incluidas 150 pendientes, y **573 sin revisar**.
+
+## Lote 2251 — 4 de diciembre de 2026
+
+Revisión de 11556–11560 sobre disponibilidad de direcciones DHCPv4, IPsec, virus y troyanos, ataques de día cero y seguridad TEMPEST. Véase el [registro 2251](cambios-lote-2251.json). Queda pendiente el cotejo con la academia.
+
+**11.555 con revisión registrada**, incluidas 150 pendientes, y **568 sin revisar**.
