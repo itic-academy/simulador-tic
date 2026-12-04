@@ -25867,3 +25867,9 @@ Revisión de 11371–11375 sobre cambio de contexto, recuperación en Oracle, re
 Revisión de 11376–11380 sobre gestión documental, textiles electrónicos, segundo dividendo digital, OpenSAML y Kubernetes. Véase el [registro 2215](cambios-lote-2215.json). Queda pendiente el cotejo con la academia.
 
 **11.375 con revisión registrada**, incluidas 150 pendientes, y **748 sin revisar**.
+
+## Lote 2216 — 4 de diciembre de 2026
+
+Revisión de 11381–11385 sobre trabajo a distancia, privacidad desde el diseño, personal directivo de agencias, archivo electrónico único y contratación electrónica. Véase el [registro 2216](cambios-lote-2216.json). Queda pendiente el cotejo con la academia.
+
+**11.380 con revisión registrada**, incluidas 150 pendientes, y **743 sin revisar**.
