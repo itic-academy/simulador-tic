@@ -25969,3 +25969,9 @@ Revisión de 11456–11460 sobre MAGERIT, protección de portátiles, administra
 Revisión de 11461–11465 sobre descomposición funcional, transiciones de estado, análisis de sistemas, soberanía y leyes de armonización. Véase el [registro 2232](cambios-lote-2232.json). Queda pendiente el cotejo con la academia.
 
 **11.460 con revisión registrada**, incluidas 150 pendientes, y **663 sin revisar**.
+
+## Lote 2233 — 4 de diciembre de 2026
+
+Revisión de 11466–11470 sobre decretos-leyes, valor estimado de contratos, delegado de protección de datos, EDT y seguimiento de accesibilidad. Véase el [registro 2233](cambios-lote-2233.json). Queda pendiente el cotejo con la academia.
+
+**11.465 con revisión registrada**, incluidas 150 pendientes, y **658 sin revisar**.
