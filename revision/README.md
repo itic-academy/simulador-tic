@@ -26101,3 +26101,9 @@ Revisión de 11566–11570 sobre cortafuegos, EAP-TTLS, L2TP y normalización de
 Revisión de 11571–11575 sobre proxy de aplicación, criptografía de bloque, vulnerabilidades, DMZ e IKEv2. Véase el [registro 2254](cambios-lote-2254.json). Queda pendiente el cotejo con la academia.
 
 **11.570 con revisión registrada**, incluidas 150 pendientes, y **553 sin revisar**.
+
+## Lote 2255 — 5 de diciembre de 2026
+
+Revisión de 11576–11580 sobre señuelos de seguridad, suplantación de origen IP, representación parlamentaria de Ceuta y Melilla, subasta electrónica y certificados del DNIe. Véase el [registro 2255](cambios-lote-2255.json). Queda pendiente el cotejo con la academia.
+
+**11.575 con revisión registrada**, incluidas 150 pendientes, y **548 sin revisar**.
