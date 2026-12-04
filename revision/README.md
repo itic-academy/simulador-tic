@@ -25975,3 +25975,9 @@ Revisión de 11461–11465 sobre descomposición funcional, transiciones de esta
 Revisión de 11466–11470 sobre decretos-leyes, valor estimado de contratos, delegado de protección de datos, EDT y seguimiento de accesibilidad. Véase el [registro 2233](cambios-lote-2233.json). Queda pendiente el cotejo con la academia.
 
 **11.465 con revisión registrada**, incluidas 150 pendientes, y **658 sin revisar**.
+
+## Lote 2234 — 4 de diciembre de 2026
+
+Revisión de 11471–11475 sobre auditoría del ENI, temperatura en centros de datos, programación estructurada, proyecciones cartográficas y GLONASS. Véase el [registro 2234](cambios-lote-2234.json). Queda pendiente el cotejo con la academia.
+
+**11.470 con revisión registrada**, incluidas 150 pendientes, y **653 sin revisar**.
