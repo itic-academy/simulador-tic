@@ -25405,3 +25405,9 @@ Revisión de 10986–10990 sobre búferes, códecs de voz, responsables en el EN
 Revisión de 10991–10995 sobre la Agencia Estatal de Administración Digital, OCL, validación de requisitos, captura documental y sintaxis de URL. Véase el [registro 2138](cambios-lote-2138.json). Queda pendiente el cotejo con la academia.
 
 **10.990 con revisión registrada**, incluidas 150 pendientes, y **1.133 sin revisar**.
+
+## Lote 2139 — 4 de diciembre de 2026
+
+Revisión de 10996–11000 sobre el DNI, Apache HTTP Server, la transición del servicio en ITIL v3, DHCP y la dimensión temporal del ENI. Véase el [registro 2139](cambios-lote-2139.json). Queda pendiente el cotejo con la academia.
+
+**10.995 con revisión registrada**, incluidas 150 pendientes, y **1.128 sin revisar**.
