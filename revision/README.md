@@ -26365,3 +26365,9 @@ Revisión de 11786–11790 sobre expediente electrónico, Common Criteria, DTD, 
 Revisión de 11791–11795 sobre OMT, SW-CMM, métricas RIPv2, HTML y radio troncal. Véase el [registro 2298](cambios-lote-2298.json). Queda pendiente el cotejo con la academia.
 
 **11.790 con revisión registrada**, incluidas 150 pendientes, y **333 sin revisar**.
+
+## Lote 2299 — 5 de diciembre de 2026
+
+Revisión de 11796–11800 sobre HSDPA, alcance de continuidad, registro de licitadores, dependencia severa y TESTA. Véase el [registro 2299](cambios-lote-2299.json). Queda pendiente el cotejo con la academia.
+
+**11.795 con revisión registrada**, incluidas 150 pendientes, y **328 sin revisar**.
