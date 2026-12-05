@@ -26353,3 +26353,9 @@ Revisión de 11776–11780 sobre SIMD, DRAM, BPM, licitud contractual del tratam
 Revisión de 11781–11785 sobre Maven, IEEE 802.2, SNMPv3, escritorios virtuales e igualdad en la actividad estadística. Véase el [registro 2296](cambios-lote-2296.json). Queda pendiente el cotejo con la academia.
 
 **11.780 con revisión registrada**, incluidas 150 pendientes, y **343 sin revisar**.
+
+## Lote 2297 — 5 de diciembre de 2026
+
+Revisión de 11786–11790 sobre expediente electrónico, Common Criteria, DTD, extensibilidad de XML y DES. Véase el [registro 2297](cambios-lote-2297.json). Queda pendiente el cotejo con la academia.
+
+**11.785 con revisión registrada**, incluidas 150 pendientes, y **338 sin revisar**.
