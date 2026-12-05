@@ -26551,3 +26551,9 @@ Revisión de 11941–11945 sobre AJAX, cifrado híbrido, recuento de claves, MID
 Revisión de 11946–11950 sobre notación de Chen, principio abierto/cerrado, complejidad temporal, HTTP 404 y proxies. Véase el [registro 2329](cambios-lote-2329.json). Queda pendiente el cotejo con la academia.
 
 **11.945 con revisión registrada**, incluidas 151 pendientes, y **178 sin revisar**.
+
+## Lote 2330 — 5 de diciembre de 2026
+
+Revisión de 11951–11955 sobre servicios digitales comunes, firma avanzada, funciones del delegado de protección de datos, personal directivo y estrategia TIC. Véase el [registro 2330](cambios-lote-2330.json). Queda pendiente el cotejo con la academia.
+
+**11.950 con revisión registrada**, incluidas 151 pendientes, y **173 sin revisar**.
