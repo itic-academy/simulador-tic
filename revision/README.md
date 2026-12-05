@@ -26263,3 +26263,9 @@ Revisión de 11701–11705 sobre población activa, principios de contratación,
 Revisión de 11706–11710 sobre supervisión de flujos, SHA-3, OCR, ciclo de vida y diagramas de flujo de datos. Véase el [registro 2281](cambios-lote-2281.json). Queda pendiente el cotejo con la academia.
 
 **11.705 con revisión registrada**, incluidas 150 pendientes, y **418 sin revisar**.
+
+## Lote 2282 — 5 de diciembre de 2026
+
+Revisión de 11711–11715 sobre diagramas de flujo, COCOMO 81, licencias audiovisuales, DNS y capa física OSI. Véase el [registro 2282](cambios-lote-2282.json). Queda pendiente el cotejo con la academia.
+
+**11.710 con revisión registrada**, incluidas 150 pendientes, y **413 sin revisar**.
