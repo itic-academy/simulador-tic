@@ -26179,3 +26179,9 @@ Revisión de 11631–11635 sobre delegaciones y subdelegaciones del Gobierno, di
 Revisión de 11636–11640 sobre fragmentación IPv6, VPN L2TP/IPsec, WiMAX, GPRS y trabajo cooperativo. Véase el [registro 2267](cambios-lote-2267.json). Queda pendiente el cotejo con la academia.
 
 **11.635 con revisión registrada**, incluidas 150 pendientes, y **488 sin revisar**.
+
+## Lote 2268 — 5 de diciembre de 2026
+
+Revisión de 11641–11645 sobre PPP, FDDI, pilotos 5G, recuperación de transacciones y selección de rutas. Véase el [registro 2268](cambios-lote-2268.json). Queda pendiente el cotejo con la academia.
+
+**11.640 con revisión registrada**, incluidas 150 pendientes, y **483 sin revisar**.
