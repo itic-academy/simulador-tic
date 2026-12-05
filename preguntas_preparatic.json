@@ -568990,71 +568990,178 @@
       "id": 11646,
       "bloque": 0,
       "tema": 0,
-      "texto": "En relación al protocolo OSPF, ¿cuál de las siguientes aseveraciones es FALSA?",
+      "texto": "¿Qué subdivide OSPF en áreas para organizar el encaminamiento interno?",
       "opciones": [
-        "Divide el área en sistemas autónomos",
-        "Es un protocolo jerárquico",
-        "Es un protocolo de pasarela interna",
-        "Es un protocolo dinámico"
+        "Un sistema autónomo.",
+        "Una conexión TCP.",
+        "Una dirección MAC.",
+        "Un circuito físico en canales de voz."
       ],
       "respuesta_correcta": 0,
-      "comentarios": ""
+      "comentarios": "OSPF funciona dentro de un sistema autónomo. Las áreas agrupan redes y encaminadores, y el área troncal conecta las demás áreas.",
+      "clasificacion": {
+        "A1": [],
+        "A2": [
+          "A2-IV-4"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-05",
+        "fuentes": [
+          {
+            "url": "https://www.rfc-editor.org/rfc/rfc2328#section-3",
+            "referencia": "RFC 2328, §3"
+          }
+        ],
+        "observaciones": "OSPF funciona dentro de un sistema autónomo. Las áreas agrupan redes y encaminadores, y el área troncal conecta las demás áreas."
+      }
     },
     {
       "id": 11647,
       "bloque": 0,
       "tema": 0,
-      "texto": "LDAP (Lightweght Directory Access Protocol):",
+      "texto": "¿Qué función cumple LDAP cuando se utiliza sobre TCP/IP?",
       "opciones": [
-        "Surge como evolución del protocolo DAP (Directory Access Protocol). LDAP es un protocolo a nivel de aplicación, por lo que tanto el cliente como el servidor deben implementar completamente la torre de protocolos OSI",
-        "Surge como alternativa al DAP y utiliza TCP/IP en lugar de los protocolos OSI, lo cuál es una ventaja ya que TCP/IP requiere menos recursos y está más disponible, especialmente en ordenadores de sobremesa",
-        "Abandona el modelo cliente/servidor de implementación, de modo que una aplicación que desea acceder al directorio lo hace directamente contra la base de datos cuyo esquema está disponible (ISO 9594)",
-        "Es un servicio de directorio centralizado frente a los modelos distribuidos donde los datos podrían estar fraccionados y/o replicados. Así pues con LDAP un único servidor da todo el servicio de directorio respondiendo a todas las consultas de los clientes"
+        "Intercambiar rutas entre sistemas autónomos.",
+        "Permitir que los clientes consulten y modifiquen entradas de un servicio de directorio.",
+        "Gestionar las concesiones de direcciones IPv4.",
+        "Transferir mensajes de correo entre servidores SMTP."
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "LDAP define operaciones de directorio como búsqueda y modificación. El RFC 4511 especifica cómo transportar sus mensajes sobre TCP.",
+      "clasificacion": {
+        "A1": [],
+        "A2": [
+          "A2-IV-5"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-05",
+        "fuentes": [
+          {
+            "url": "https://datatracker.ietf.org/doc/html/rfc4511",
+            "referencia": "RFC 4511, §1 y §5.2"
+          }
+        ],
+        "observaciones": "LDAP define operaciones de directorio como búsqueda y modificación. El RFC 4511 especifica cómo transportar sus mensajes sobre TCP."
+      }
     },
     {
       "id": 11648,
       "bloque": 0,
       "tema": 0,
-      "texto": "¿Cuál de las siguientes respuestas se corresponde con el número de puerto tcp 'bien conocido' para poder usar servicio de correo saliente POP3 sobre SSL (pop3s)?",
+      "texto": "¿Qué puerto TCP corresponde al acceso al buzón mediante POP3 con TLS implícito?",
       "opciones": [
-        "295",
-        "995",
-        "445",
-        "725"
+        "295.",
+        "995.",
+        "445.",
+        "725."
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "En el puerto 995, la negociación TLS comienza al establecerse la conexión TCP. POP3 permite recuperar correo del buzón.",
+      "clasificacion": {
+        "A1": [],
+        "A2": [
+          "A2-IV-5"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-05",
+        "fuentes": [
+          {
+            "url": "https://www.rfc-editor.org/rfc/rfc8314#section-3.1",
+            "referencia": "RFC 8314, §3.1"
+          }
+        ],
+        "observaciones": "En el puerto 995, la negociación TLS comienza al establecerse la conexión TCP. POP3 permite recuperar correo del buzón."
+      }
     },
     {
       "id": 11649,
       "bloque": 0,
       "tema": 0,
-      "texto": "¿Qué es GOPHER?",
+      "texto": "¿Qué servicio proporcionaba el protocolo Gopher descrito en el RFC 1436?",
       "opciones": [
-        "Un protocolo de comunicación entre redes Ethernet",
-        "Un sistema operativo multitarea y multipuesto desarrollado por NeXT",
-        "Un sistema disponible en Internet para búsqueda y transmisión de ficheros",
-        "Nada de lo anterior"
+        "Asignación de direcciones Ethernet.",
+        "Ejecución de procesos del sistema operativo.",
+        "Navegación por menús y recuperación de documentos de servidores.",
+        "Intercambio de rutas entre encaminadores."
       ],
       "respuesta_correcta": 2,
-      "comentarios": ""
+      "comentarios": "Gopher organizaba recursos distribuidos en menús que permitían seleccionar y recuperar documentos y otros elementos.",
+      "clasificacion": {
+        "A1": [],
+        "A2": [
+          "A2-IV-5"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "historica",
+        "fecha": "2026-12-05",
+        "fuentes": [
+          {
+            "url": "https://www.rfc-editor.org/rfc/rfc1436.html",
+            "referencia": "RFC 1436, The Internet Gopher Protocol"
+          }
+        ],
+        "observaciones": "Gopher organizaba recursos distribuidos en menús que permitían seleccionar y recuperar documentos y otros elementos."
+      }
     },
     {
       "id": 11650,
       "bloque": 0,
       "tema": 0,
-      "texto": "Un protocolo de comunicación es:",
+      "texto": "En el modelo OSI, ¿qué define un protocolo de capa N?",
       "opciones": [
-        "conjunto de reglas que gobiernan el formato de intercambio de mensajes entre niveles OSI de un mismo sistema.",
-        "El conjunto de reglas que gobiernan cómo va a proceder la comunicación entre entidades pares de distintos sistemas.",
-        "El conjunto de elementos físicos y lógicos que relacionan dos niveles adyacentes de un sistema.",
-        "Conjunto de primitivas y parámetros que concretan los servicios que se proporcionan a través de la interfaz."
+        "La interfaz entre las capas N y N+1 de un mismo sistema.",
+        "Las reglas de comunicación entre entidades pares de la capa N.",
+        "El inventario de componentes físicos del equipo.",
+        "La descripción del servicio al usuario final."
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "El protocolo regula la comunicación entre entidades homólogas. Cada entidad utiliza los servicios de la capa inferior para efectuar ese intercambio.",
+      "clasificacion": {
+        "A1": [
+          "A1-111"
+        ],
+        "A2": [
+          "A2-II-8"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-05",
+        "fuentes": [
+          {
+            "url": "https://www.itu.int/rec/dologin_pub.asp?id=T-REC-X.200-199407-I%21%21PDF-E&lang=e&type=items#page=13",
+            "referencia": "UIT-T X.200, §5.3"
+          }
+        ],
+        "observaciones": "El protocolo regula la comunicación entre entidades homólogas. Cada entidad utiliza los servicios de la capa inferior para efectuar ese intercambio."
+      }
     },
     {
       "id": 11651,

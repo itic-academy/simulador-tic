@@ -26185,3 +26185,9 @@ Revisión de 11636–11640 sobre fragmentación IPv6, VPN L2TP/IPsec, WiMAX, GPR
 Revisión de 11641–11645 sobre PPP, FDDI, pilotos 5G, recuperación de transacciones y selección de rutas. Véase el [registro 2268](cambios-lote-2268.json). Queda pendiente el cotejo con la academia.
 
 **11.640 con revisión registrada**, incluidas 150 pendientes, y **483 sin revisar**.
+
+## Lote 2269 — 5 de diciembre de 2026
+
+Revisión de 11646–11650 sobre áreas OSPF, LDAP, POP3 con TLS implícito, Gopher y protocolos OSI. Véase el [registro 2269](cambios-lote-2269.json). Queda pendiente el cotejo con la academia.
+
+**11.645 con revisión registrada**, incluidas 150 pendientes, y **478 sin revisar**.
