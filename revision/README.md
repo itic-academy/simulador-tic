@@ -26467,3 +26467,9 @@ Revisión de 11871–11875 sobre CTT, correo no solicitado, SIANE, gestión de r
 Revisión de 11876–11880 sobre multiplexación OSI, prototipado, Massive MIMO, sedes electrónicas e interfaces de MÉTRICA v3. Véase el [registro 2315](cambios-lote-2315.json). Queda pendiente el cotejo con la academia.
 
 **11.875 con revisión registrada**, incluidas 151 pendientes, y **248 sin revisar**.
+
+## Lote 2316 — 5 de diciembre de 2026
+
+Revisión de 11881–11885 sobre GALATEA, formación en MÉTRICA v3, participación de la mujer, organización de la AGE y distribución de datos reutilizables. Véase el [registro 2316](cambios-lote-2316.json). Queda pendiente el cotejo con la academia.
+
+**11.880 con revisión registrada**, incluidas 151 pendientes, y **243 sin revisar**.
