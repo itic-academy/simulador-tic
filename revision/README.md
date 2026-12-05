@@ -26245,3 +26245,9 @@ Revisión de 11686–11690 sobre radioenlaces de 13 GHz, SNMP, MPLS, agregación
 Revisión de 11691–11695 sobre lsof, inmutabilidad, tablas MAC, autorización de contratos y estándares de Internet. Véase el [registro 2278](cambios-lote-2278.json). Queda pendiente el cotejo con la academia.
 
 **11.690 con revisión registrada**, incluidas 150 pendientes, y **433 sin revisar**.
+
+## Lote 2279 — 5 de diciembre de 2026
+
+Revisión de 11696–11700 sobre auditoría del ENS, CMIS, IEEE 802.16e, convocatoria del Congreso y sostenibilidad turística. Véase el [registro 2279](cambios-lote-2279.json). Queda pendiente el cotejo con la academia.
+
+**11.695 con revisión registrada**, incluidas 150 pendientes, y **428 sin revisar**.
