@@ -26329,3 +26329,9 @@ Revisión de 11756–11760 sobre UML, casos de uso, viabilidad, transiciones de 
 Revisión de 11761–11765 sobre SLIM, calidad total, entidades débiles, Haskell y RAD. Véase el [registro 2292](cambios-lote-2292.json). Queda pendiente el cotejo con la academia.
 
 **11.760 con revisión registrada**, incluidas 150 pendientes, y **363 sin revisar**.
+
+## Lote 2293 — 5 de diciembre de 2026
+
+Revisión de 11766–11770 sobre RACI, principios de ITIL 4, descomposición de procesos, estimación de Putnam y agrupaciones municipales. Véase el [registro 2293](cambios-lote-2293.json). Queda pendiente el cotejo con la academia.
+
+**11.765 con revisión registrada**, incluidas 150 pendientes, y **358 sin revisar**.
