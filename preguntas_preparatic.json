@@ -576914,29 +576914,75 @@
       "id": 11866,
       "bloque": 0,
       "tema": 0,
-      "texto": "Las distribuciones Debian o Ubuntu, entre otras, permiten instalar habitualmente nuevas utilidades a partir de ficheros '.deb'. Indique cuál de las siguientes sentencias Linux es incorrecta:",
+      "texto": "¿Qué comando de APT actualiza los índices de paquetes disponibles en Debian?",
       "opciones": [
-        "apt-update",
+        "apt-get update",
         "dpkg-reconfigure",
         "apt-cache search xorg",
         "dpkg"
       ],
       "respuesta_correcta": 0,
-      "comentarios": ""
+      "comentarios": "apt-get update sincroniza los índices con las fuentes configuradas. La actualización de los paquetes instalados es una operación posterior.",
+      "clasificacion": {
+        "A1": [
+          "A1-60"
+        ],
+        "A2": [
+          "A2-II-2"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-05",
+        "fuentes": [
+          {
+            "url": "https://manpages.debian.org/unstable/apt/apt-get.8.en.html",
+            "referencia": "Debian, apt-get(8), update"
+          }
+        ],
+        "observaciones": "apt-get update sincroniza los índices con las fuentes configuradas. La actualización de los paquetes instalados es una operación posterior."
+      }
     },
     {
       "id": 11867,
       "bloque": 0,
       "tema": 0,
-      "texto": "En el desarrollo orientado a objetos, dos casos de uso pueden estar relacionados mediante una relación include, y reciben los nombres de caso base y caso de inclusión. Señale la respuesta correcta:",
+      "texto": "En UML, ¿qué expresa una relación «include» entre dos casos de uso?",
       "opciones": [
-        "La ubicación de la inclusión en el caso base es implícita. Es decir, es una sentencia explícita dentro de la secuencia de comportamiento del caso de uso base.",
-        "El caso de uso de inclusión indica una secuencia adicional de comportamiento cuya ejecución depende de una condición.",
-        "El caso de uso de inclusión no puede acceder a atributos u operaciones del caso de uso base.",
-        "Solo puede haber una relación de inclusión para un caso de uso base."
+        "El comportamiento del caso incluido se inserta en el comportamiento del caso que lo incluye.",
+        "El caso incluido solo se ejecuta si se satisface una condición de extensión.",
+        "El caso incluido hereda del caso que lo incluye.",
+        "Cada caso de uso puede incluir como máximo otro caso."
       ],
       "respuesta_correcta": 0,
-      "comentarios": ""
+      "comentarios": "«Include» permite reutilizar un comportamiento requerido por el caso que lo incluye. «Extend» modela comportamiento adicional en puntos de extensión.",
+      "clasificacion": {
+        "A1": [
+          "A1-88"
+        ],
+        "A2": [
+          "A2-III-9"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-05",
+        "fuentes": [
+          {
+            "url": "https://www.omg.org/spec/UML/2.5.1/PDF",
+            "referencia": "OMG UML 2.5.1, capítulo 18, Include"
+          }
+        ],
+        "observaciones": "«Include» permite reutilizar un comportamiento requerido por el caso que lo incluye. «Extend» modela comportamiento adicional en puntos de extensión."
+      }
     },
     {
       "id": 11868,
@@ -576944,39 +576990,109 @@
       "tema": 0,
       "texto": "¿Cuál de los siguientes no es un principio del Manifiesto Ágil?",
       "opciones": [
-        "Aceptamos que los requisitos cambien, incluso en etapas tardías del desarrollo. Los procesos ágiles aprovechan el cambio para proporcionar ventaja competitiva al cliente",
-        "La simplicidad, o el arte de maximizar la cantidad de trabajo no realizado, es esencial",
-        "El software funcionando es la medida principal del progreso",
-        "Se tomará como metodologías base de trabajo SCRUM y Kanban ya que facilitan el cumplimiento del resto de los principios ágiles"
+        "Aceptar cambios de requisitos aunque el desarrollo esté avanzado.",
+        "Dar importancia a la simplicidad y evitar trabajo innecesario.",
+        "Medir el progreso principalmente por el software que funciona.",
+        "Adoptar obligatoriamente Scrum y Kanban."
       ],
       "respuesta_correcta": 3,
-      "comentarios": ""
+      "comentarios": "El manifiesto recoge la adaptación al cambio, la simplicidad y el software que funciona como medida del progreso. Sus principios no prescriben un marco de trabajo específico.",
+      "clasificacion": {
+        "A1": [
+          "A1-37",
+          "A1-88"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-05",
+        "fuentes": [
+          {
+            "url": "https://agilemanifesto.org/iso/es/principles.html",
+            "referencia": "Principios del Manifiesto Ágil"
+          }
+        ],
+        "observaciones": "El manifiesto recoge la adaptación al cambio, la simplicidad y el software que funciona como medida del progreso. Sus principios no prescriben un marco de trabajo específico."
+      }
     },
     {
       "id": 11869,
       "bloque": 0,
       "tema": 0,
-      "texto": "Acerca de la memoria virtual, ¿cuál de las siguientes afirmaciones es verdadera?",
+      "texto": "¿Qué función cumplen las tablas de páginas en un sistema con memoria virtual paginada?",
       "opciones": [
-        "Se distingue el mapa de direcciones lógicas o virtual y el mapa de direcciones físicas o reales. Las direcciones físicas y lógicas son del mismo tamaño",
-        "Con paginación se resuelven todos los problemas de fragmentación de memoria",
-        "Obliga a tener en memoria principal todo el contenido del programa durante la ejecución",
-        "Con memoria segmentada se complica la traducción de direcciones"
+        "Hacen que todas las direcciones virtuales sean iguales a las físicas.",
+        "Eliminan por completo la fragmentación.",
+        "Mantienen todo el programa en memoria física durante la ejecución.",
+        "Permiten traducir direcciones virtuales a físicas."
       ],
       "respuesta_correcta": 3,
-      "comentarios": ""
+      "comentarios": "Las tablas contienen las correspondencias necesarias para que la unidad de gestión de memoria traduzca una dirección virtual. Una referencia a una página sin una traducción válida puede generar un fallo de página.",
+      "clasificacion": {
+        "A1": [
+          "A1-59"
+        ],
+        "A2": [
+          "A2-II-2"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-05",
+        "fuentes": [
+          {
+            "url": "https://docs.kernel.org/mm/page_tables.html",
+            "referencia": "Linux Kernel Documentation, Page Tables"
+          }
+        ],
+        "observaciones": "Las tablas contienen las correspondencias necesarias para que la unidad de gestión de memoria traduzca una dirección virtual. Una referencia a una página sin una traducción válida puede generar un fallo de página."
+      }
     },
     {
       "id": 11870,
       "bloque": 0,
       "tema": 0,
-      "texto": "Los puentes que evitan el bucle de paquetes cuando hay varios enlaces entre ellos se denominan:",
+      "texto": "¿Qué protocolo de puente construye una topología activa sin bucles cuando existen enlaces Ethernet redundantes?",
       "opciones": [
-        "Adaptativos y redundantes",
-        "De inversión de señales físicas"
+        "Spanning Tree Protocol (STP).",
+        "Address Resolution Protocol (ARP).",
+        "Dynamic Host Configuration Protocol (DHCP).",
+        "Internet Control Message Protocol (ICMP)."
       ],
       "respuesta_correcta": 0,
-      "comentarios": ""
+      "comentarios": "STP selecciona los enlaces que forman el árbol activo y evita el reenvío de tramas por trayectos que cerrarían un bucle. Los enlaces redundantes pueden quedar disponibles ante cambios de topología.",
+      "clasificacion": {
+        "A1": [
+          "A1-118"
+        ],
+        "A2": [
+          "A2-II-8"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-05",
+        "fuentes": [
+          {
+            "url": "https://www.ieee802.org/1/files/public/docs2024/dy-seaman-fragile-bridges-revisited-0724-v2.pdf#page=1",
+            "referencia": "IEEE 802.1, Spanning Tree y bucles de capa 2"
+          }
+        ],
+        "observaciones": "STP selecciona los enlaces que forman el árbol activo y evita el reenvío de tramas por trayectos que cerrarían un bucle. Los enlaces redundantes pueden quedar disponibles ante cambios de topología."
+      }
     },
     {
       "id": 11871,

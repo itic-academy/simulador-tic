@@ -26449,3 +26449,9 @@ Revisión de 11856–11860 sobre diseño adaptable, Xamarin.Forms, sanciones de 
 Revisión de 11861–11865 sobre continuidad, DFD, bases de datos orientadas a objetos, SDLC y SIA. La pregunta 11863 queda pendiente de una fuente técnica primaria. Véase el [registro 2312](cambios-lote-2312.json). Queda pendiente el cotejo con la academia.
 
 **11.860 con revisión registrada**, incluidas 151 pendientes, y **263 sin revisar**.
+
+## Lote 2313 — 5 de diciembre de 2026
+
+Revisión de 11866–11870 sobre APT, inclusión en UML, principios ágiles, memoria virtual y STP. Véase el [registro 2313](cambios-lote-2313.json). Queda pendiente el cotejo con la academia.
+
+**11.865 con revisión registrada**, incluidas 151 pendientes, y **258 sin revisar**.
