@@ -26305,3 +26305,9 @@ Revisión de 11736–11740 sobre comunicación digital de la AGE, Hisdesat, subr
 Revisión de 11741–11745 sobre acceso LAN, NFC, HDLC, latencia IMT-2020 y conmutación Ethernet. Véase el [registro 2288](cambios-lote-2288.json). Queda pendiente el cotejo con la academia.
 
 **11.740 con revisión registrada**, incluidas 150 pendientes, y **383 sin revisar**.
+
+## Lote 2289 — 5 de diciembre de 2026
+
+Revisión de 11746–11750 sobre virtualización, Eiffel, Git, diseño modular y medida de tamaño en COCOMO II. Véase el [registro 2289](cambios-lote-2289.json). Queda pendiente el cotejo con la academia.
+
+**11.745 con revisión registrada**, incluidas 150 pendientes, y **378 sin revisar**.
