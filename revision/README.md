@@ -26341,3 +26341,9 @@ Revisión de 11766–11770 sobre RACI, principios de ITIL 4, descomposición de 
 Revisión de 11771–11775 sobre la Carta de la UE, fuentes jurídicas, transferencias internacionales de datos, selección de vendedores y Bootstrap. Véase el [registro 2294](cambios-lote-2294.json). Queda pendiente el cotejo con la academia.
 
 **11.770 con revisión registrada**, incluidas 150 pendientes, y **353 sin revisar**.
+
+## Lote 2295 — 5 de diciembre de 2026
+
+Revisión de 11776–11780 sobre SIMD, DRAM, BPM, licitud contractual del tratamiento y Eiffel. Véase el [registro 2295](cambios-lote-2295.json). Queda pendiente el cotejo con la academia.
+
+**11.775 con revisión registrada**, incluidas 150 pendientes, y **348 sin revisar**.
