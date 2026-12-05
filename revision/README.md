@@ -26155,3 +26155,9 @@ Revisión de 11611–11615 sobre refrendo del nombramiento del CGPJ, Tribunal de
 Revisión de 11616–11620 sobre gobernanza TIC, criterio de Hurwicz, pago telemático, modelos de nube y software ofimático. Véase el [registro 2263](cambios-lote-2263.json). Queda pendiente el cotejo con la academia.
 
 **11.615 con revisión registrada**, incluidas 150 pendientes, y **508 sin revisar**.
+
+## Lote 2264 — 5 de diciembre de 2026
+
+Revisión de 11621–11625 sobre selección del ciclo de vida, grado de relaciones, herencia, formación de usuarios en MÉTRICA v3 y publicación de blogs. Véase el [registro 2264](cambios-lote-2264.json). Queda pendiente el cotejo con la academia.
+
+**11.620 con revisión registrada**, incluidas 150 pendientes, y **503 sin revisar**.
