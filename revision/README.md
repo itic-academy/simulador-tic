@@ -26335,3 +26335,9 @@ Revisión de 11761–11765 sobre SLIM, calidad total, entidades débiles, Haskel
 Revisión de 11766–11770 sobre RACI, principios de ITIL 4, descomposición de procesos, estimación de Putnam y agrupaciones municipales. Véase el [registro 2293](cambios-lote-2293.json). Queda pendiente el cotejo con la academia.
 
 **11.765 con revisión registrada**, incluidas 150 pendientes, y **358 sin revisar**.
+
+## Lote 2294 — 5 de diciembre de 2026
+
+Revisión de 11771–11775 sobre la Carta de la UE, fuentes jurídicas, transferencias internacionales de datos, selección de vendedores y Bootstrap. Véase el [registro 2294](cambios-lote-2294.json). Queda pendiente el cotejo con la academia.
+
+**11.770 con revisión registrada**, incluidas 150 pendientes, y **353 sin revisar**.
