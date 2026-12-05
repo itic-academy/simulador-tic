@@ -26389,3 +26389,9 @@ Revisión de 11806–11810 sobre pruebas de caja negra, Azure, lucro cesante en 
 Revisión de 11811–11815 sobre XAdES-T, tratamiento del riesgo, terminología de MAGERIT e integridad de datos. Véase el [registro 2302](cambios-lote-2302.json). Queda pendiente el cotejo con la academia.
 
 **11.810 con revisión registrada**, incluidas 150 pendientes, y **313 sin revisar**.
+
+## Lote 2303 — 5 de diciembre de 2026
+
+Revisión de 11816–11820 sobre riesgo residual, COSO ERM, RTO, planificación en MAGERIT y RPO. Véase el [registro 2303](cambios-lote-2303.json). Queda pendiente el cotejo con la academia.
+
+**11.815 con revisión registrada**, incluidas 150 pendientes, y **308 sin revisar**.
