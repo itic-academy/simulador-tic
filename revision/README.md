@@ -26437,3 +26437,9 @@ Revisión de 11846–11850 sobre movimiento lateral, transposición de NIS 1, Es
 Revisión de 11851–11855 sobre Xcode, WebView, ABI de Android, paquetes iOS y administración de dispositivos móviles. Véase el [registro 2310](cambios-lote-2310.json). Queda pendiente el cotejo con la academia.
 
 **11.850 con revisión registrada**, incluidas 150 pendientes, y **273 sin revisar**.
+
+## Lote 2311 — 5 de diciembre de 2026
+
+Revisión de 11856–11860 sobre diseño adaptable, Xamarin.Forms, sanciones de la LSSI, cartas de servicios y presencia equilibrada en consejos de administración. Véase el [registro 2311](cambios-lote-2311.json). Queda pendiente el cotejo con la academia.
+
+**11.855 con revisión registrada**, incluidas 150 pendientes, y **268 sin revisar**.
