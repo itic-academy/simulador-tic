@@ -26461,3 +26461,9 @@ Revisión de 11866–11870 sobre APT, inclusión en UML, principios ágiles, mem
 Revisión de 11871–11875 sobre CTT, correo no solicitado, SIANE, gestión de recursos y MÉTRICA v3. Véase el [registro 2314](cambios-lote-2314.json). Queda pendiente el cotejo con la academia.
 
 **11.870 con revisión registrada**, incluidas 151 pendientes, y **253 sin revisar**.
+
+## Lote 2315 — 5 de diciembre de 2026
+
+Revisión de 11876–11880 sobre multiplexación OSI, prototipado, Massive MIMO, sedes electrónicas e interfaces de MÉTRICA v3. Véase el [registro 2315](cambios-lote-2315.json). Queda pendiente el cotejo con la academia.
+
+**11.875 con revisión registrada**, incluidas 151 pendientes, y **248 sin revisar**.
