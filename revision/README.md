@@ -26251,3 +26251,9 @@ Revisión de 11691–11695 sobre lsof, inmutabilidad, tablas MAC, autorización 
 Revisión de 11696–11700 sobre auditoría del ENS, CMIS, IEEE 802.16e, convocatoria del Congreso y sostenibilidad turística. Véase el [registro 2279](cambios-lote-2279.json). Queda pendiente el cotejo con la academia.
 
 **11.695 con revisión registrada**, incluidas 150 pendientes, y **428 sin revisar**.
+
+## Lote 2280 — 5 de diciembre de 2026
+
+Revisión de 11701–11705 sobre población activa, principios de contratación, RPO, ley de Fitts y cartografía oficial. Véase el [registro 2280](cambios-lote-2280.json). Queda pendiente el cotejo con la academia.
+
+**11.700 con revisión registrada**, incluidas 150 pendientes, y **423 sin revisar**.
