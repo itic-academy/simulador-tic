@@ -26227,3 +26227,9 @@ Revisión de 11671–11675 sobre auditoría del ENS, control de requisitos, cont
 Revisión de 11676–11680 sobre continuidad, sesiones JRP, tasa interna de retorno, doble factor en el ENS y coordinación ministerial. Véase el [registro 2275](cambios-lote-2275.json). Queda pendiente el cotejo con la academia.
 
 **11.675 con revisión registrada**, incluidas 150 pendientes, y **448 sin revisar**.
+
+## Lote 2276 — 5 de diciembre de 2026
+
+Revisión de 11681–11685 sobre VoiceXML, planes departamentales, EPA de 2020, umbrales de contratación y nombres distinguidos LDAP. Véase el [registro 2276](cambios-lote-2276.json). Queda pendiente el cotejo con la academia.
+
+**11.680 con revisión registrada**, incluidas 150 pendientes, y **443 sin revisar**.
