@@ -26563,3 +26563,9 @@ Revisión de 11951–11955 sobre servicios digitales comunes, firma avanzada, fu
 Revisión de 11956–11960 sobre partes interesadas, PROMETHEE, contingencia en el ENS, representación española en ISO y Apache Axis. Véase el [registro 2331](cambios-lote-2331.json). Queda pendiente el cotejo con la academia.
 
 **11.955 con revisión registrada**, incluidas 151 pendientes, y **168 sin revisar**.
+
+## Lote 2332 — 5 de diciembre de 2026
+
+Revisión de 11961–11965 sobre control de trabajos POSIX, SQL, proyecciones cartográficas, HTTP POST y revocación de certificados. Véase el [registro 2332](cambios-lote-2332.json). Queda pendiente el cotejo con la academia.
+
+**11.960 con revisión registrada**, incluidas 151 pendientes, y **163 sin revisar**.

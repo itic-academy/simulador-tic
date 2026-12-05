@@ -580363,71 +580363,184 @@
       "id": 11961,
       "bloque": 0,
       "tema": 0,
-      "texto": "¿Qué comando de Unix no tiene que ver con el control de trabajos de ejecución?",
+      "texto": "¿Qué utilidad de control de trabajos de POSIX reanuda un trabajo suspendido en primer plano?",
       "opciones": [
         "jobs",
+        "bg",
         "fg",
-        "pg",
-        "bg"
+        "wait"
       ],
       "respuesta_correcta": 2,
-      "comentarios": ""
+      "comentarios": "fg coloca el trabajo seleccionado en primer plano y lo reanuda si estaba suspendido. bg permite reanudarlo en segundo plano.",
+      "clasificacion": {
+        "A1": [
+          "A1-60"
+        ],
+        "A2": [
+          "A2-II-2"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-05",
+        "fuentes": [
+          {
+            "url": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/fg.html",
+            "referencia": "The Open Group, POSIX.1-2024, fg"
+          }
+        ],
+        "observaciones": "fg coloca el trabajo seleccionado en primer plano y lo reanuda si estaba suspendido. bg permite reanudarlo en segundo plano."
+      }
     },
     {
       "id": 11962,
       "bloque": 0,
       "tema": 0,
-      "texto": "Cuál de las siguientes órdenes, define el Lenguaje de Manipulación de Datos (DML) de un SGBD:",
+      "texto": "¿Qué sentencia SQL de manipulación de datos añade filas a una tabla existente?",
       "opciones": [
         "Create table",
         "Revoke",
         "Insert",
-        "Todas las anteriores"
+        "COMMIT"
       ],
       "respuesta_correcta": 2,
-      "comentarios": ""
+      "comentarios": "INSERT incorpora nuevas filas. CREATE TABLE define una tabla, REVOKE retira privilegios y COMMIT confirma la transacción.",
+      "clasificacion": {
+        "A1": [
+          "A1-64"
+        ],
+        "A2": [
+          "A2-II-5"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-05",
+        "fuentes": [
+          {
+            "url": "https://docs.oracle.com/en/database/oracle/oracle-database/26/tdddg/data-manipulation-language-dml-statements.html",
+            "referencia": "Oracle Database, sentencias DML"
+          }
+        ],
+        "observaciones": "INSERT incorpora nuevas filas. CREATE TABLE define una tabla, REVOKE retira privilegios y COMMIT confirma la transacción."
+      }
     },
     {
       "id": 11963,
       "bloque": 0,
       "tema": 0,
-      "texto": "Las proyecciones (Georreferenciación Directa):",
+      "texto": "¿Qué proyección cartográfica de Lambert pertenece a la familia de las proyecciones cónicas y conserva localmente los ángulos?",
       "opciones": [
-        "Son proyecciones cilíndricas: Proyección de Mercator, Proyección de Peter, Proyección ortográfica y la Proyección conforme de Lambert.",
-        "Son proyecciones azimutales: proyección azimutal, proyección azimutal de Lambert, proyección gnomónica y proyección azimutal múltiple.",
-        "Son proyecciones cónicas: proyección cónica simple, proyección conforme de Lambert y proyección cónica múltiple.",
-        "Son proyecciones estereográficas: proyección estereográfica, proyección ortográfica, proyecciones modificadas y proyección conforme gnomónica."
+        "Mercator.",
+        "Ortográfica.",
+        "Cónica conforme de Lambert.",
+        "Estereográfica."
       ],
       "respuesta_correcta": 2,
-      "comentarios": ""
+      "comentarios": "La proyección cónica conforme de Lambert conserva localmente los ángulos. La conformidad no implica que se conserven las superficies.",
+      "clasificacion": {
+        "A1": [
+          "A1-74"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-05",
+        "fuentes": [
+          {
+            "url": "https://pubs.usgs.gov/publication/pp1395",
+            "referencia": "John P. Snyder, USGS, Map Projections: A Working Manual"
+          }
+        ],
+        "observaciones": "La proyección cónica conforme de Lambert conserva localmente los ángulos. La conformidad no implica que se conserven las superficies."
+      }
     },
     {
       "id": 11964,
       "bloque": 0,
       "tema": 0,
-      "texto": "Indicar cuál de las siguientes afirmaciones es la correcta para el método POST del protocolo http:",
+      "texto": "¿Qué solicita el método POST según la semántica de HTTP?",
       "opciones": [
-        "Se utiliza para enviar una entidad a un recurso en específico, causando a menudo un cambio en el estado o efectos secundarios en el servidor",
+        "Que el recurso de destino procese el contenido de la petición según su propia semántica.",
         "Reemplaza todas las representaciones actuales del recurso de destino con la carga útil de la petición",
         "Solicita una representación de un recurso específico",
         "Establece un túnel hacia el servidor identificado por el recurso"
       ],
       "respuesta_correcta": 0,
-      "comentarios": ""
+      "comentarios": "POST permite entregar contenido al recurso para su procesamiento, por ejemplo enviar un formulario. La sustitución del estado del recurso corresponde a la semántica de PUT.",
+      "clasificacion": {
+        "A1": [
+          "A1-65"
+        ],
+        "A2": [
+          "A2-III-12"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-05",
+        "fuentes": [
+          {
+            "url": "https://www.rfc-editor.org/rfc/rfc9110.html#section-9.3.3",
+            "referencia": "RFC 9110, sección 9.3.3, POST"
+          }
+        ],
+        "observaciones": "POST permite entregar contenido al recurso para su procesamiento, por ejemplo enviar un formulario. La sustitución del estado del recurso corresponde a la semántica de PUT."
+      }
     },
     {
       "id": 11965,
       "bloque": 0,
       "tema": 0,
-      "texto": "Indique cuál de las siguientes funciones relativas a una PKI es INCORRECTA:",
+      "texto": "En una infraestructura de clave pública X.509, ¿qué objeto puede revocar una autoridad de certificación antes de que expire, por ejemplo si se compromete la clave privada asociada?",
       "opciones": [
-        "Garantiza mediante el uso de certificados digitales el no repudio, integridad, autenticación y la publicación de los datos transmitidos.",
-        "Los componentes de una PKI para la administración de los certificados son: software, hardware, personas, políticas, procedimientos.",
-        "Entre las funciones de una PKI se encuentra la revocación de claves.",
-        "Entre las funciones de una PKI se encuentran la generación, recuperación y renovación de claves."
+        "El certificado digital.",
+        "El algoritmo de cifrado.",
+        "La función hash del sistema.",
+        "El documento firmado."
       ],
       "respuesta_correcta": 0,
-      "comentarios": ""
+      "comentarios": "La revocación afecta al certificado que vincula la identidad del sujeto con su clave pública. Una lista de revocación puede informar a los verificadores de que ese certificado ha dejado de ser válido.",
+      "clasificacion": {
+        "A1": [
+          "A1-80"
+        ],
+        "A2": [
+          "A2-I-6"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-05",
+        "fuentes": [
+          {
+            "url": "https://www.rfc-editor.org/info/rfc5280/",
+            "referencia": "RFC 5280, certificados y listas de revocación X.509"
+          }
+        ],
+        "observaciones": "La revocación afecta al certificado que vincula la identidad del sujeto con su clave pública. Una lista de revocación puede informar a los verificadores de que ese certificado ha dejado de ser válido."
+      }
     },
     {
       "id": 11966,
