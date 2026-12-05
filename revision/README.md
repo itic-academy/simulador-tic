@@ -26383,3 +26383,9 @@ Revisión de 11801–11805 sobre certificados X.509, diagramas de estructura, EJ
 Revisión de 11806–11810 sobre pruebas de caja negra, Azure, lucro cesante en MAGERIT, objetos Java e Hibernate ORM. Véase el [registro 2301](cambios-lote-2301.json). Queda pendiente el cotejo con la academia.
 
 **11.805 con revisión registrada**, incluidas 150 pendientes, y **318 sin revisar**.
+
+## Lote 2302 — 5 de diciembre de 2026
+
+Revisión de 11811–11815 sobre XAdES-T, tratamiento del riesgo, terminología de MAGERIT e integridad de datos. Véase el [registro 2302](cambios-lote-2302.json). Queda pendiente el cotejo con la academia.
+
+**11.810 con revisión registrada**, incluidas 150 pendientes, y **313 sin revisar**.

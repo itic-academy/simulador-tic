@@ -574887,35 +574887,81 @@
       "id": 11811,
       "bloque": 0,
       "tema": 0,
-      "texto": "Indique la afirmación correcta respecto a XAdES-T:",
+      "texto": "En la especificación histórica ETSI TS 101 903 v1.2.1, ¿qué añade XAdES-T a la firma básica?",
       "opciones": [
-        "Contiene la forma básica de firma que cumple los requisitos legales de la Directiva para firma electrónica avanzada, información sobre la política de firma (opcional) y añade un campo de sellado de tiempo para proteger contra el repudio.",
+        "Un sello de tiempo sobre el valor de la firma.",
         "Es la forma básica de firma a la que se la ha añadido información sobre la política de firma.",
         "Añade a la forma básica de firma la posibilidad de timestamping periódico de documentos archivados para prevenir que puedan ser comprometidos debido a la debilidad de la firma durante un periodo largo de almacenamiento.",
         "Añade sellos de tiempo a las referencias introducidas por XAdES-C para evitar que pueda verse comprometida en el futuro una cadena de certificados."
       ],
       "respuesta_correcta": 0,
-      "comentarios": ""
+      "comentarios": "XAdES-T incorpora SignatureTimeStamp, que aporta evidencia temporal de la existencia del valor de firma. Las referencias selladas y los sellos de archivo pertenecen a formas posteriores.",
+      "clasificacion": {
+        "A1": [
+          "A1-80"
+        ],
+        "A2": [
+          "A2-I-6"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-05",
+        "fuentes": [
+          {
+            "url": "https://www.etsi.org/deliver/etsi_ts/101900_101999/101903/01.02.01_60/ts_101903v010201p.pdf#page=16",
+            "referencia": "ETSI TS 101 903 v1.2.1, XAdES-T"
+          }
+        ],
+        "observaciones": "XAdES-T incorpora SignatureTimeStamp, que aporta evidencia temporal de la existencia del valor de firma. Las referencias selladas y los sellos de archivo pertenecen a formas posteriores."
+      }
     },
     {
       "id": 11812,
       "bloque": 0,
       "tema": 0,
-      "texto": "Para determinar el nivel aceptable de seguridad hay que llegar a un equilibrio entre:",
+      "texto": "Según MAGERIT v3, ¿qué comparación ayuda a decidir si compensa aplicar una salvaguarda?",
       "opciones": [
         "El coste de los daños versus el coste de sus consecuencias",
         "El coste de las medidas de seguridad versus el presupuesto disponible",
-        "Los costes y la probabilidad de los daños versus el coste de las medidas y seguridad para evitarlos",
+        "El coste de la salvaguarda frente a la reducción esperada del riesgo.",
         "El coste de los daños versus los daños que somos capaces de aceptar"
       ],
       "respuesta_correcta": 2,
-      "comentarios": ""
+      "comentarios": "Se valora el coste de implantar y operar la salvaguarda frente a la reducción de riesgo que proporciona. El riesgo restante se evalúa con los criterios de aceptación aplicables.",
+      "clasificacion": {
+        "A1": [
+          "A1-47"
+        ],
+        "A2": [
+          "A2-IV-12"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-05",
+        "fuentes": [
+          {
+            "url": "https://www.hacienda.gob.es/sgt/catalogo_sefp/046_magerit_v3_libro1_metodo.pdf#page=51",
+            "referencia": "MAGERIT v3, libro I, tratamiento del riesgo"
+          }
+        ],
+        "observaciones": "Se valora el coste de implantar y operar la salvaguarda frente a la reducción de riesgo que proporciona. El riesgo restante se evalúa con los criterios de aceptación aplicables."
+      }
     },
     {
       "id": 11813,
       "bloque": 0,
       "tema": 0,
-      "texto": "En que norma de carácter internacional basa su terminología Magerit V3",
+      "texto": "¿En qué norma internacional basa su terminología MAGERIT v3?",
       "opciones": [
         "ISO 14971",
         "ISO 31000",
@@ -574923,27 +574969,73 @@
         "ISO 90003"
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "La introducción del libro I identifica ISO 31000 como base terminológica para la gestión del riesgo.",
+      "clasificacion": {
+        "A1": [
+          "A1-47"
+        ],
+        "A2": [
+          "A2-IV-12"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-05",
+        "fuentes": [
+          {
+            "url": "https://www.hacienda.gob.es/sgt/catalogo_sefp/046_magerit_v3_libro1_metodo.pdf#page=7",
+            "referencia": "MAGERIT v3, libro I, introducción"
+          }
+        ],
+        "observaciones": "La introducción del libro I identifica ISO 31000 como base terminológica para la gestión del riesgo."
+      }
     },
     {
       "id": 11814,
       "bloque": 0,
       "tema": 0,
-      "texto": "¿Cuál de las siguientes amenazas de seguridad de Internet podría comprometer la integridad?",
+      "texto": "¿Cuál de estos incidentes afecta directamente a la integridad de los datos?",
       "opciones": [
         "Robo de los datos desde el cliente",
         "Exposición de la información de configuración de red",
-        "Un troyano en el navegador",
+        "La modificación no autorizada de los datos almacenados.",
         "Escuchas ilegales en la red"
       ],
       "respuesta_correcta": 2,
-      "comentarios": ""
+      "comentarios": "Una modificación no autorizada altera los datos y vulnera su integridad. La copia, exposición o escucha sin modificación compromete directamente la confidencialidad.",
+      "clasificacion": {
+        "A1": [
+          "A1-47"
+        ],
+        "A2": [
+          "A2-IV-12"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-05",
+        "fuentes": [
+          {
+            "url": "https://csrc.nist.gov/glossary/term/data_integrity",
+            "referencia": "NIST CSRC Glossary, Data integrity"
+          }
+        ],
+        "observaciones": "Una modificación no autorizada altera los datos y vulnera su integridad. La copia, exposición o escucha sin modificación compromete directamente la confidencialidad."
+      }
     },
     {
       "id": 11815,
       "bloque": 0,
       "tema": 0,
-      "texto": "Según la metodología MAGERIT versión 3.0, la dimensión de seguridad relativa al mantenimiento de las características de completitud y corrección de los datos es:",
+      "texto": "¿Qué propiedad de seguridad exige mantener la exactitud y completitud de los datos?",
       "opciones": [
         "Trazabilidad",
         "Autenticidad",
@@ -574951,7 +575043,30 @@
         "Disponibilidad"
       ],
       "respuesta_correcta": 2,
-      "comentarios": ""
+      "comentarios": "La integridad se refiere a conservar los datos completos y correctos y protegerlos frente a modificaciones o destrucción no autorizadas.",
+      "clasificacion": {
+        "A1": [
+          "A1-47"
+        ],
+        "A2": [
+          "A2-IV-12"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-05",
+        "fuentes": [
+          {
+            "url": "https://csrc.nist.gov/glossary/term/data_integrity",
+            "referencia": "NIST CSRC Glossary, Data integrity"
+          }
+        ],
+        "observaciones": "La integridad se refiere a conservar los datos completos y correctos y protegerlos frente a modificaciones o destrucción no autorizadas."
+      }
     },
     {
       "id": 11816,
