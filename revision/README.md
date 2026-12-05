@@ -26287,3 +26287,9 @@ Revisión de 11721–11725 sobre SPARQL, tiempo de vuelo, MIB, Bluetooth LE y au
 Revisión de 11726–11730 sobre SNMPv3, computación grid, extranets, estrategia de ciberseguridad de 2019 y capa de presentación OSI. Véase el [registro 2285](cambios-lote-2285.json). Queda pendiente el cotejo con la academia.
 
 **11.725 con revisión registrada**, incluidas 150 pendientes, y **398 sin revisar**.
+
+## Lote 2286 — 5 de diciembre de 2026
+
+Revisión de 11731–11735 sobre HSDPA, arquitectura SNMP, DNSSEC, especificaciones OCI y esteganografía. Véase el [registro 2286](cambios-lote-2286.json). Queda pendiente el cotejo con la academia.
+
+**11.730 con revisión registrada**, incluidas 150 pendientes, y **393 sin revisar**.
