@@ -26149,3 +26149,9 @@ Revisión de 11606–11610 sobre Kanban, accesibilidad del sector público, Drup
 Revisión de 11611–11615 sobre refrendo del nombramiento del CGPJ, Tribunal de Cuentas europeo, recurso especial de contratación, política industrial europea y bloqueo geográfico. Véase el [registro 2262](cambios-lote-2262.json). Queda pendiente el cotejo con la academia.
 
 **11.610 con revisión registrada**, incluidas 150 pendientes, y **513 sin revisar**.
+
+## Lote 2263 — 5 de diciembre de 2026
+
+Revisión de 11616–11620 sobre gobernanza TIC, criterio de Hurwicz, pago telemático, modelos de nube y software ofimático. Véase el [registro 2263](cambios-lote-2263.json). Queda pendiente el cotejo con la academia.
+
+**11.615 con revisión registrada**, incluidas 150 pendientes, y **508 sin revisar**.
