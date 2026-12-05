@@ -26419,3 +26419,9 @@ Revisión de 11831–11835 sobre planes de contingencia, recuperación, impacto 
 Revisión de 11836–11840 sobre alcance, elementos y modelo cuantitativo de MAGERIT y política de seguridad del ENS. Véase el [registro 2307](cambios-lote-2307.json). Queda pendiente el cotejo con la academia.
 
 **11.835 con revisión registrada**, incluidas 150 pendientes, y **288 sin revisar**.
+
+## Lote 2308 — 5 de diciembre de 2026
+
+Revisión de 11841–11845 sobre activos, dependencias, la estrategia de 2019, ATENEA y CSIRT. Véase el [registro 2308](cambios-lote-2308.json). Queda pendiente el cotejo con la academia.
+
+**11.840 con revisión registrada**, incluidas 150 pendientes, y **283 sin revisar**.
