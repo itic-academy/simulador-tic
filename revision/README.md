@@ -26293,3 +26293,9 @@ Revisión de 11726–11730 sobre SNMPv3, computación grid, extranets, estrategi
 Revisión de 11731–11735 sobre HSDPA, arquitectura SNMP, DNSSEC, especificaciones OCI y esteganografía. Véase el [registro 2286](cambios-lote-2286.json). Queda pendiente el cotejo con la academia.
 
 **11.730 con revisión registrada**, incluidas 150 pendientes, y **393 sin revisar**.
+
+## Lote 2287 — 5 de diciembre de 2026
+
+Revisión de 11736–11740 sobre comunicación digital de la AGE, Hisdesat, subredes IPv4, bandas de satélite y latencia VSAT. Véase el [registro 2287](cambios-lote-2287.json). Queda pendiente el cotejo con la academia.
+
+**11.735 con revisión registrada**, incluidas 150 pendientes, y **388 sin revisar**.
