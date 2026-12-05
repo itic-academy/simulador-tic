@@ -26359,3 +26359,9 @@ Revisión de 11781–11785 sobre Maven, IEEE 802.2, SNMPv3, escritorios virtuale
 Revisión de 11786–11790 sobre expediente electrónico, Common Criteria, DTD, extensibilidad de XML y DES. Véase el [registro 2297](cambios-lote-2297.json). Queda pendiente el cotejo con la academia.
 
 **11.785 con revisión registrada**, incluidas 150 pendientes, y **338 sin revisar**.
+
+## Lote 2298 — 5 de diciembre de 2026
+
+Revisión de 11791–11795 sobre OMT, SW-CMM, métricas RIPv2, HTML y radio troncal. Véase el [registro 2298](cambios-lote-2298.json). Queda pendiente el cotejo con la academia.
+
+**11.790 con revisión registrada**, incluidas 150 pendientes, y **333 sin revisar**.
