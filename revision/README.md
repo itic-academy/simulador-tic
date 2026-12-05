@@ -26197,3 +26197,9 @@ Revisión de 11646–11650 sobre áreas OSPF, LDAP, POP3 con TLS implícito, Gop
 Revisión de 11651–11655 sobre H.323, ARP, infraestructuras críticas, registro de operadores y limitación de intentos de autenticación. Véase el [registro 2270](cambios-lote-2270.json). Queda pendiente el cotejo con la academia.
 
 **11.650 con revisión registrada**, incluidas 150 pendientes, y **473 sin revisar**.
+
+## Lote 2271 — 5 de diciembre de 2026
+
+Revisión de 11656–11660 sobre AH de IPsec, IEEE 802.20, controles compensatorios, recurso especial y el Sistema de Interconexión de Registros. Véase el [registro 2271](cambios-lote-2271.json). Queda pendiente el cotejo con la academia.
+
+**11.655 con revisión registrada**, incluidas 150 pendientes, y **468 sin revisar**.
