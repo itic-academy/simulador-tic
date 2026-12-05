@@ -26323,3 +26323,9 @@ Revisión de 11751–11755 sobre requisitos, prototipos, COCOMO II, aseguramient
 Revisión de 11756–11760 sobre UML, casos de uso, viabilidad, transiciones de estado y Glade. Véase el [registro 2291](cambios-lote-2291.json). Queda pendiente el cotejo con la academia.
 
 **11.755 con revisión registrada**, incluidas 150 pendientes, y **368 sin revisar**.
+
+## Lote 2292 — 5 de diciembre de 2026
+
+Revisión de 11761–11765 sobre SLIM, calidad total, entidades débiles, Haskell y RAD. Véase el [registro 2292](cambios-lote-2292.json). Queda pendiente el cotejo con la academia.
+
+**11.760 con revisión registrada**, incluidas 150 pendientes, y **363 sin revisar**.
