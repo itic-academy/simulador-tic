@@ -26215,3 +26215,9 @@ Revisión de 11661–11665 sobre normalización multicriterio, WSC, ISO/IEC 2700
 Revisión de 11666–11670 sobre transformación digital ministerial, riesgo residual, organización funcional, análisis de impacto y normalización española. Véase el [registro 2273](cambios-lote-2273.json). Queda pendiente el cotejo con la academia.
 
 **11.665 con revisión registrada**, incluidas 150 pendientes, y **458 sin revisar**.
+
+## Lote 2274 — 5 de diciembre de 2026
+
+Revisión de 11671–11675 sobre auditoría del ENS, control de requisitos, contratación centralizada en 2022, OSI y ciclo de vida predictivo. Véase el [registro 2274](cambios-lote-2274.json). Queda pendiente el cotejo con la academia.
+
+**11.670 con revisión registrada**, incluidas 150 pendientes, y **453 sin revisar**.
