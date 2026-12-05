@@ -26125,3 +26125,9 @@ Revisión de 11586–11590 sobre validación de requisitos, mejora continua, int
 Revisión de 11591–11595 sobre el origen de IPv4, direccionamiento privado, DOCSIS 3.1, la ampliación europea de 1995 y la protección de infraestructuras críticas. Véase el [registro 2258](cambios-lote-2258.json). Queda pendiente el cotejo con la academia.
 
 **11.590 con revisión registrada**, incluidas 150 pendientes, y **533 sin revisar**.
+
+## Lote 2259 — 5 de diciembre de 2026
+
+Revisión de 11596–11600 sobre puntos de decisión del ciclo de vida, particiones de prueba, WSDL con JAX-RPC, recuperación y DSSS. Véase el [registro 2259](cambios-lote-2259.json). Queda pendiente el cotejo con la academia.
+
+**11.595 con revisión registrada**, incluidas 150 pendientes, y **528 sin revisar**.
