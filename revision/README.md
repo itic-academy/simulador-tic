@@ -26131,3 +26131,9 @@ Revisión de 11591–11595 sobre el origen de IPv4, direccionamiento privado, DO
 Revisión de 11596–11600 sobre puntos de decisión del ciclo de vida, particiones de prueba, WSDL con JAX-RPC, recuperación y DSSS. Véase el [registro 2259](cambios-lote-2259.json). Queda pendiente el cotejo con la academia.
 
 **11.595 con revisión registrada**, incluidas 150 pendientes, y **528 sin revisar**.
+
+## Lote 2260 — 5 de diciembre de 2026
+
+Revisión de 11601–11605 sobre entidades fuertes, gestión SNMP, el objetivo 5G de España Digital 2026, IEEE 802.11b y Node.js. Véase el [registro 2260](cambios-lote-2260.json). Queda pendiente el cotejo con la academia.
+
+**11.600 con revisión registrada**, incluidas 150 pendientes, y **523 sin revisar**.
