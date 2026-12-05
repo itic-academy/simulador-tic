@@ -26485,3 +26485,9 @@ Revisión de 11886–11890 sobre representación del CGPJ, diseño en MÉTRICA v
 Revisión de 11891–11895 sobre Mark II, vigencia de los certificados del DNI, Fetch, autorizaciones y usuarios expertos en MÉTRICA v3. Véase el [registro 2318](cambios-lote-2318.json). Queda pendiente el cotejo con la academia.
 
 **11.890 con revisión registrada**, incluidas 151 pendientes, y **233 sin revisar**.
+
+## Lote 2319 — 5 de diciembre de 2026
+
+Revisión de 11896–11900 sobre ARP, instituciones de la UE, cifrado de clave pública, fortaleza criptográfica y MIB-II. Véase el [registro 2319](cambios-lote-2319.json). Queda pendiente el cotejo con la academia.
+
+**11.895 con revisión registrada**, incluidas 151 pendientes, y **228 sin revisar**.
