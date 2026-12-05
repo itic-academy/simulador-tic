@@ -26143,3 +26143,9 @@ Revisión de 11601–11605 sobre entidades fuertes, gestión SNMP, el objetivo 5
 Revisión de 11606–11610 sobre Kanban, accesibilidad del sector público, Drupal, decisión multicriterio y propiedades ACID. Véase el [registro 2261](cambios-lote-2261.json). Queda pendiente el cotejo con la academia.
 
 **11.605 con revisión registrada**, incluidas 150 pendientes, y **518 sin revisar**.
+
+## Lote 2262 — 5 de diciembre de 2026
+
+Revisión de 11611–11615 sobre refrendo del nombramiento del CGPJ, Tribunal de Cuentas europeo, recurso especial de contratación, política industrial europea y bloqueo geográfico. Véase el [registro 2262](cambios-lote-2262.json). Queda pendiente el cotejo con la academia.
+
+**11.610 con revisión registrada**, incluidas 150 pendientes, y **513 sin revisar**.
