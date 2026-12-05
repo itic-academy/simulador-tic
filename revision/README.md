@@ -26455,3 +26455,9 @@ Revisión de 11861–11865 sobre continuidad, DFD, bases de datos orientadas a o
 Revisión de 11866–11870 sobre APT, inclusión en UML, principios ágiles, memoria virtual y STP. Véase el [registro 2313](cambios-lote-2313.json). Queda pendiente el cotejo con la academia.
 
 **11.865 con revisión registrada**, incluidas 151 pendientes, y **258 sin revisar**.
+
+## Lote 2314 — 5 de diciembre de 2026
+
+Revisión de 11871–11875 sobre CTT, correo no solicitado, SIANE, gestión de recursos y MÉTRICA v3. Véase el [registro 2314](cambios-lote-2314.json). Queda pendiente el cotejo con la academia.
+
+**11.870 con revisión registrada**, incluidas 151 pendientes, y **253 sin revisar**.
