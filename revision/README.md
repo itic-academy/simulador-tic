@@ -26167,3 +26167,9 @@ Revisión de 11621–11625 sobre selección del ciclo de vida, grado de relacion
 Revisión de 11626–11630 sobre encaminamiento IPv4, disponibilidad y organización de la Administración General del Estado. Véase el [registro 2265](cambios-lote-2265.json). Queda pendiente el cotejo con la academia.
 
 **11.625 con revisión registrada**, incluidas 150 pendientes, y **498 sin revisar**.
+
+## Lote 2266 — 5 de diciembre de 2026
+
+Revisión de 11631–11635 sobre delegaciones y subdelegaciones del Gobierno, dirección insular y entidades públicas empresariales. Véase el [registro 2266](cambios-lote-2266.json). Queda pendiente el cotejo con la academia.
+
+**11.630 con revisión registrada**, incluidas 150 pendientes, y **493 sin revisar**.
