@@ -26395,3 +26395,9 @@ Revisión de 11811–11815 sobre XAdES-T, tratamiento del riesgo, terminología 
 Revisión de 11816–11820 sobre riesgo residual, COSO ERM, RTO, planificación en MAGERIT y RPO. Véase el [registro 2303](cambios-lote-2303.json). Queda pendiente el cotejo con la academia.
 
 **11.815 con revisión registrada**, incluidas 150 pendientes, y **308 sin revisar**.
+
+## Lote 2304 — 5 de diciembre de 2026
+
+Revisión de 11821–11825 sobre política del ENS, MAGERIT, COBIT, ISO/IEC 27002 y disponibilidad. Véase el [registro 2304](cambios-lote-2304.json). Queda pendiente el cotejo con la academia.
+
+**11.820 con revisión registrada**, incluidas 150 pendientes, y **303 sin revisar**.
