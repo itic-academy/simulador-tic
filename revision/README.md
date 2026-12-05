@@ -26509,3 +26509,9 @@ Revisión de 11906–11910 sobre portabilidad Java, niveles ANSI/TIA-942, prueba
 Revisión de 11911–11915 sobre FTAM, AES, primacía del Derecho de la Unión, destinos turísticos inteligentes y protocolo frente al acoso laboral. Véase el [registro 2322](cambios-lote-2322.json). Queda pendiente el cotejo con la academia.
 
 **11.910 con revisión registrada**, incluidas 151 pendientes, y **213 sin revisar**.
+
+## Lote 2323 — 5 de diciembre de 2026
+
+Revisión de 11916–11920 sobre la guía CCN-STIC 804, conformidad con el ENS, software de base, Atom y Feature-Driven Development. Véase el [registro 2323](cambios-lote-2323.json). Queda pendiente el cotejo con la academia.
+
+**11.915 con revisión registrada**, incluidas 151 pendientes, y **208 sin revisar**.
