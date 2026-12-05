@@ -26191,3 +26191,9 @@ Revisión de 11641–11645 sobre PPP, FDDI, pilotos 5G, recuperación de transac
 Revisión de 11646–11650 sobre áreas OSPF, LDAP, POP3 con TLS implícito, Gopher y protocolos OSI. Véase el [registro 2269](cambios-lote-2269.json). Queda pendiente el cotejo con la academia.
 
 **11.645 con revisión registrada**, incluidas 150 pendientes, y **478 sin revisar**.
+
+## Lote 2270 — 5 de diciembre de 2026
+
+Revisión de 11651–11655 sobre H.323, ARP, infraestructuras críticas, registro de operadores y limitación de intentos de autenticación. Véase el [registro 2270](cambios-lote-2270.json). Queda pendiente el cotejo con la academia.
+
+**11.650 con revisión registrada**, incluidas 150 pendientes, y **473 sin revisar**.
