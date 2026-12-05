@@ -26209,3 +26209,9 @@ Revisión de 11656–11660 sobre AH de IPsec, IEEE 802.20, controles compensator
 Revisión de 11661–11665 sobre normalización multicriterio, WSC, ISO/IEC 27002, nivel de un puesto concreto y lecciones aprendidas tras incidentes. Véase el [registro 2272](cambios-lote-2272.json). Queda pendiente el cotejo con la academia.
 
 **11.660 con revisión registrada**, incluidas 150 pendientes, y **463 sin revisar**.
+
+## Lote 2273 — 5 de diciembre de 2026
+
+Revisión de 11666–11670 sobre transformación digital ministerial, riesgo residual, organización funcional, análisis de impacto y normalización española. Véase el [registro 2273](cambios-lote-2273.json). Queda pendiente el cotejo con la academia.
+
+**11.665 con revisión registrada**, incluidas 150 pendientes, y **458 sin revisar**.
