@@ -26281,3 +26281,9 @@ Revisión de 11716–11720 sobre WLAN, G.711, mensajería X.400, radiodifusión 
 Revisión de 11721–11725 sobre SPARQL, tiempo de vuelo, MIB, Bluetooth LE y autoridad de un CERT. Véase el [registro 2284](cambios-lote-2284.json). Queda pendiente el cotejo con la academia.
 
 **11.720 con revisión registrada**, incluidas 150 pendientes, y **403 sin revisar**.
+
+## Lote 2285 — 5 de diciembre de 2026
+
+Revisión de 11726–11730 sobre SNMPv3, computación grid, extranets, estrategia de ciberseguridad de 2019 y capa de presentación OSI. Véase el [registro 2285](cambios-lote-2285.json). Queda pendiente el cotejo con la academia.
+
+**11.725 con revisión registrada**, incluidas 150 pendientes, y **398 sin revisar**.
