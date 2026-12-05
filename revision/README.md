@@ -26533,3 +26533,9 @@ Revisión de 11926–11930 sobre subredes IPv4, iBGP, semidúplex, Ethernet de a
 Revisión de 11931–11935 sobre límites provinciales, principios administrativos, estilos de liderazgo, protocolo frente al acoso laboral y situaciones administrativas. Véase el [registro 2326](cambios-lote-2326.json). Queda pendiente el cotejo con la academia.
 
 **11.930 con revisión registrada**, incluidas 151 pendientes, y **193 sin revisar**.
+
+## Lote 2327 — 5 de diciembre de 2026
+
+Revisión de 11936–11940 sobre UDP, WCAG 2.1, CCN-STIC, Hyper-Threading y MOLAP. Véase el [registro 2327](cambios-lote-2327.json). Queda pendiente el cotejo con la academia.
+
+**11.935 con revisión registrada**, incluidas 151 pendientes, y **188 sin revisar**.
