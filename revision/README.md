@@ -26173,3 +26173,9 @@ Revisión de 11626–11630 sobre encaminamiento IPv4, disponibilidad y organizac
 Revisión de 11631–11635 sobre delegaciones y subdelegaciones del Gobierno, dirección insular y entidades públicas empresariales. Véase el [registro 2266](cambios-lote-2266.json). Queda pendiente el cotejo con la academia.
 
 **11.630 con revisión registrada**, incluidas 150 pendientes, y **493 sin revisar**.
+
+## Lote 2267 — 5 de diciembre de 2026
+
+Revisión de 11636–11640 sobre fragmentación IPv6, VPN L2TP/IPsec, WiMAX, GPRS y trabajo cooperativo. Véase el [registro 2267](cambios-lote-2267.json). Queda pendiente el cotejo con la academia.
+
+**11.635 con revisión registrada**, incluidas 150 pendientes, y **488 sin revisar**.

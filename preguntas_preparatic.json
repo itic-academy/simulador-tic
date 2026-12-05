@@ -568624,71 +568624,182 @@
       "id": 11636,
       "bloque": 0,
       "tema": 0,
-      "texto": "En una red que usa conmutación de paquetes:",
+      "texto": "Si un paquete IPv6 supera la MTU del camino y se recurre a la fragmentación IPv6, ¿quién genera los fragmentos?",
       "opciones": [
-        "La longitud de la unidades de datos (paquetes) que puedan presentarse a la red es ilimitada",
-        "Cuanto mayor sea la longitud de los paquetes, mayor será el tiempo de espera hasta su retransmisión, por lo que se procurará que tamaño de los paquetes sea el menor posible",
-        "Si un mensaje supera la máxima longitud permitida, se divide en unidades de datos más pequeñas",
-        "La ITU-T en su recomendación X.25 no propone ningún máximo para la longitud de los paquetes"
+        "Cualquier encaminador intermedio.",
+        "El nodo de destino.",
+        "El nodo de origen.",
+        "El conmutador del enlace de salida."
       ],
       "respuesta_correcta": 2,
-      "comentarios": ""
+      "comentarios": "En IPv6 solo el origen puede fragmentar. Si un encaminador no puede reenviar el paquete por su tamaño, lo descarta y envía un mensaje ICMPv6 Packet Too Big.",
+      "clasificacion": {
+        "A1": [
+          "A1-108"
+        ],
+        "A2": [
+          "A2-IV-4"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-05",
+        "fuentes": [
+          {
+            "url": "https://www.rfc-editor.org/rfc/rfc8200#section-5",
+            "referencia": "RFC 8200, §5"
+          }
+        ],
+        "observaciones": "En IPv6 solo el origen puede fragmentar. Si un encaminador no puede reenviar el paquete por su tamaño, lo descarta y envía un mensaje ICMPv6 Packet Too Big."
+      }
     },
     {
       "id": 11637,
       "bloque": 0,
       "tema": 0,
-      "texto": "¿Qué propiedades ofrecen las conexiones VPN que usan protocolos como PPTP, L2TP/IPsec y SSTP?",
+      "texto": "En una VPN L2TP/IPsec que usa ESP con cifrado, ¿qué componente aporta confidencialidad al tráfico del túnel?",
       "opciones": [
-        "Encapsulación y autenticación.",
-        "Encapsulación y cifrado de datos.",
-        "Autenticación y cifrado de datos.",
-        "Encapsulación, autenticación y cifrado de datos."
+        "El encapsulado L2TP por sí solo.",
+        "La resolución DNS.",
+        "El protocolo ARP.",
+        "IPsec mediante ESP."
       ],
       "respuesta_correcta": 3,
-      "comentarios": ""
+      "comentarios": "L2TP proporciona el túnel. IPsec protege su tráfico, y ESP con cifrado aporta confidencialidad.",
+      "clasificacion": {
+        "A1": [
+          "A1-125"
+        ],
+        "A2": [
+          "A2-IV-12"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-05",
+        "fuentes": [
+          {
+            "url": "https://www.rfc-editor.org/rfc/rfc3193",
+            "referencia": "RFC 3193, Securing L2TP using IPsec"
+          }
+        ],
+        "observaciones": "L2TP proporciona el túnel. IPsec protege su tráfico, y ESP con cifrado aporta confidencialidad."
+      }
     },
     {
       "id": 11638,
       "bloque": 0,
       "tema": 0,
-      "texto": "¿En qué estándar se basa la tecnología WIMAX?",
+      "texto": "¿En qué familia de estándares IEEE se basa WiMAX?",
       "opciones": [
-        "IEEE802.16",
-        "IEEE802.11",
-        "IEEE802.3",
-        "IEEE802.2"
+        "IEEE 802.16.",
+        "IEEE 802.11.",
+        "IEEE 802.3.",
+        "IEEE 802.2."
       ],
       "respuesta_correcta": 0,
-      "comentarios": ""
+      "comentarios": "WiMAX se apoya en perfiles de la familia IEEE 802.16 para el acceso inalámbrico de banda ancha.",
+      "clasificacion": {
+        "A1": [
+          "A1-112"
+        ],
+        "A2": [
+          "A2-IV-11"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-05",
+        "fuentes": [
+          {
+            "url": "https://www.ieee802.org/16/liaison/index.html",
+            "referencia": "IEEE 802.16 Working Group, documentación de enlace con WiMAX Forum"
+          }
+        ],
+        "observaciones": "WiMAX se apoya en perfiles de la familia IEEE 802.16 para el acceso inalámbrico de banda ancha."
+      }
     },
     {
       "id": 11639,
       "bloque": 0,
       "tema": 0,
-      "texto": "GPRS no se caracteriza por:",
+      "texto": "¿Qué nodo de la arquitectura GPRS clásica sirve de pasarela hacia redes externas de paquetes?",
       "opciones": [
-        "Los paquetes se envian a intervalos de tiempo irregulares",
-        "El nodo GGSN es el nodo pasarela que realiza la interfaz con las redes de datos externas",
-        "No requiere gestión de movilidad",
-        "Todas las respuestas anteriores son correctas"
+        "El centro de mensajes cortos.",
+        "El controlador de estación base.",
+        "El GGSN.",
+        "El registro de equipos (EIR)."
       ],
       "respuesta_correcta": 2,
-      "comentarios": ""
+      "comentarios": "El Gateway GPRS Support Node (GGSN) conecta el núcleo GPRS con redes externas de paquetes. La arquitectura también contempla la gestión de movilidad.",
+      "clasificacion": {
+        "A1": [],
+        "A2": [
+          "A2-IV-15"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "historica",
+        "fecha": "2026-12-05",
+        "fuentes": [
+          {
+            "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/18.00.00_60/ts_123060v180000p.pdf#page=25",
+            "referencia": "ETSI TS 123 060 V18.0.0, descripción de GPRS"
+          }
+        ],
+        "observaciones": "El Gateway GPRS Support Node (GGSN) conecta el núcleo GPRS con redes externas de paquetes. La arquitectura también contempla la gestión de movilidad."
+      }
     },
     {
       "id": 11640,
       "bloque": 0,
       "tema": 0,
-      "texto": "Comparando los conceptos de Groupware y CSCW (Computer Supported Cooperative Work):",
+      "texto": "¿Qué característica identifica a una aplicación groupware?",
       "opciones": [
-        "Groupware se refiere más a aspectos sociológicos y psicológicos",
-        "CSCW aborda la temática desde una perspectiva mucho más concreta y específica",
-        "Groupware se centra en las connotaciones tecnológicas, en aplicaciones concretas y en actividades grupales",
-        "Ninguna de las respuestas anteriores es correcta"
+        "Ejecuta exclusivamente tareas individuales sin intercambio de información.",
+        "Actúa como controlador de un dispositivo físico.",
+        "Ofrece un entorno compartido para ayudar a un grupo a realizar una tarea común.",
+        "Se limita a asignar direcciones de red."
       ],
       "respuesta_correcta": 2,
-      "comentarios": ""
+      "comentarios": "Groupware designa herramientas informáticas que apoyan el trabajo en grupo. CSCW estudia el trabajo cooperativo apoyado por ordenador, con aspectos técnicos y sociales.",
+      "clasificacion": {
+        "A1": [
+          "A1-58"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-05",
+        "fuentes": [
+          {
+            "url": "https://www.lri.fr/~mbl/ENS/CSCW/2021/papers/Ellis-CACM-91.pdf#page=2",
+            "referencia": "Ellis, Gibbs y Rein, Groupware: Some Issues and Experiences"
+          }
+        ],
+        "observaciones": "Groupware designa herramientas informáticas que apoyan el trabajo en grupo. CSCW estudia el trabajo cooperativo apoyado por ordenador, con aspectos técnicos y sociales."
+      }
     },
     {
       "id": 11641,
