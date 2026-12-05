@@ -26491,3 +26491,9 @@ Revisión de 11891–11895 sobre Mark II, vigencia de los certificados del DNI, 
 Revisión de 11896–11900 sobre ARP, instituciones de la UE, cifrado de clave pública, fortaleza criptográfica y MIB-II. Véase el [registro 2319](cambios-lote-2319.json). Queda pendiente el cotejo con la academia.
 
 **11.895 con revisión registrada**, incluidas 151 pendientes, y **228 sin revisar**.
+
+## Lote 2320 — 5 de diciembre de 2026
+
+Revisión de 11901–11905 sobre órganos administrativos, servicios transversales, apoderamientos, abogados generales y TLS 1.3. Véase el [registro 2320](cambios-lote-2320.json). Queda pendiente el cotejo con la academia.
+
+**11.900 con revisión registrada**, incluidas 151 pendientes, y **223 sin revisar**.
