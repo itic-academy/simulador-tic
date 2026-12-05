@@ -26239,3 +26239,9 @@ Revisión de 11681–11685 sobre VoiceXML, planes departamentales, EPA de 2020, 
 Revisión de 11686–11690 sobre radioenlaces de 13 GHz, SNMP, MPLS, agregación de enlaces y marcos de conocimiento. Véase el [registro 2277](cambios-lote-2277.json). Queda pendiente el cotejo con la academia.
 
 **11.685 con revisión registrada**, incluidas 150 pendientes, y **438 sin revisar**.
+
+## Lote 2278 — 5 de diciembre de 2026
+
+Revisión de 11691–11695 sobre lsof, inmutabilidad, tablas MAC, autorización de contratos y estándares de Internet. Véase el [registro 2278](cambios-lote-2278.json). Queda pendiente el cotejo con la academia.
+
+**11.690 con revisión registrada**, incluidas 150 pendientes, y **433 sin revisar**.
