@@ -26233,3 +26233,9 @@ Revisión de 11676–11680 sobre continuidad, sesiones JRP, tasa interna de reto
 Revisión de 11681–11685 sobre VoiceXML, planes departamentales, EPA de 2020, umbrales de contratación y nombres distinguidos LDAP. Véase el [registro 2276](cambios-lote-2276.json). Queda pendiente el cotejo con la academia.
 
 **11.680 con revisión registrada**, incluidas 150 pendientes, y **443 sin revisar**.
+
+## Lote 2277 — 5 de diciembre de 2026
+
+Revisión de 11686–11690 sobre radioenlaces de 13 GHz, SNMP, MPLS, agregación de enlaces y marcos de conocimiento. Véase el [registro 2277](cambios-lote-2277.json). Queda pendiente el cotejo con la academia.
+
+**11.685 con revisión registrada**, incluidas 150 pendientes, y **438 sin revisar**.
