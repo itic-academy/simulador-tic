@@ -26269,3 +26269,9 @@ Revisión de 11706–11710 sobre supervisión de flujos, SHA-3, OCR, ciclo de vi
 Revisión de 11711–11715 sobre diagramas de flujo, COCOMO 81, licencias audiovisuales, DNS y capa física OSI. Véase el [registro 2282](cambios-lote-2282.json). Queda pendiente el cotejo con la academia.
 
 **11.710 con revisión registrada**, incluidas 150 pendientes, y **413 sin revisar**.
+
+## Lote 2283 — 5 de diciembre de 2026
+
+Revisión de 11716–11720 sobre WLAN, G.711, mensajería X.400, radiodifusión local y PILAR. Véase el [registro 2283](cambios-lote-2283.json). Queda pendiente el cotejo con la academia.
+
+**11.715 con revisión registrada**, incluidas 150 pendientes, y **408 sin revisar**.
