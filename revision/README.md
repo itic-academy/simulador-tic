@@ -26299,3 +26299,9 @@ Revisión de 11731–11735 sobre HSDPA, arquitectura SNMP, DNSSEC, especificacio
 Revisión de 11736–11740 sobre comunicación digital de la AGE, Hisdesat, subredes IPv4, bandas de satélite y latencia VSAT. Véase el [registro 2287](cambios-lote-2287.json). Queda pendiente el cotejo con la academia.
 
 **11.735 con revisión registrada**, incluidas 150 pendientes, y **388 sin revisar**.
+
+## Lote 2288 — 5 de diciembre de 2026
+
+Revisión de 11741–11745 sobre acceso LAN, NFC, HDLC, latencia IMT-2020 y conmutación Ethernet. Véase el [registro 2288](cambios-lote-2288.json). Queda pendiente el cotejo con la academia.
+
+**11.740 con revisión registrada**, incluidas 150 pendientes, y **383 sin revisar**.
