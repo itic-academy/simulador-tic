@@ -26221,3 +26221,9 @@ Revisión de 11666–11670 sobre transformación digital ministerial, riesgo res
 Revisión de 11671–11675 sobre auditoría del ENS, control de requisitos, contratación centralizada en 2022, OSI y ciclo de vida predictivo. Véase el [registro 2274](cambios-lote-2274.json). Queda pendiente el cotejo con la academia.
 
 **11.670 con revisión registrada**, incluidas 150 pendientes, y **453 sin revisar**.
+
+## Lote 2275 — 5 de diciembre de 2026
+
+Revisión de 11676–11680 sobre continuidad, sesiones JRP, tasa interna de retorno, doble factor en el ENS y coordinación ministerial. Véase el [registro 2275](cambios-lote-2275.json). Queda pendiente el cotejo con la academia.
+
+**11.675 con revisión registrada**, incluidas 150 pendientes, y **448 sin revisar**.
