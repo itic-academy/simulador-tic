@@ -26137,3 +26137,9 @@ Revisión de 11596–11600 sobre puntos de decisión del ciclo de vida, particio
 Revisión de 11601–11605 sobre entidades fuertes, gestión SNMP, el objetivo 5G de España Digital 2026, IEEE 802.11b y Node.js. Véase el [registro 2260](cambios-lote-2260.json). Queda pendiente el cotejo con la academia.
 
 **11.600 con revisión registrada**, incluidas 150 pendientes, y **523 sin revisar**.
+
+## Lote 2261 — 5 de diciembre de 2026
+
+Revisión de 11606–11610 sobre Kanban, accesibilidad del sector público, Drupal, decisión multicriterio y propiedades ACID. Véase el [registro 2261](cambios-lote-2261.json). Queda pendiente el cotejo con la academia.
+
+**11.605 con revisión registrada**, incluidas 150 pendientes, y **518 sin revisar**.
