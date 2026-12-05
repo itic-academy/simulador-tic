@@ -26443,3 +26443,9 @@ Revisión de 11851–11855 sobre Xcode, WebView, ABI de Android, paquetes iOS y 
 Revisión de 11856–11860 sobre diseño adaptable, Xamarin.Forms, sanciones de la LSSI, cartas de servicios y presencia equilibrada en consejos de administración. Véase el [registro 2311](cambios-lote-2311.json). Queda pendiente el cotejo con la academia.
 
 **11.855 con revisión registrada**, incluidas 150 pendientes, y **268 sin revisar**.
+
+## Lote 2312 — 5 de diciembre de 2026
+
+Revisión de 11861–11865 sobre continuidad, DFD, bases de datos orientadas a objetos, SDLC y SIA. La pregunta 11863 queda pendiente de una fuente técnica primaria. Véase el [registro 2312](cambios-lote-2312.json). Queda pendiente el cotejo con la academia.
+
+**11.860 con revisión registrada**, incluidas 151 pendientes, y **263 sin revisar**.
