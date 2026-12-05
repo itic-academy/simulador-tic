@@ -26203,3 +26203,9 @@ Revisión de 11651–11655 sobre H.323, ARP, infraestructuras críticas, registr
 Revisión de 11656–11660 sobre AH de IPsec, IEEE 802.20, controles compensatorios, recurso especial y el Sistema de Interconexión de Registros. Véase el [registro 2271](cambios-lote-2271.json). Queda pendiente el cotejo con la academia.
 
 **11.655 con revisión registrada**, incluidas 150 pendientes, y **468 sin revisar**.
+
+## Lote 2272 — 5 de diciembre de 2026
+
+Revisión de 11661–11665 sobre normalización multicriterio, WSC, ISO/IEC 27002, nivel de un puesto concreto y lecciones aprendidas tras incidentes. Véase el [registro 2272](cambios-lote-2272.json). Queda pendiente el cotejo con la academia.
+
+**11.660 con revisión registrada**, incluidas 150 pendientes, y **463 sin revisar**.
