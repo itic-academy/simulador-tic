@@ -26311,3 +26311,9 @@ Revisión de 11741–11745 sobre acceso LAN, NFC, HDLC, latencia IMT-2020 y conm
 Revisión de 11746–11750 sobre virtualización, Eiffel, Git, diseño modular y medida de tamaño en COCOMO II. Véase el [registro 2289](cambios-lote-2289.json). Queda pendiente el cotejo con la academia.
 
 **11.745 con revisión registrada**, incluidas 150 pendientes, y **378 sin revisar**.
+
+## Lote 2290 — 5 de diciembre de 2026
+
+Revisión de 11751–11755 sobre requisitos, prototipos, COCOMO II, aseguramiento de la calidad en MÉTRICA y Abstract Factory. Véase el [registro 2290](cambios-lote-2290.json). Queda pendiente el cotejo con la academia.
+
+**11.750 con revisión registrada**, incluidas 150 pendientes, y **373 sin revisar**.
