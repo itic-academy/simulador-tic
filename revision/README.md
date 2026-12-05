@@ -26317,3 +26317,9 @@ Revisión de 11746–11750 sobre virtualización, Eiffel, Git, diseño modular y
 Revisión de 11751–11755 sobre requisitos, prototipos, COCOMO II, aseguramiento de la calidad en MÉTRICA y Abstract Factory. Véase el [registro 2290](cambios-lote-2290.json). Queda pendiente el cotejo con la academia.
 
 **11.750 con revisión registrada**, incluidas 150 pendientes, y **373 sin revisar**.
+
+## Lote 2291 — 5 de diciembre de 2026
+
+Revisión de 11756–11760 sobre UML, casos de uso, viabilidad, transiciones de estado y Glade. Véase el [registro 2291](cambios-lote-2291.json). Queda pendiente el cotejo con la academia.
+
+**11.755 con revisión registrada**, incluidas 150 pendientes, y **368 sin revisar**.
