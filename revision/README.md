@@ -26521,3 +26521,9 @@ Revisión de 11916–11920 sobre la guía CCN-STIC 804, conformidad con el ENS, 
 Revisión de 11921–11925 sobre orientación a objetos, Java RMI, Golden Hammer, aprobación del PSI y COCOMO II. Véase el [registro 2324](cambios-lote-2324.json). Queda pendiente el cotejo con la academia.
 
 **11.920 con revisión registrada**, incluidas 151 pendientes, y **203 sin revisar**.
+
+## Lote 2325 — 5 de diciembre de 2026
+
+Revisión de 11926–11930 sobre subredes IPv4, iBGP, semidúplex, Ethernet de acceso y dominios X.400. Véase el [registro 2325](cambios-lote-2325.json). Queda pendiente el cotejo con la academia.
+
+**11.925 con revisión registrada**, incluidas 151 pendientes, y **198 sin revisar**.
