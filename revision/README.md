@@ -26401,3 +26401,9 @@ Revisión de 11816–11820 sobre riesgo residual, COSO ERM, RTO, planificación 
 Revisión de 11821–11825 sobre política del ENS, MAGERIT, COBIT, ISO/IEC 27002 y disponibilidad. Véase el [registro 2304](cambios-lote-2304.json). Queda pendiente el cotejo con la academia.
 
 **11.820 con revisión registrada**, incluidas 150 pendientes, y **303 sin revisar**.
+
+## Lote 2305 — 5 de diciembre de 2026
+
+Revisión de 11826–11830 sobre seguridad desde el diseño, resiliencia, impacto y riesgo en MAGERIT y cortafuegos. Véase el [registro 2305](cambios-lote-2305.json). Queda pendiente el cotejo con la academia.
+
+**11.825 con revisión registrada**, incluidas 150 pendientes, y **298 sin revisar**.
