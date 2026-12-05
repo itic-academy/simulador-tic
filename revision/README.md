@@ -26479,3 +26479,9 @@ Revisión de 11881–11885 sobre GALATEA, formación en MÉTRICA v3, participaci
 Revisión de 11886–11890 sobre representación del CGPJ, diseño en MÉTRICA v3, Guía de Comunicación Digital, Java List y RFID. Véase el [registro 2317](cambios-lote-2317.json). Queda pendiente el cotejo con la academia.
 
 **11.885 con revisión registrada**, incluidas 151 pendientes, y **238 sin revisar**.
+
+## Lote 2318 — 5 de diciembre de 2026
+
+Revisión de 11891–11895 sobre Mark II, vigencia de los certificados del DNI, Fetch, autorizaciones y usuarios expertos en MÉTRICA v3. Véase el [registro 2318](cambios-lote-2318.json). Queda pendiente el cotejo con la academia.
+
+**11.890 con revisión registrada**, incluidas 151 pendientes, y **233 sin revisar**.
