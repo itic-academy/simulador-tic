@@ -26377,3 +26377,9 @@ Revisión de 11796–11800 sobre HSDPA, alcance de continuidad, registro de lici
 Revisión de 11801–11805 sobre certificados X.509, diagramas de estructura, EJB con JNDI, MOLAP y gestión de la configuración. Véase el [registro 2300](cambios-lote-2300.json). Queda pendiente el cotejo con la academia.
 
 **11.800 con revisión registrada**, incluidas 150 pendientes, y **323 sin revisar**.
+
+## Lote 2301 — 5 de diciembre de 2026
+
+Revisión de 11806–11810 sobre pruebas de caja negra, Azure, lucro cesante en MAGERIT, objetos Java e Hibernate ORM. Véase el [registro 2301](cambios-lote-2301.json). Queda pendiente el cotejo con la academia.
+
+**11.805 con revisión registrada**, incluidas 150 pendientes, y **318 sin revisar**.
