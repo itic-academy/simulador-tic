@@ -26527,3 +26527,9 @@ Revisión de 11921–11925 sobre orientación a objetos, Java RMI, Golden Hammer
 Revisión de 11926–11930 sobre subredes IPv4, iBGP, semidúplex, Ethernet de acceso y dominios X.400. Véase el [registro 2325](cambios-lote-2325.json). Queda pendiente el cotejo con la academia.
 
 **11.925 con revisión registrada**, incluidas 151 pendientes, y **198 sin revisar**.
+
+## Lote 2326 — 5 de diciembre de 2026
+
+Revisión de 11931–11935 sobre límites provinciales, principios administrativos, estilos de liderazgo, protocolo frente al acoso laboral y situaciones administrativas. Véase el [registro 2326](cambios-lote-2326.json). Queda pendiente el cotejo con la academia.
+
+**11.930 con revisión registrada**, incluidas 151 pendientes, y **193 sin revisar**.
