@@ -26503,3 +26503,9 @@ Revisión de 11901–11905 sobre órganos administrativos, servicios transversal
 Revisión de 11906–11910 sobre portabilidad Java, niveles ANSI/TIA-942, pruebas de sistema, potencia histórica Bluetooth y manuales de explotación. Véase el [registro 2321](cambios-lote-2321.json). Queda pendiente el cotejo con la academia.
 
 **11.905 con revisión registrada**, incluidas 151 pendientes, y **218 sin revisar**.
+
+## Lote 2322 — 5 de diciembre de 2026
+
+Revisión de 11911–11915 sobre FTAM, AES, primacía del Derecho de la Unión, destinos turísticos inteligentes y protocolo frente al acoso laboral. Véase el [registro 2322](cambios-lote-2322.json). Queda pendiente el cotejo con la academia.
+
+**11.910 con revisión registrada**, incluidas 151 pendientes, y **213 sin revisar**.
