@@ -26413,3 +26413,9 @@ Revisión de 11826–11830 sobre seguridad desde el diseño, resiliencia, impact
 Revisión de 11831–11835 sobre planes de contingencia, recuperación, impacto en MAGERIT y centros alternativos. Véase el [registro 2306](cambios-lote-2306.json). Queda pendiente el cotejo con la academia.
 
 **11.830 con revisión registrada**, incluidas 150 pendientes, y **293 sin revisar**.
+
+## Lote 2307 — 5 de diciembre de 2026
+
+Revisión de 11836–11840 sobre alcance, elementos y modelo cuantitativo de MAGERIT y política de seguridad del ENS. Véase el [registro 2307](cambios-lote-2307.json). Queda pendiente el cotejo con la academia.
+
+**11.835 con revisión registrada**, incluidas 150 pendientes, y **288 sin revisar**.
