@@ -26275,3 +26275,9 @@ Revisión de 11711–11715 sobre diagramas de flujo, COCOMO 81, licencias audiov
 Revisión de 11716–11720 sobre WLAN, G.711, mensajería X.400, radiodifusión local y PILAR. Véase el [registro 2283](cambios-lote-2283.json). Queda pendiente el cotejo con la academia.
 
 **11.715 con revisión registrada**, incluidas 150 pendientes, y **408 sin revisar**.
+
+## Lote 2284 — 5 de diciembre de 2026
+
+Revisión de 11721–11725 sobre SPARQL, tiempo de vuelo, MIB, Bluetooth LE y autoridad de un CERT. Véase el [registro 2284](cambios-lote-2284.json). Queda pendiente el cotejo con la academia.
+
+**11.720 con revisión registrada**, incluidas 150 pendientes, y **403 sin revisar**.
