@@ -26431,3 +26431,9 @@ Revisión de 11841–11845 sobre activos, dependencias, la estrategia de 2019, A
 Revisión de 11846–11850 sobre movimiento lateral, transposición de NIS 1, Estrategia Nacional de Ciberseguridad de 2019 y arquitectura Android. Véase el [registro 2309](cambios-lote-2309.json). Queda pendiente el cotejo con la academia.
 
 **11.845 con revisión registrada**, incluidas 150 pendientes, y **278 sin revisar**.
+
+## Lote 2310 — 5 de diciembre de 2026
+
+Revisión de 11851–11855 sobre Xcode, WebView, ABI de Android, paquetes iOS y administración de dispositivos móviles. Véase el [registro 2310](cambios-lote-2310.json). Queda pendiente el cotejo con la academia.
+
+**11.850 con revisión registrada**, incluidas 150 pendientes, y **273 sin revisar**.
