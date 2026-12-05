@@ -26545,3 +26545,9 @@ Revisión de 11936–11940 sobre UDP, WCAG 2.1, CCN-STIC, Hyper-Threading y MOLA
 Revisión de 11941–11945 sobre AJAX, cifrado híbrido, recuento de claves, MIDI y síntesis de voz. Véase el [registro 2328](cambios-lote-2328.json). Queda pendiente el cotejo con la academia.
 
 **11.940 con revisión registrada**, incluidas 151 pendientes, y **183 sin revisar**.
+
+## Lote 2329 — 5 de diciembre de 2026
+
+Revisión de 11946–11950 sobre notación de Chen, principio abierto/cerrado, complejidad temporal, HTTP 404 y proxies. Véase el [registro 2329](cambios-lote-2329.json). Queda pendiente el cotejo con la academia.
+
+**11.945 con revisión registrada**, incluidas 151 pendientes, y **178 sin revisar**.
