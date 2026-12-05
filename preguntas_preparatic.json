@@ -574530,71 +574530,179 @@
       "id": 11801,
       "bloque": 0,
       "tema": 0,
-      "texto": "Se define Autoridad de certificación como aquella en la confían uno o más usuarios y cuya actividad principal es la certificación de la autenticidad de:",
+      "texto": "¿Qué vincula un certificado de clave pública X.509 emitido por una autoridad de certificación?",
       "opciones": [
-        "Los usuarios",
-        "Los datos",
-        "Los documentos",
-        "Los mensajes"
+        "Una clave pública con su sujeto.",
+        "Una contraseña con la clave privada de la autoridad.",
+        "Un documento con el contenido de su copia de seguridad.",
+        "Un mensaje con su destino de red."
       ],
       "respuesta_correcta": 0,
-      "comentarios": ""
+      "comentarios": "La autoridad firma el certificado, que vincula la clave pública con el sujeto identificado según la política de certificación.",
+      "clasificacion": {
+        "A1": [
+          "A1-80",
+          "A1-81"
+        ],
+        "A2": [
+          "A2-I-6"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-05",
+        "fuentes": [
+          {
+            "url": "https://datatracker.ietf.org/doc/html/rfc5280",
+            "referencia": "RFC 5280, §3.1"
+          }
+        ],
+        "observaciones": "La autoridad firma el certificado, que vincula la clave pública con el sujeto identificado según la política de certificación."
+      }
     },
     {
       "id": 11802,
       "bloque": 0,
       "tema": 0,
-      "texto": "En los diagramas de estructura, pertenecientes al diseño estructurado, ¿cuál de las siguientes opciones no es un tipo de cupla (comunicación entre módulos)?",
+      "texto": "¿Qué dos tipos de información intercambiada entre módulos distingue el diagrama de estructura de MÉTRICA v3?",
       "opciones": [
-        "Cupla de Datos.",
-        "Cupla de Funciones.",
-        "Cupla Modificada.",
-        "Cupla de Resultados."
+        "Estados y eventos.",
+        "Datos y control.",
+        "Clases y objetos.",
+        "Solicitudes y confirmaciones."
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "Los datos son información que procesan los módulos llamados. Los valores de control condicionan su lógica.",
+      "clasificacion": {
+        "A1": [
+          "A1-88"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-05",
+        "fuentes": [
+          {
+            "url": "https://pmgallardo.github.io/metrica-v3/03-tecnicas/01-tecnicas.html",
+            "referencia": "MÉTRICA v3, Técnicas, Diagrama de estructura, reproducción del documento"
+          }
+        ],
+        "observaciones": "Los datos son información que procesan los módulos llamados. Los valores de control condicionan su lógica."
+      }
     },
     {
       "id": 11803,
       "bloque": 0,
       "tema": 0,
-      "texto": "Qué objetos nos encontramos en un servicio de directorios:",
+      "texto": "En el modelo clásico de EJB con interfaces home, ¿qué referencia puede localizar un cliente mediante JNDI?",
       "opciones": [
-        "EJB home interface",
-        "Un componente EJB",
-        "La API EJB",
-        "Un objeto interface EJB"
+        "Una referencia a la interfaz home del bean.",
+        "Una instancia de la especificación EJB.",
+        "El código fuente Java del servidor.",
+        "El propio almacén de datos del bean."
       ],
       "respuesta_correcta": 0,
-      "comentarios": ""
+      "comentarios": "En ese modelo, el cliente busca el objeto home por su nombre JNDI y utiliza su interfaz para acceder a las operaciones previstas.",
+      "clasificacion": {
+        "A1": [],
+        "A2": [
+          "A2-III-10"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "historica",
+        "fecha": "2026-12-05",
+        "fuentes": [
+          {
+            "url": "https://www.oracle.com/java/technologies/service-locator.html",
+            "referencia": "Oracle, Core J2EE Patterns, Service Locator"
+          }
+        ],
+        "observaciones": "En ese modelo, el cliente busca el objeto home por su nombre JNDI y utiliza su interfaz para acceder a las operaciones previstas."
+      }
     },
     {
       "id": 11804,
       "bloque": 0,
       "tema": 0,
-      "texto": "Los sistemas de almacenes de bases de datos pueden implementarse utilizando diferentes tipos de esquemas físicos: ROLAP, MOLAP, HOLAP, etc. ¿cuál de las siguientes afirmaciones es cierta?",
+      "texto": "En SQL Server Analysis Services, ¿dónde guarda una partición MOLAP los datos de origen y las agregaciones procesadas?",
       "opciones": [
-        "En ROLAP, físicamente el almacén de datos se construye sobre estructuras basadas en matrices multidimensionales.",
-        "Ejemplos de sistemas MOLAP son: Informix Metacube u Oracle Discover.",
-        "Ejemplos de sistema ROLAP son: Oracle Express o el Hyperion Enterprise.",
-        "En MOLAP, físicamente el almacén de datos se construye sobre estructuras basadas en matrices multidimensionales, produciéndose correspondencia entre el nivel lógico y el nivel físico, lo que en general aporta especialización que se traduce generalmente en mayor eficiencia."
+        "Únicamente en tablas de la base de datos relacional de origen.",
+        "En archivos de registro de transacciones.",
+        "En una caché temporal del cliente exclusivamente.",
+        "En estructuras multidimensionales de Analysis Services."
       ],
       "respuesta_correcta": 3,
-      "comentarios": ""
+      "comentarios": "MOLAP copia los datos de origen y las agregaciones a un almacenamiento multidimensional optimizado para las consultas analíticas.",
+      "clasificacion": {
+        "A1": [],
+        "A2": [
+          "A2-II-4"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-05",
+        "fuentes": [
+          {
+            "url": "https://learn.microsoft.com/en-us/analysis-services/multidimensional-models-olap-logical-cube-objects/partitions-partition-storage-modes-and-processing",
+            "referencia": "Microsoft Learn, Partition Storage Modes and Processing"
+          }
+        ],
+        "observaciones": "MOLAP copia los datos de origen y las agregaciones a un almacenamiento multidimensional optimizado para las consultas analíticas."
+      }
     },
     {
       "id": 11805,
       "bloque": 0,
       "tema": 0,
-      "texto": "El conjunto de procedimientos administrativos y técnicos que garantizan que todos los participantes del desarrollo de un sistema disponen de la versión adecuada de los productos que manejan, recibe el nombre de:",
+      "texto": "¿Qué disciplina identifica las versiones aprobadas de los productos de un sistema y controla sus cambios?",
       "opciones": [
-        "Metodología de desarrollo.",
+        "Análisis de viabilidad.",
         "Gestión de la configuración.",
-        "Análisis de versiones.",
-        "Diagrama de estructura de la información."
+        "Modelado de flujos de datos.",
+        "Pruebas de carga."
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "La gestión de la configuración establece líneas base, controla cambios y registra el estado de los elementos para saber qué versión está aprobada.",
+      "clasificacion": {
+        "A1": [
+          "A1-102"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-05",
+        "fuentes": [
+          {
+            "url": "https://standards.nasa.gov/sites/default/files/standards/MSFC/A/0/msfchdbk3684a.pdf#page=90",
+            "referencia": "NASA MSFC, Project Planning and Control Handbook, §3.9"
+          }
+        ],
+        "observaciones": "La gestión de la configuración establece líneas base, controla cambios y registra el estado de los elementos para saber qué versión está aprobada."
+      }
     },
     {
       "id": 11806,

@@ -26371,3 +26371,9 @@ Revisión de 11791–11795 sobre OMT, SW-CMM, métricas RIPv2, HTML y radio tron
 Revisión de 11796–11800 sobre HSDPA, alcance de continuidad, registro de licitadores, dependencia severa y TESTA. Véase el [registro 2299](cambios-lote-2299.json). Queda pendiente el cotejo con la academia.
 
 **11.795 con revisión registrada**, incluidas 150 pendientes, y **328 sin revisar**.
+
+## Lote 2300 — 5 de diciembre de 2026
+
+Revisión de 11801–11805 sobre certificados X.509, diagramas de estructura, EJB con JNDI, MOLAP y gestión de la configuración. Véase el [registro 2300](cambios-lote-2300.json). Queda pendiente el cotejo con la academia.
+
+**11.800 con revisión registrada**, incluidas 150 pendientes, y **323 sin revisar**.
