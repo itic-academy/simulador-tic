@@ -26257,3 +26257,9 @@ Revisión de 11696–11700 sobre auditoría del ENS, CMIS, IEEE 802.16e, convoca
 Revisión de 11701–11705 sobre población activa, principios de contratación, RPO, ley de Fitts y cartografía oficial. Véase el [registro 2280](cambios-lote-2280.json). Queda pendiente el cotejo con la academia.
 
 **11.700 con revisión registrada**, incluidas 150 pendientes, y **423 sin revisar**.
+
+## Lote 2281 — 5 de diciembre de 2026
+
+Revisión de 11706–11710 sobre supervisión de flujos, SHA-3, OCR, ciclo de vida y diagramas de flujo de datos. Véase el [registro 2281](cambios-lote-2281.json). Queda pendiente el cotejo con la academia.
+
+**11.705 con revisión registrada**, incluidas 150 pendientes, y **418 sin revisar**.
