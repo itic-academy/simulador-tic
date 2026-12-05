@@ -26161,3 +26161,9 @@ Revisión de 11616–11620 sobre gobernanza TIC, criterio de Hurwicz, pago telem
 Revisión de 11621–11625 sobre selección del ciclo de vida, grado de relaciones, herencia, formación de usuarios en MÉTRICA v3 y publicación de blogs. Véase el [registro 2264](cambios-lote-2264.json). Queda pendiente el cotejo con la academia.
 
 **11.620 con revisión registrada**, incluidas 150 pendientes, y **503 sin revisar**.
+
+## Lote 2265 — 5 de diciembre de 2026
+
+Revisión de 11626–11630 sobre encaminamiento IPv4, disponibilidad y organización de la Administración General del Estado. Véase el [registro 2265](cambios-lote-2265.json). Queda pendiente el cotejo con la academia.
+
+**11.625 con revisión registrada**, incluidas 150 pendientes, y **498 sin revisar**.
