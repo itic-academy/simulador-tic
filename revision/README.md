@@ -26347,3 +26347,9 @@ Revisión de 11771–11775 sobre la Carta de la UE, fuentes jurídicas, transfer
 Revisión de 11776–11780 sobre SIMD, DRAM, BPM, licitud contractual del tratamiento y Eiffel. Véase el [registro 2295](cambios-lote-2295.json). Queda pendiente el cotejo con la academia.
 
 **11.775 con revisión registrada**, incluidas 150 pendientes, y **348 sin revisar**.
+
+## Lote 2296 — 5 de diciembre de 2026
+
+Revisión de 11781–11785 sobre Maven, IEEE 802.2, SNMPv3, escritorios virtuales e igualdad en la actividad estadística. Véase el [registro 2296](cambios-lote-2296.json). Queda pendiente el cotejo con la academia.
+
+**11.780 con revisión registrada**, incluidas 150 pendientes, y **343 sin revisar**.
