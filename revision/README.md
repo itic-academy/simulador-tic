@@ -26539,3 +26539,9 @@ Revisión de 11931–11935 sobre límites provinciales, principios administrativ
 Revisión de 11936–11940 sobre UDP, WCAG 2.1, CCN-STIC, Hyper-Threading y MOLAP. Véase el [registro 2327](cambios-lote-2327.json). Queda pendiente el cotejo con la academia.
 
 **11.935 con revisión registrada**, incluidas 151 pendientes, y **188 sin revisar**.
+
+## Lote 2328 — 5 de diciembre de 2026
+
+Revisión de 11941–11945 sobre AJAX, cifrado híbrido, recuento de claves, MIDI y síntesis de voz. Véase el [registro 2328](cambios-lote-2328.json). Queda pendiente el cotejo con la academia.
+
+**11.940 con revisión registrada**, incluidas 151 pendientes, y **183 sin revisar**.
