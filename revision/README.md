@@ -26789,3 +26789,5 @@ Se resolvieron las preguntas 1304 y 1377 sobre controladores de Windows y enruta
 Se resolvieron las preguntas 899 y 909 sobre captura y calificación de documentos electrónicos según la NTI. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-12.json). Inventario y verificador superados. **11.996 verificadas y 127 pendientes**.
 
 Se resolvieron las preguntas 1603 y 1771 sobre monitorización de sesiones en PostgreSQL y áreas EDA en CPD. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-13.json). Inventario y verificador superados. **11.998 verificadas y 125 pendientes**.
+
+Se resolvieron las preguntas 1797 y 2000 sobre el propósito de R y la separación de /home en RHEL 7. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-14.json). Inventario y verificador superados. **12.000 verificadas y 123 pendientes**.

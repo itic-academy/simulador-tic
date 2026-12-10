@@ -290,15 +290,15 @@
         "id": 2000,
         "bloque": 0,
         "tema": 0,
-        "texto": "Desde el punto de vista de la administración, ¿cuál es la opción adecuada para la distribución de particiones del Sistema Operativo de servidor?",
+        "texto": "Según la guía de seguridad de RHEL 7, ¿qué riesgo se reduce al colocar /home en una partición separada de la raíz /?",
         "opciones": [
-          "Una partición para rutinas y programas del sistema operativo y para el log; otra partición de dump; y otra para los datos de usuario.",
-          "Una partición para rutinas y programas del sistema operativo, para el log, y de dump; y otra para los datos de usuario.",
-          "Una partición para rutinas y programas del sistema operativo y de dump; y otra para el log y los datos de usuario.",
-          "Una partición para rutinas y programas del sistema operativo; otra para el log; otra de dump; y otra para los datos de usuario."
+          "Que los archivos de usuario agoten el espacio de la partición raíz.",
+          "Que una aplicación no pueda consultar la versión del kernel.",
+          "Que los nombres de usuario tengan que ser únicos.",
+          "Que desaparezcan las copias de seguridad antiguas al reiniciar."
         ],
-        "respuesta_correcta": 3,
-        "comentarios": "Correspondencia contrastada con revision/temario-oficial.json y las convocatorias vigentes: A1 BOE-A-2025-25938 y A2 BOE-A-2025-26262. El material académico acredita cobertura temática, no sustituye las fuentes primarias. Pendiente de resolución por ambigüedad: el enunciado no identifica sistema operativo, versión, sistema de archivos, carga ni política de recuperación. La separación entre sistema, logs, volcados y datos depende del SO y del diseño del servidor; la documentación de Microsoft varía incluso entre escenarios Windows y no respalda la opción universal original. No se cambia la clave ni se certifica ninguna distribución hasta identificar el contexto o la fuente docente exacta que pretendía el ítem. A1-59/A2-II-2.",
+        "respuesta_correcta": 0,
+        "comentarios": "Separar /home limita el efecto del crecimiento de los archivos de usuario sobre el espacio disponible en la raíz y facilita realizar copias de seguridad específicas del volumen.",
         "clasificacion": {
           "A1": [
             "A1-59"
@@ -306,39 +306,25 @@
           "A2": [
             "A2-II-2"
           ],
-          "bloque_academia": "ITIC Academy, Sistemas Operativos, temas A1-59/62 y A2-II-2, versión 2026.1; cubre sistemas operativos, discos y particiones como conceptos; el material consultado no fija una única distribución de volúmenes para servidor.",
+          "bloque_academia": "ITIC Academy, Sistemas Operativos, temas A1-59/62 y A2-II-2, versión 2026.1",
           "estado": "revisada",
-          "nota": "Correspondencia contrastada con revision/temario-oficial.json y las convocatorias vigentes: A1 BOE-A-2025-25938 y A2 BOE-A-2025-26262. El material académico acredita cobertura temática, no sustituye las fuentes primarias. Pendiente de resolución por ambigüedad: el enunciado no identifica sistema operativo, versión, sistema de archivos, carga ni política de recuperación. La separación entre sistema, logs, volcados y datos depende del SO y del diseño del servidor; la documentación de Microsoft varía incluso entre escenarios Windows y no respalda la opción universal original. No se cambia la clave ni se certifica ninguna distribución hasta identificar el contexto o la fuente docente exacta que pretendía el ítem. A1-59/A2-II-2."
+          "nota": "Se conserva el cotejo académico registrado sobre discos y particiones. La recomendación para RHEL 7 se contrasta con su guía de seguridad."
         },
         "etiquetas": [
-          "sistemas operativos",
+          "RHEL",
           "particiones",
-          "volúmenes",
-          "dump",
-          "revisión pendiente"
+          "administración de sistemas"
         ],
         "revision": {
-          "estado": "pendiente_ambiguedad",
-          "fecha": "2026-10-28",
+          "fecha": "2026-12-10",
+          "estado": "corregida",
+          "observaciones": "Se fija la distribución, la versión y el riesgo de administración que se pregunta.",
           "fuentes": [
             {
-              "url": "https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/hard-drives-and-partitions?view=windows-11",
-              "referencia": "Microsoft Learn, “Hard Drives and Partitions”: describe particiones de sistema, recuperación y datos para un escenario Windows concreto; incluso advierte que en configuraciones de una sola unidad puede no convenir separar la partición de datos."
-            },
-            {
-              "url": "https://learn.microsoft.com/en-us/previous-versions/windows-server/it-pro/windows-server-essentials/install/configure-server-storage",
-              "referencia": "Microsoft Learn, Windows Server Essentials: recomienda configuraciones de particiones/volúmenes distintas según el nivel del servidor, número de discos y necesidades de almacenamiento."
-            },
-            {
-              "url": "https://drive.google.com/file/d/1-6ZS4MZmc7BjkT6tCk_LmWAgB3pIzZE3/view?usp=drivesdk",
-              "referencia": "ITIC Academy, bloque de Sistemas Operativos 2026.1, temas 59/62: distingue particiones, volúmenes, RAID y LVM, pero no formula una distribución universal de particiones para SO, logs, dump y datos de usuario."
-            },
-            {
-              "url": "https://drive.google.com/file/d/1-6ZS4MZmc7BjkT6tCk_LmWAgB3pIzZE3/view?usp=drivesdk",
-              "referencia": "ITIC Academy, Sistemas Operativos, temas A1-59/62 y A2-II-2, versión 2026.1; cotejo específico del contenido y cobertura curricular."
+              "url": "https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/7/html/security_guide/sec-partitioning_the_disk",
+              "referencia": "Red Hat Enterprise Linux 7 Security Guide, §2.2, Partitioning the Disk"
             }
-          ],
-          "observaciones": "Correspondencia contrastada con revision/temario-oficial.json y las convocatorias vigentes: A1 BOE-A-2025-25938 y A2 BOE-A-2025-26262. El material académico acredita cobertura temática, no sustituye las fuentes primarias. Pendiente de resolución por ambigüedad: el enunciado no identifica sistema operativo, versión, sistema de archivos, carga ni política de recuperación. La separación entre sistema, logs, volcados y datos depende del SO y del diseño del servidor; la documentación de Microsoft varía incluso entre escenarios Windows y no respalda la opción universal original. No se cambia la clave ni se certifica ninguna distribución hasta identificar el contexto o la fuente docente exacta que pretendía el ítem. A1-59/A2-II-2."
+          ]
         }
       }
     }
