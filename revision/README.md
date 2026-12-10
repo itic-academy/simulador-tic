@@ -26677,3 +26677,9 @@ Revisión de 12046–12050 sobre FIEX, Reúnete, husos UTM, informes técnicos y
 Revisión de 12051–12055 sobre Mi Carpeta Ciudadana, PKCS #11, riesgo material esperado, herencia en Java y funciones de la UIT. Véase el [registro 2350](cambios-lote-2350.json). Queda pendiente el cotejo con la academia.
 
 **12.050 con revisión registrada**, incluidas 151 pendientes, y **73 sin revisar**.
+
+## Lote 2351 — 10 de diciembre de 2026
+
+Revisión de 12056–12060 sobre viabilidad en MÉTRICA v3, acceso MAC, características de la nube según NIST, biometría del DNI y polimorfismo de subtipos. Véase el [registro 2351](cambios-lote-2351.json). Queda pendiente el cotejo con la academia.
+
+Inventario y verificador superados. **12.055 con revisión registrada**, incluidas 151 pendientes, y **68 sin revisar**.
