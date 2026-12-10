@@ -2157,15 +2157,15 @@
       "id": 54,
       "bloque": 0,
       "tema": 0,
-      "texto": "De acuerdo con la guía CCN-STIC 802, de auditoría de ENS, señale la respuesta correcta:",
+      "texto": "Según el anexo III.2.1 del Real Decreto 311/2022, ¿quién puede realizar la autoevaluación de un sistema de categoría básica del ENS?",
       "opciones": [
-        "Los sistemas de categoría básica y media requerirán de una autoevaluación para su declaración de la conformidad que deberá realizarse al menos cada dos años, o cuando se produzcan modificaciones sustanciales en el sistema",
-        "Los sistemas de categoría básica requerirán de una autoevaluación para su declaración de la conformidad que deberá realizarse al menos cada año, o cuando se produzcan modificaciones sustanciales en el sistema",
-        "Los sistemas de categoría básica requerirán de una autoevaluación para su declaración de la conformidad que deberá ser realizada por personal diferente al que administra el sistema",
-        "Los sistemas de categoría básica se pueden someter a una auditoría formal de certificación de conformidad, siendo ésta la posibilidad siempre deseable"
+        "El personal que administra el sistema o la persona en quien delegue.",
+        "Solo una entidad externa de certificación.",
+        "Solo el responsable de seguridad, que debe realizar personalmente la evaluación.",
+        "Solo el órgano que aprobó la política de seguridad."
       ],
-      "respuesta_correcta": 3,
-      "comentarios": "",
+      "respuesta_correcta": 0,
+      "comentarios": "Para la categoría básica basta una autoevaluación documentada, realizada por el personal administrador o su delegado. El responsable de seguridad analiza el informe y eleva sus conclusiones al responsable del sistema.",
       "clasificacion": {
         "A1": [
           "A1-48",
@@ -2185,10 +2185,15 @@
         "auditoria"
       ],
       "revision": {
-        "estado": "pendiente_fuente",
-        "fecha": "2026-10-01",
-        "fuentes": [],
-        "observaciones": "La pregunta no identifica la edición de la guía y la expresión «siempre deseable» requiere comprobar el texto exacto. Pendiente de contrastar con la edición aplicable y el ENS vigente."
+        "estado": "corregida",
+        "fecha": "2026-12-10",
+        "fuentes": [
+          {
+            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191",
+            "referencia": "Real Decreto 311/2022, anexo III.2.1"
+          }
+        ],
+        "observaciones": "Se sustituye la recomendación de una edición indeterminada de CCN-STIC 802 por el requisito explícito del ENS vigente."
       }
     },
     {
@@ -2398,15 +2403,15 @@
       "id": 60,
       "bloque": 0,
       "tema": 0,
-      "texto": "En relación con el diseño físico de base de datos, señale la respuesta INCORRECTA:",
+      "texto": "En PostgreSQL 18, ¿qué diferencia al índice hash del índice B-tree respecto a las comparaciones de una columna?",
       "opciones": [
-        "Si el fichero se va a actualizar mucho (inserción/eliminación) debemos reducir al mínimo el número de índices del fichero.",
-        "Una estructura común de índices en muchos sistemas gestores de BD son los B-Trees.",
-        "Debemos evitar técnicas de dispersión (hashing) sobre columnas poco actualizadas.",
-        "Para cada atributo (no de ordenación) que se use mucho en operaciones de selección o reunión, debemos crear un índice SECUNDARIO."
+        "El hash admite rangos y el B-tree solo admite igualdad.",
+        "El hash solo admite comparaciones de igualdad, mientras que B-tree puede admitir igualdad y rangos.",
+        "Ambos admiten exclusivamente desigualdades.",
+        "El índice hash puede ordenar los resultados mediante su orden interno."
       ],
-      "respuesta_correcta": 2,
-      "comentarios": "",
+      "respuesta_correcta": 1,
+      "comentarios": "Los índices hash de PostgreSQL se usan para comparaciones simples de igualdad. Un B-tree puede ayudar también en búsquedas con desigualdades y rangos.",
       "clasificacion": {
         "A1": [
           "A1-64"
@@ -2424,10 +2429,15 @@
         "diseño-fisico"
       ],
       "revision": {
-        "estado": "pendiente_ambiguedad",
-        "fecha": "2026-10-01",
-        "fuentes": [],
-        "observaciones": "Además de la opción marcada, «debemos crear un índice» para cada atributo frecuente es una regla demasiado absoluta: depende de selectividad, carga y coste de escritura. Pendiente de reformular y verificar todos los distractores."
+        "estado": "corregida",
+        "fecha": "2026-12-10",
+        "fuentes": [
+          {
+            "url": "https://www.postgresql.org/docs/18/indexes-types.html",
+            "referencia": "PostgreSQL 18, Index Types, B-tree y Hash"
+          }
+        ],
+        "observaciones": "Se reemplazan recomendaciones universales sobre el uso de índices por una distinción verificable en un SGBD concreto."
       }
     },
     {

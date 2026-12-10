@@ -26761,3 +26761,7 @@ Inventario y verificador superados. **12.115 con revisión registrada**, incluid
 Revisión de 3916–3920 y 12121–12123 sobre inodos UFS, concurrencia multiversión, JDBC de tipo 4, cuadro de mando integral, geometrías vectoriales, encapsulación, redes de Petri y Facade. Véase el [registro 2364](cambios-lote-2364.json). Queda pendiente el cotejo con la academia.
 
 Las **12.123 preguntas** tienen revisión individual registrada. De ellas, **11.972 están verificadas** y **151 siguen pendientes de resolución** (87 por ambigüedad y 64 por falta de fuente). El inventario y el verificador finalizaron sin errores.
+
+## Resolución de pendientes — 10 de diciembre de 2026
+
+Se resolvieron las preguntas 54 y 60 sobre autoevaluación de sistemas de categoría básica del ENS e índices en PostgreSQL. Se conservan los estados previos en el [registro de resolución](resolucion-pendientes-2026-12-10.json). Inventario y verificador superados. **11.974 verificadas y 149 pendientes**.
