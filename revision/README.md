@@ -26819,3 +26819,5 @@ Se resolvieron las preguntas 2014 y 2015 sobre la capa de Internet en TCP/IP y l
 Se resolvieron las preguntas 4996 y 5024 sobre la definición de ciudad inteligente sostenible de la UIT y la interoperabilidad de los registros electrónicos de apoderamientos. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-27.json). Inventario y verificador superados. **12.026 verificadas y 97 pendientes**.
 
 Se resolvieron las preguntas 5031 y 5038 sobre Thymeleaf y la meta de conectividad de España Digital 2026. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-28.json). Inventario y verificador superados. **12.028 verificadas y 95 pendientes**.
+
+Se resolvieron las preguntas 2828 y 5046 sobre las órdenes ministeriales y el catálogo de requisitos del PSI. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-29.json). Inventario y verificador superados. **12.030 verificadas y 93 pendientes**.
