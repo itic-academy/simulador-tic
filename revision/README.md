@@ -26641,3 +26641,9 @@ Revisión de 12016–12020 sobre el Consejo Consultivo de la AEPD, el Defensor d
 Revisión de 12021–12025 sobre DHCP, S/MIME, receta electrónica interoperable, PDF/A y procesos de MÉTRICA v3. Véase el [registro 2344](cambios-lote-2344.json). Queda pendiente el cotejo con la academia.
 
 **12.020 con revisión registrada**, incluidas 151 pendientes, y **103 sin revisar**.
+
+## Lote 2345 — 10 de diciembre de 2026
+
+Revisión de 12026–12030 sobre RDSI, Viterbi, creación de la Web, Oracle ANALYZE y almacenes de datos. Véase el [registro 2345](cambios-lote-2345.json). Queda pendiente el cotejo con la academia.
+
+**12.025 con revisión registrada**, incluidas 151 pendientes, y **98 sin revisar**.
