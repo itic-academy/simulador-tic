@@ -26841,3 +26841,5 @@ Se resolvieron las preguntas 6150 y 7104 sobre capacidad agregada de enlaces Eth
 Se resolvieron las preguntas 8418 y 8474 sobre blindaje y atenuación en cables coaxiales. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-01.json). Inventario y verificador superados. **12.048 verificadas y 75 pendientes**.
 
 Se resolvieron las preguntas 8393 y 8430 sobre las constelaciones históricas de CMMI y la designación U/UTP. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-02.json). Inventario y verificador superados. **12.050 verificadas y 73 pendientes**.
+
+Se resolvieron las preguntas 8424 y 8445 sobre la impedancia nominal de un cable de categoría 6A y la función del distribuidor de planta. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-03.json). Inventario y verificador superados. **12.052 verificadas y 71 pendientes**.
