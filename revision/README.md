@@ -26671,3 +26671,9 @@ Revisión de 12041–12045 sobre BB84, lógica de negocio, Java EE 7, PGP y meta
 Revisión de 12046–12050 sobre FIEX, Reúnete, husos UTM, informes técnicos y declaración de contratación centralizada TIC. Véase el [registro 2349](cambios-lote-2349.json). Queda pendiente el cotejo con la academia.
 
 **12.045 con revisión registrada**, incluidas 151 pendientes, y **78 sin revisar**.
+
+## Lote 2350 — 10 de diciembre de 2026
+
+Revisión de 12051–12055 sobre Mi Carpeta Ciudadana, PKCS #11, riesgo material esperado, herencia en Java y funciones de la UIT. Véase el [registro 2350](cambios-lote-2350.json). Queda pendiente el cotejo con la academia.
+
+**12.050 con revisión registrada**, incluidas 151 pendientes, y **73 sin revisar**.
