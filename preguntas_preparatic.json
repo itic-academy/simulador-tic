@@ -585265,29 +585265,74 @@
       "id": 12096,
       "bloque": 0,
       "tema": 0,
-      "texto": "En diseño orientado a objetos se utiliza el patrón Observador (en inglés, Observer), que define una dependencia uno a muchos entre un sujeto y varios observadores. Señale la respuesta correcta:",
+      "texto": "En la variante pull del patrón Observer, ¿qué ocurre después de que cambia el estado del sujeto?",
       "opciones": [
-        "Cuando el sujeto se modifica, se notifica dicha modificación. Los observadores se actualizarán sólo si se va a utilizar la información del sujeto.",
-        "Establece cuántos observadores de un sujeto van a existir para poder notificarles cualquier cambio.",
-        "La responsabilidad de actualización puede residir en los observadores tras la notificación de cambio del sujeto.",
-        "El sujeto nunca puede ser borrado."
+        "El sujeto envía siempre el estado completo en la notificación.",
+        "El sujeto crea un conjunto fijo de observadores para cada cambio.",
+        "El sujeto avisa a los observadores y estos consultan los datos que necesitan.",
+        "Los observadores eliminan el sujeto tras recibir el aviso."
       ],
       "respuesta_correcta": 2,
-      "comentarios": ""
+      "comentarios": "En pull la notificación comunica el cambio y el observador solicita al sujeto los datos pertinentes. En push el sujeto incorpora información del cambio a la notificación.",
+      "clasificacion": {
+        "A1": [
+          "A1-93"
+        ],
+        "A2": [
+          "A2-III-9"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-10",
+        "fuentes": [
+          {
+            "url": "https://www.oreilly.com/library/view/design-patterns-elements/0201633612/ch05.html",
+            "referencia": "Gamma, Helm, Johnson y Vlissides, Observer, modelos push y pull"
+          }
+        ],
+        "observaciones": "En pull la notificación comunica el cambio y el observador solicita al sujeto los datos pertinentes. En push el sujeto incorpora información del cambio a la notificación."
+      }
     },
     {
       "id": 12097,
       "bloque": 0,
       "tema": 0,
-      "texto": "¿Qué es la cohesión de un módulo?",
+      "texto": "¿Qué mide la cohesión de un módulo de software?",
       "opciones": [
         "Métrica de la calidad del software directamente proporcional al número de clases de un módulo.",
-        "Relación que existe entre elementos del mismo módulo.",
+        "El grado de relación funcional entre los elementos del mismo módulo.",
         "Fan-in.",
         "Fan-out."
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "Un módulo tiene cohesión alta cuando sus elementos colaboran en una misma responsabilidad. La dependencia entre módulos se mide mediante el acoplamiento.",
+      "clasificacion": {
+        "A1": [
+          "A1-93",
+          "A1-95"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-10",
+        "fuentes": [
+          {
+            "url": "https://administracionelectronica.gob.es/pae_Home/dam/jcr%3Ada7d91fa-d6bd-467c-be32-a72e27c603b3/METRICA_V3_Tecnicas.pdf#page=30",
+            "referencia": "MÉTRICA v3, Técnicas y Prácticas, Evaluación del diseño"
+          }
+        ],
+        "observaciones": "Un módulo tiene cohesión alta cuando sus elementos colaboran en una misma responsabilidad. La dependencia entre módulos se mide mediante el acoplamiento."
+      }
     },
     {
       "id": 12098,
@@ -585301,35 +585346,103 @@
         "Prototype"
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "Observer se incluye entre los patrones de comportamiento. Singleton y Prototype son creacionales y Proxy es estructural.",
+      "clasificacion": {
+        "A1": [
+          "A1-93"
+        ],
+        "A2": [
+          "A2-III-9"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "vigente",
+        "fecha": "2026-12-10",
+        "fuentes": [
+          {
+            "url": "https://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-9780321770462",
+            "referencia": "Índice de Design Patterns, catálogo del Gang of Four"
+          }
+        ],
+        "observaciones": "Observer se incluye entre los patrones de comportamiento. Singleton y Prototype son creacionales y Proxy es estructural."
+      }
     },
     {
       "id": 12099,
       "bloque": 0,
       "tema": 0,
-      "texto": "¿Cuál de los siguientes principios no es de los generalmente aceptados del diseño estructurado?",
+      "texto": "Según los criterios de evaluación del diseño modular de MÉTRICA v3, ¿qué combinación se busca?",
       "opciones": [
-        "Modularidad.",
-        "Dependencia modular.",
-        "Modelización conceptual.",
-        "Principio de 'caja negra'."
+        "Alta cohesión y alto acoplamiento.",
+        "Alta cohesión y bajo acoplamiento.",
+        "Baja cohesión y alto acoplamiento.",
+        "Baja cohesión y bajo acoplamiento."
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "Se busca que los elementos internos de cada módulo estén relacionados funcionalmente y que las dependencias entre módulos sean reducidas.",
+      "clasificacion": {
+        "A1": [
+          "A1-93",
+          "A1-95"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-10",
+        "fuentes": [
+          {
+            "url": "https://administracionelectronica.gob.es/pae_Home/dam/jcr%3Ada7d91fa-d6bd-467c-be32-a72e27c603b3/METRICA_V3_Tecnicas.pdf#page=30",
+            "referencia": "MÉTRICA v3, Técnicas y Prácticas, Evaluación del diseño"
+          }
+        ],
+        "observaciones": "Se busca que los elementos internos de cada módulo estén relacionados funcionalmente y que las dependencias entre módulos sean reducidas."
+      }
     },
     {
       "id": 12100,
       "bloque": 0,
       "tema": 0,
-      "texto": "Los patrones de comportamiento definidos por el 'Gang of Four' posibilitan:",
+      "texto": "¿Qué cuestión abordan los patrones de comportamiento del catálogo del Gang of Four?",
       "opciones": [
-        "Tratar la manera en que los objetos se conectan con otros objetos, los combinan y forman estructuras mayores, asegurando estabilidad en las conexiones.",
-        "Tratar a los objetos que manejan tipos particulares de acciones y llamadas entre los diferentes objetos dentro de un programa.",
-        "Definir cómo puede crearse un objeto aislando los detalles de la creación del objeto.",
-        "Proveer de interfaces unificadas para hacer de intermediarios entre un cliente y una interfaz."
+        "La composición estructural de clases y objetos.",
+        "La distribución del comportamiento y de las responsabilidades entre clases y objetos.",
+        "La creación de instancias de objetos.",
+        "La definición del esquema físico de almacenamiento."
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "Los patrones de comportamiento organizan la colaboración y la asignación de responsabilidades. Los creacionales abordan la instanciación y los estructurales, la composición.",
+      "clasificacion": {
+        "A1": [
+          "A1-93"
+        ],
+        "A2": [
+          "A2-III-9"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-10",
+        "fuentes": [
+          {
+            "url": "https://www.informit.com/articles/article.aspx?p=1327762",
+            "referencia": "Gamma, Helm, Johnson y Vlissides, clasificación de patrones"
+          }
+        ],
+        "observaciones": "Los patrones de comportamiento organizan la colaboración y la asignación de responsabilidades. Los creacionales abordan la instanciación y los estructurales, la composición."
+      }
     },
     {
       "id": 12101,

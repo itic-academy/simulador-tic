@@ -26725,3 +26725,9 @@ Inventario y verificador superados. **12.085 con revisión registrada**, incluid
 Revisión de 12091–12095 sobre integridad referencial, WebLogic Server, interfaces de MÉTRICA v3, canales de Hyperledger Fabric y abstracción. Se corrigió la atribución a Corda y se preguntó por la función documentada de los canales de Fabric. Véase el [registro 2358](cambios-lote-2358.json). Queda pendiente el cotejo con la academia.
 
 Inventario y verificador superados. **12.090 con revisión registrada**, incluidas 151 pendientes, y **33 sin revisar**.
+
+## Lote 2359 — 10 de diciembre de 2026
+
+Revisión de 12096–12100 sobre Observer, cohesión, acoplamiento y patrones de comportamiento. Se concretó la variante pull de Observer y se sustituyó la lista genérica de principios de diseño por los criterios de evaluación de MÉTRICA v3. Véase el [registro 2359](cambios-lote-2359.json). Queda pendiente el cotejo con la academia.
+
+Inventario y verificador superados. **12.095 con revisión registrada**, incluidas 151 pendientes, y **28 sin revisar**.
