@@ -26799,3 +26799,5 @@ Se resolvieron las preguntas 1299 y 1403 sobre edX y versionado semántico. Véa
 Se resolvieron las preguntas 2016 y 2187 sobre el objetivo de punto de recuperación y el origen de FreeBSD. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-17.json). Inventario y verificador superados. **12.006 verificadas y 117 pendientes**.
 
 Se resolvieron las preguntas 2036 y 2204 sobre GGSN en GPRS y la sentencia EXEC en JCL. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-18.json). Inventario y verificador superados. **12.008 verificadas y 115 pendientes**.
+
+Se resolvieron las preguntas 2121 y 2157 sobre autenticación de pagos mediante EMV 3-D Secure y alcance de ANSI/TIA-942-C. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-19.json). Inventario y verificador superados. **12.010 verificadas y 113 pendientes**.
