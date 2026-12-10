@@ -26743,3 +26743,9 @@ Inventario y verificador superados. **12.100 con revisión registrada**, incluid
 Revisión de 12106–12110 sobre módulos, wireframes, tipos abstractos de datos, programación declarativa y clases e instancias de Java. Se corrigió la restricción injustificada de los TAD a datos simples y se sustituyó el enunciado ambiguo sobre clases por una pregunta referida a Java. Véase el [registro 2361](cambios-lote-2361.json). Queda pendiente el cotejo con la academia.
 
 Inventario y verificador superados. **12.105 con revisión registrada**, incluidas 151 pendientes, y **18 sin revisar**.
+
+## Lote 2362 — 10 de diciembre de 2026
+
+Revisión de 12111–12115 sobre acoplamiento por contenido, programación orientada a aspectos, arquitecturas de referencia, fan-out y herencia en Java. Se corrigió la afirmación de que cualquier cambio se hereda de inmediato y se concretó la función de la arquitectura de referencia. Véase el [registro 2362](cambios-lote-2362.json). Queda pendiente el cotejo con la academia.
+
+Inventario y verificador superados. **12.110 con revisión registrada**, incluidas 151 pendientes, y **13 sin revisar**.

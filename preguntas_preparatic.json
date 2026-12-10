@@ -585809,21 +585809,43 @@
       "id": 12111,
       "bloque": 0,
       "tema": 0,
-      "texto": "En Diseño estructurado, ¿cuál de los siguientes presenta un mayor grado de acoplamiento entre módulos?",
+      "texto": "En diseño estructurado, ¿cómo se denomina el acoplamiento que se produce cuando un módulo accede directamente a datos internos de otro?",
       "opciones": [
         "Acoplamiento por contenido.",
-        "Acoplamiento por estampado.",
-        "Acoplamiento externo.",
+        "Acoplamiento de marca.",
+        "Acoplamiento de datos.",
         "Acoplamiento de control."
       ],
       "respuesta_correcta": 0,
-      "comentarios": ""
+      "comentarios": "Al depender del contenido interno de otro módulo, se rompe la separación que proporciona su interfaz y aumentan las repercusiones de cambios internos.",
+      "clasificacion": {
+        "A1": [
+          "A1-93",
+          "A1-95"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-10",
+        "fuentes": [
+          {
+            "url": "https://administracionelectronica.gob.es/pae_Home/dam/jcr%3Ada7d91fa-d6bd-467c-be32-a72e27c603b3/METRICA_V3_Tecnicas.pdf#page=30",
+            "referencia": "MÉTRICA v3, Evaluación del diseño, grados de acoplamiento"
+          }
+        ],
+        "observaciones": "Al depender del contenido interno de otro módulo, se rompe la separación que proporciona su interfaz y aumentan las repercusiones de cambios internos."
+      }
     },
     {
       "id": 12112,
       "bloque": 0,
       "tema": 0,
-      "texto": "Indique cómo se denomina el paradigma de programación que facilita la modularidad, permitiendo incorporar utilidades transversales al código sin modificarlo:",
+      "texto": "¿Qué paradigma permite modularizar funcionalidades transversales, como el registro de operaciones, que afectan a distintas clases o módulos?",
       "opciones": [
         "Programación funcional",
         "Programación orientada a aspectos",
@@ -585831,49 +585853,137 @@
         "Programación conexionista"
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "La programación orientada a aspectos permite definir esas funcionalidades en aspectos. En AspectJ, un pointcut selecciona los puntos de ejecución en los que se aplica el comportamiento asociado.",
+      "clasificacion": {
+        "A1": [
+          "A1-67",
+          "A1-93"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-10",
+        "fuentes": [
+          {
+            "url": "https://eclipse.dev/aspectj/doc/released/faq.html",
+            "referencia": "AspectJ FAQ, Basic AOP and AspectJ Concepts"
+          }
+        ],
+        "observaciones": "La programación orientada a aspectos permite definir esas funcionalidades en aspectos. En AspectJ, un pointcut selecciona los puntos de ejecución en los que se aplica el comportamiento asociado."
+      }
     },
     {
       "id": 12113,
       "bloque": 0,
       "tema": 0,
-      "texto": "¿Cuál de los siguientes no sería un motivo que fomentara la generación de arquitecturas de referencia en la ingeniería del software?",
+      "texto": "¿Qué función cumple una arquitectura de referencia para una familia de sistemas del mismo dominio?",
       "opciones": [
-        "Los desarrolladores futuros tienen que entender cómo programar las aplicaciones futuras en ese dominio.",
-        "La comunidad de usuarios desea intercambiar componentes e interoperar entre sistemas.",
-        "Hay potenciales clientes que necesitan una base cierta para comparar entre sistemas.",
-        "Los aspectos clave de un dominio de aplicación permanecen invariantes en el tiempo."
+        "Fija la implementación final de todos los sistemas.",
+        "Sustituye los requisitos de cada producto.",
+        "Limita la interoperabilidad a sistemas con código idéntico.",
+        "Define una base común de elementos e interfaces a partir de la cual se derivan arquitecturas concretas."
       ],
       "respuesta_correcta": 3,
-      "comentarios": ""
+      "comentarios": "La arquitectura de referencia recoge aspectos compartidos y permite adaptar la arquitectura a los requisitos de cada sistema. Las interfaces comunes pueden facilitar la reutilización y la interoperabilidad.",
+      "clasificacion": {
+        "A1": [
+          "A1-92"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-10",
+        "fuentes": [
+          {
+            "url": "https://insights.sei.cmu.edu/documents/1960/2000_004_001_13679.pdf#page=13",
+            "referencia": "SEI, Using the Architecture Tradeoff Analysis Method to Evaluate a Reference Architecture, §2.2"
+          }
+        ],
+        "observaciones": "La arquitectura de referencia recoge aspectos compartidos y permite adaptar la arquitectura a los requisitos de cada sistema. Las interfaces comunes pueden facilitar la reutilización y la interoperabilidad."
+      }
     },
     {
       "id": 12114,
       "bloque": 0,
       "tema": 0,
-      "texto": "El FAN OUT es:",
+      "texto": "En un diagrama de estructura de software, ¿qué mide el fan-out de un módulo?",
       "opciones": [
         "Un indicador de cuantos módulos controlan directamente un determinado módulo.",
-        "Una medida del número de módulos controlados directamente por otro módulo.",
+        "El número de módulos subordinados directos.",
         "Un indicador de los módulos de función única que pueden ser reutilizados.",
         "Un reflejo de la especificación de requerimientos del sistema."
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "El fan-out cuenta los módulos que dependen directamente del módulo en el diagrama. El fan-in cuenta los módulos que lo llaman directamente.",
+      "clasificacion": {
+        "A1": [
+          "A1-93"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-10",
+        "fuentes": [
+          {
+            "url": "https://vtda.org/books/Computing/Programming/StructuredDesign_EdwardYourdonLarryConstantine.pdf#page=172",
+            "referencia": "Yourdon y Constantine, Structured Design, §9.2, Span of control"
+          }
+        ],
+        "observaciones": "El fan-out cuenta los módulos que dependen directamente del módulo en el diagrama. El fan-in cuenta los módulos que lo llaman directamente."
+      }
     },
     {
       "id": 12115,
       "bloque": 0,
       "tema": 0,
-      "texto": "Según el paradigma de Orientación a Objetos, la herencia posibilita que:",
+      "texto": "En Java, ¿cuál de estas afirmaciones sobre la herencia de una clase es correcta?",
       "opciones": [
-        "Cualquier cambio en los datos y operaciones contenidas dentro de una superclase es heredado inmediatamente por todas las subclases que se derivan de la superclase.",
-        "Cualquier cambio en las operaciones y datos de la superclase no se refleja en todas las subclases.",
-        "Cualquier cambio en una de las subclases que se heredan de la superclase se refleja en sus clases hermanas.",
-        "En el paradigma de Orientación a Objetos no existe la herencia."
+        "Una subclase puede heredar campos y métodos de su superclase conforme a las reglas de acceso y de herencia.",
+        "Los miembros privados de la superclase se heredan siempre.",
+        "Una subclase hereda los constructores de su superclase.",
+        "Los miembros nuevos de una subclase pasan automáticamente a sus clases hermanas."
       ],
       "respuesta_correcta": 0,
-      "comentarios": ""
+      "comentarios": "Java aplica reglas de acceso y de herencia a los miembros. Los miembros privados de la superclase y sus constructores quedan fuera de lo que hereda la subclase.",
+      "clasificacion": {
+        "A1": [
+          "A1-67",
+          "A1-89"
+        ],
+        "A2": [
+          "A2-III-9"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-10",
+        "fuentes": [
+          {
+            "url": "https://docs.oracle.com/en/java/javase/26/docs/specs/jls/jls-8.html",
+            "referencia": "Java Language Specification, capítulo 8, miembros de clase y herencia"
+          }
+        ],
+        "observaciones": "Java aplica reglas de acceso y de herencia a los miembros. Los miembros privados de la superclase y sus constructores quedan fuera de lo que hereda la subclase."
+      }
     },
     {
       "id": 12116,
