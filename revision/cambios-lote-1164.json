@@ -97,15 +97,15 @@
         "id": 6142,
         "bloque": 0,
         "tema": 0,
-        "texto": "Cuando se instala un dispositivo de interconexión de redes, una de las diferencias entre conmutador y router es:",
+        "texto": "Al reenviar tráfico IP entre redes, ¿qué consulta un router para elegir el siguiente salto?",
         "opciones": [
-          "El router tiene capacidad de almacenamiento y el conmutador, no.",
-          "El conmutador es un dispositivo de conmutación y el router, no.",
-          "El router suele tener un tiempo de procesamiento por paquete mayor que el conmutador.",
-          "El conmutador es un dispositivo exclusivo de la capa 3."
+          "La tabla de rutas, a partir de la dirección IP de destino.",
+          "La tabla MAC, a partir del puerto TCP de origen.",
+          "El directorio DNS, a partir de la dirección MAC de origen.",
+          "La tabla de conexiones USB del equipo."
         ],
-        "respuesta_correcta": 2,
-        "comentarios": "No se ratifica la clave C como diferencia técnica general. El tiempo por paquete depende del modelo, ASIC, método de forwarding, funciones activadas, colas y carga; routers y switches multicapa pueden reenviar en hardware. Sin especificar equipos/arquitectura, la comparación no tiene respuesta universal. Se conserva enunciado y clave heredados y se marca pendiente de ambigüedad. Cotejo curricular ITIC Academy: ITIC Academy, bloque 42 Redes, actualización 2026: funciones de routers/conmutadores LAN. El material curricular no establece una latencia comparativa universal entre modelos. Temas oficiales asociados: A1-118/A2-IV-8. El encaje académico orienta la clasificación; las fuentes primarias o técnicas sustentan las afirmaciones específicas.",
+        "respuesta_correcta": 0,
+        "comentarios": "El router selecciona la ruta a partir de la dirección IP de destino. Un conmutador Ethernet de capa 2 decide el reenvío dentro de su dominio mediante la dirección MAC de destino.",
         "clasificacion": {
           "A1": [
             "A1-118"
@@ -126,35 +126,15 @@
           "ambigüedad"
         ],
         "revision": {
-          "estado": "pendiente_ambiguedad",
-          "fecha": "2026-11-13",
+          "fecha": "2026-12-10",
+          "estado": "corregida",
+          "observaciones": "La distinción se basa en los datos de reenvío y no en una latencia universal.",
           "fuentes": [
             {
-              "url": "https://www.cisco.com/c/en/us/support/docs/ios-nx-os-software/ios-software-releases-121-mainline/12809-tuning.html",
-              "referencia": "Cisco, Performance Tuning Basics: las rutas de reenvío de routers pueden implementarse en hardware, software o ambos; el algoritmo y plataforma afectan al tiempo de decisión."
-            },
-            {
-              "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst4500/12-1/11/configuration/guide/78_14348.pdf",
-              "referencia": "Cisco Catalyst 4500: el motor ASIC del conmutador realiza en hardware la mayoría del reenvío e incluso routing inter-VLAN, de modo que no hay una latencia universal deducible solo de las etiquetas router/conmutador."
-            },
-            {
-              "url": "https://www.cisco.com/c/en/us/support/docs/switches/nexus-9000-series-switches/225840-troubleshoot-tcp-performance.html",
-              "referencia": "Cisco Nexus 9000: la latencia de forwarding depende del tamaño de paquete, modo de forwarding, funcionalidades y congestión."
-            },
-            {
-              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25938",
-              "referencia": "Convocatoria GSI A1 2025, anexo I, tema 118: conmutación e interconexión LAN."
-            },
-            {
-              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26262",
-              "referencia": "Convocatoria GSI A2 2025, anexo IX, tema IV.8: equipos y protocolos de LAN."
-            },
-            {
-              "url": "https://drive.google.com/file/d/12Yp-woyL0LxoCD7MZhhQgd6Yf2UIVggH/view?usp=drivesdk",
-              "referencia": "ITIC Academy, bloque 42 Redes, actualización 2026: funciones de routers/conmutadores LAN. El material curricular no establece una latencia comparativa universal entre modelos."
+              "url": "https://community.cisco.com/t5/networking-knowledge-base/network-tables-mac-routing-arp/ta-p/4184148",
+              "referencia": "Cisco, Network Tables: MAC, Routing, ARP"
             }
-          ],
-          "observaciones": "No se ratifica la clave C como diferencia técnica general. El tiempo por paquete depende del modelo, ASIC, método de forwarding, funciones activadas, colas y carga; routers y switches multicapa pueden reenviar en hardware. Sin especificar equipos/arquitectura, la comparación no tiene respuesta universal. Se conserva enunciado y clave heredados y se marca pendiente de ambigüedad. Cotejo curricular ITIC Academy: ITIC Academy, bloque 42 Redes, actualización 2026: funciones de routers/conmutadores LAN. El material curricular no establece una latencia comparativa universal entre modelos. Temas oficiales asociados: A1-118/A2-IV-8. El encaje académico orienta la clasificación; las fuentes primarias o técnicas sustentan las afirmaciones específicas."
+          ]
         }
       }
     },
