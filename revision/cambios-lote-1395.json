@@ -213,15 +213,15 @@
         "id": 7299,
         "bloque": 0,
         "tema": 0,
-        "texto": "Las herramientas de administración de datos de un SGBD:",
+        "texto": "¿Qué utilidad de PostgreSQL crea una copia lógica coherente de una sola base de datos mientras otros usuarios pueden seguir accediendo a ella?",
         "opciones": [
-          "Están entre las facilidades de usuario y el sistema central de transformación de datos",
-          "Tienen como interfaces LDU y LD",
-          "Tienen como interfaces LD y LD-I",
-          "Están entre el usuario y el sistema central de transformación de datos"
+          "pg_dump.",
+          "pg_ctl.",
+          "createdb.",
+          "vacuumdb."
         ],
         "respuesta_correcta": 0,
-        "comentarios": "Pendiente de ambigüedad. No se certifica la opción A. La descripción parece referirse a un diagrama funcional antiguo de arquitectura SGBD, pero no identifica el modelo/edición y las opciones con siglas LDU, LD y LD-I carecen de expansión. Las referencias ANSI/SPARC consultadas confirman que hay componentes de administración, interfaces y transformación, pero no permiten mapear sin contexto esta formulación exacta a una sola opción. Se conserva pregunta y clave original sin marcar como verificada; hace falta la fuente docente o el diagrama de origen para resolverla. Cotejo curricular ITIC Academy/Drive: ITIC Academy, tema 29 Sistemas de Gestión de Bases de Datos, edición 2026. Cotejo curricular general de SGBD (A1-63/A2-II-5). El material disponible no identifica las siglas LDU, LD y LD-I de la pregunta; no resuelve la ambigüedad de su arquitectura ni autoriza a confirmar la clave.",
+        "comentarios": "pg_dump exporta una sola base de datos en una instantánea coherente aunque haya actividad concurrente. pg_dumpall se usa para abarcar todas las bases de una instancia y los objetos globales.",
         "clasificacion": {
           "A1": [
             "A1-63"
@@ -240,19 +240,15 @@
           "arquitectura funcional"
         ],
         "revision": {
-          "estado": "pendiente_ambiguedad",
-          "fecha": "2026-11-15",
+          "fecha": "2026-12-10",
+          "estado": "corregida",
+          "observaciones": "Se sustituye el diagrama funcional no identificado por una herramienta administrativa documentada.",
           "fuentes": [
             {
-              "url": "https://www.govinfo.gov/content/pkg/GOVPUB-C13-f55f11d78745e6c51f75a39a44913f22/pdf/GOVPUB-C13-f55f11d78745e6c51f75a39a44913f22.pdf",
-              "referencia": "NBS Special Publication, “Reference Model for DBMS Standardization: Database Architecture Framework Task Group of ANSI/X3/SPARC”: presenta un marco funcional ANSI/SPARC con componentes administrativos, procesadores de esquemas, metadatos, transformación de datos e interfaces de usuario. Sin embargo, el banco no cita ese diagrama/edición y sus siglas “LDU”, “LD” y “LD-I” no se definen; la fuente no permite asignar de forma inequívoca la opción A ni descartar otras lecturas."
-            },
-            {
-              "url": "https://drive.google.com/file/d/1-wKuG48GY5sRyLdbCrJU5gWxyILwNiqJ/view?usp=drivesdk",
-              "referencia": "ITIC Academy, tema 29 Sistemas de Gestión de Bases de Datos, edición 2026; cotejo: Cotejo curricular general de SGBD (A1-63/A2-II-5). El material disponible no identifica las siglas LDU, LD y LD-I de la pregunta; no resuelve la ambigüedad de su arquitectura ni autoriza a confirmar la clave."
+              "url": "https://www.postgresql.org/docs/18/app-pgdump.html",
+              "referencia": "PostgreSQL 18, pg_dump"
             }
-          ],
-          "observaciones": "Pendiente de ambigüedad. No se certifica la opción A. La descripción parece referirse a un diagrama funcional antiguo de arquitectura SGBD, pero no identifica el modelo/edición y las opciones con siglas LDU, LD y LD-I carecen de expansión. Las referencias ANSI/SPARC consultadas confirman que hay componentes de administración, interfaces y transformación, pero no permiten mapear sin contexto esta formulación exacta a una sola opción. Se conserva pregunta y clave original sin marcar como verificada; hace falta la fuente docente o el diagrama de origen para resolverla. Cotejo curricular ITIC Academy/Drive: ITIC Academy, tema 29 Sistemas de Gestión de Bases de Datos, edición 2026. Cotejo curricular general de SGBD (A1-63/A2-II-5). El material disponible no identifica las siglas LDU, LD y LD-I de la pregunta; no resuelve la ambigüedad de su arquitectura ni autoriza a confirmar la clave."
+          ]
         }
       }
     },
