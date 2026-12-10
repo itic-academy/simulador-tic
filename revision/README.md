@@ -26755,3 +26755,9 @@ Inventario y verificador superados. **12.110 con revisión registrada**, incluid
 Revisión de 12116–12120 sobre Observer, cohesión coincidental, acoplamiento de marca, principios de Wasserman e IEW. IEW queda identificado como herramienta CASE histórica. Véase el [registro 2363](cambios-lote-2363.json). Queda pendiente el cotejo con la academia.
 
 Inventario y verificador superados. **12.115 con revisión registrada**, incluidas 151 pendientes, y **8 sin revisar**.
+
+## Lote 2364 — 10 de diciembre de 2026
+
+Revisión de 3916–3920 y 12121–12123 sobre inodos UFS, concurrencia multiversión, JDBC de tipo 4, cuadro de mando integral, geometrías vectoriales, encapsulación, redes de Petri y Facade. Véase el [registro 2364](cambios-lote-2364.json). Queda pendiente el cotejo con la academia.
+
+Las **12.123 preguntas** tienen revisión individual registrada. De ellas, **11.972 están verificadas** y **151 siguen pendientes de resolución** (87 por ambigüedad y 64 por falta de fuente). El inventario y el verificador finalizaron sin errores.

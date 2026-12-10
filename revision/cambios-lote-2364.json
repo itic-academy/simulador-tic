@@ -1,0 +1,436 @@
+{
+  "fecha": "2026-12-10",
+  "alcance": "IDs 3916–12123; revisión individual con fuentes y pendientes explícitos.",
+  "cambios": [
+    {
+      "id": 3916,
+      "original": {
+        "id": 3916,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "En un sistema operativo Unix System V, ¿qué tipo de información contiene un nodo-i?",
+        "opciones": [
+          "Información sobre el tamaño y nombre del sistema de ficheros",
+          "Información sobre los derechos de acceso al fichero",
+          "Datos del usuario",
+          "Información sobre los usuarios del fichero"
+        ],
+        "respuesta_correcta": 1,
+        "comentarios": ""
+      },
+      "actualizada": {
+        "id": 3916,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "¿Qué dato se almacena en el inodo de un fichero en UFS de Solaris?",
+        "opciones": [
+          "El nombre con el que aparece en su directorio.",
+          "Los bits de permisos de lectura, escritura y ejecución.",
+          "El contenido completo de cualquier fichero.",
+          "La lista de usuarios que han leído el fichero."
+        ],
+        "respuesta_correcta": 1,
+        "comentarios": "El inodo de UFS contiene metadatos como el modo de acceso, el propietario y el tamaño. El nombre se asocia al número de inodo mediante una entrada de directorio.",
+        "clasificacion": {
+          "A1": [
+            "A1-60"
+          ],
+          "A2": [
+            "A2-II-3"
+          ],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [],
+        "revision": {
+          "estado": "corregida",
+          "fecha": "2026-12-10",
+          "fuentes": [
+            {
+              "url": "https://docs.oracle.com/cd/E19120-01/open.solaris/819-2723/6n50a1nfu/index.html",
+              "referencia": "Oracle Solaris, UFS File System, Inodes"
+            }
+          ],
+          "observaciones": "El inodo de UFS contiene metadatos como el modo de acceso, el propietario y el tamaño. El nombre se asocia al número de inodo mediante una entrada de directorio."
+        }
+      }
+    },
+    {
+      "id": 3917,
+      "original": {
+        "id": 3917,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "Entre las capacidades que deben ser consideradas por el Administrador de una base de datos para evaluar la seguridad e integridad de los datos de un SGBD, no se encuentra...",
+        "opciones": [
+          "Control de concurrencia",
+          "Control de herencia",
+          "Control de acceso",
+          "Las facilidades de cifrado"
+        ],
+        "respuesta_correcta": 1,
+        "comentarios": ""
+      },
+      "actualizada": {
+        "id": 3917,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "¿Qué mecanismo utiliza PostgreSQL para que una consulta lea una instantánea coherente mientras otras transacciones modifican los datos?",
+        "opciones": [
+          "Control de concurrencia multiversión (MVCC).",
+          "Herencia de tablas.",
+          "Autenticación por contraseña.",
+          "Cifrado del transporte."
+        ],
+        "respuesta_correcta": 0,
+        "comentarios": "MVCC permite que cada operación vea una versión de los datos conforme a su nivel de aislamiento. Así gestiona el acceso concurrente y evita que una lectura vea cambios sin confirmar.",
+        "clasificacion": {
+          "A1": [
+            "A1-63"
+          ],
+          "A2": [
+            "A2-III-4"
+          ],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [],
+        "revision": {
+          "estado": "corregida",
+          "fecha": "2026-12-10",
+          "fuentes": [
+            {
+              "url": "https://www.postgresql.org/docs/17/mvcc-intro.html",
+              "referencia": "PostgreSQL 17, control de concurrencia multiversión"
+            }
+          ],
+          "observaciones": "MVCC permite que cada operación vea una versión de los datos conforme a su nivel de aislamiento. Así gestiona el acceso concurrente y evita que una lectura vea cambios sin confirmar."
+        }
+      }
+    },
+    {
+      "id": 3918,
+      "original": {
+        "id": 3918,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "Dentro de los estándares de conectividad JDBC, señale la respuesta correcta, se considera driver:",
+        "opciones": [
+          "tipo 1: a los controladores utilizan un protocolo de red y middleware para comunicarse con un servidor. El servidor convierte el protocolo en llamadas propias del motor del Sistema Gestor de Base de Datos SGBD",
+          "tipo 2: al puente JDBC-ODBC, empleando la interfaz Java nativa (MI) para llamar a funciones ODBC desde el controlador JDBC",
+          "tipo 3: al driver escrito parte en java que hace llamadas al API nativa del SGBD",
+          "tipo 4: al driver nativo escrito completamente en java, específico para cada SGBD"
+        ],
+        "respuesta_correcta": 3,
+        "comentarios": ""
+      },
+      "actualizada": {
+        "id": 3918,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "¿Qué caracteriza a un controlador JDBC de tipo 4, como Oracle JDBC Thin?",
+        "opciones": [
+          "Delega la comunicación en un servidor de middleware que traduce las peticiones.",
+          "Funciona como un puente entre JDBC y ODBC.",
+          "Llama a bibliotecas nativas del cliente del SGBD.",
+          "Está escrito en Java y se conecta directamente mediante el protocolo de red del SGBD."
+        ],
+        "respuesta_correcta": 3,
+        "comentarios": "Un controlador tipo 4 implementa el protocolo del servidor en Java. Oracle Thin permite conectarse directamente, sin instalar las bibliotecas nativas de Oracle en el cliente.",
+        "clasificacion": {
+          "A1": [
+            "A1-63",
+            "A1-67"
+          ],
+          "A2": [
+            "A2-II-5"
+          ],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [],
+        "revision": {
+          "estado": "corregida",
+          "fecha": "2026-12-10",
+          "fuentes": [
+            {
+              "url": "https://docs.oracle.com/en/database/oracle/oracle-database/26/jjdbc/introducing-JDBC.html",
+              "referencia": "Oracle Database, Introducing JDBC, Thin y OCI"
+            }
+          ],
+          "observaciones": "Un controlador tipo 4 implementa el protocolo del servidor en Java. Oracle Thin permite conectarse directamente, sin instalar las bibliotecas nativas de Oracle en el cliente."
+        }
+      }
+    },
+    {
+      "id": 3919,
+      "original": {
+        "id": 3919,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "¿Cuál de las siguientes afirmaciones hace referencia al tipo de Cuadro de Mandos Balanced Scorecard?",
+        "opciones": [
+          "Muestra información a nivel estratégico, orientada a la consecución de objetivos.",
+          "Únicamente utilizan indicadores clave de rendimiento (KPI).",
+          "No utilizan indicadores orientados a objetivos (KGI).",
+          "Todas las anteriores."
+        ],
+        "respuesta_correcta": 0,
+        "comentarios": ""
+      },
+      "actualizada": {
+        "id": 3919,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "¿Qué caracteriza al cuadro de mando integral de Kaplan y Norton?",
+        "opciones": [
+          "Vincula indicadores financieros y no financieros con los objetivos estratégicos.",
+          "Mide exclusivamente la rentabilidad contable.",
+          "Agrupa indicadores operativos sin relación con la estrategia.",
+          "Sustituye los objetivos estratégicos por un inventario de aplicaciones."
+        ],
+        "respuesta_correcta": 0,
+        "comentarios": "El cuadro de mando relaciona la estrategia con medidas de resultados financieros, clientes, procesos internos y aprendizaje y crecimiento.",
+        "clasificacion": {
+          "A1": [
+            "A1-33"
+          ],
+          "A2": [
+            "A2-II-4"
+          ],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [],
+        "revision": {
+          "estado": "corregida",
+          "fecha": "2026-12-10",
+          "fuentes": [
+            {
+              "url": "https://hbr.org/2005/07/the-balanced-scorecard-measures-that-drive-performance",
+              "referencia": "Kaplan y Norton, The Balanced Scorecard: Measures That Drive Performance"
+            }
+          ],
+          "observaciones": "El cuadro de mando relaciona la estrategia con medidas de resultados financieros, clientes, procesos internos y aprendizaje y crecimiento."
+        }
+      }
+    },
+    {
+      "id": 3920,
+      "original": {
+        "id": 3920,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "¿Cúal de los modelos de datos de Sistemas de Información Geográfica es más adecuado para representar líneas con precisión y superficies rellenas?",
+        "opciones": [
+          "Modelo Ráster.",
+          "Modelo Vectorial.",
+          "Modelo Ráster y Modelo Vectorial.",
+          "El modelo Ráster para líneas y el modelo Vectorial para superficies."
+        ],
+        "respuesta_correcta": 1,
+        "comentarios": ""
+      },
+      "actualizada": {
+        "id": 3920,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "¿Qué modelo de datos SIG representa carreteras mediante secuencias de coordenadas y parcelas como polígonos delimitados por anillos?",
+        "opciones": [
+          "Modelo ráster.",
+          "Modelo vectorial.",
+          "Modelo tabular sin geometría.",
+          "Modelo de imagen sin georreferenciar."
+        ],
+        "respuesta_correcta": 1,
+        "comentarios": "El modelo vectorial expresa trazados y límites mediante geometrías como LineString y Polygon. El ráster representa el espacio como una cuadrícula de celdas.",
+        "clasificacion": {
+          "A1": [
+            "A1-74"
+          ],
+          "A2": [],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [],
+        "revision": {
+          "estado": "corregida",
+          "fecha": "2026-12-10",
+          "fuentes": [
+            {
+              "url": "https://docs.ogc.org/is/06-103r4/06-103r4.pdf",
+              "referencia": "OGC Simple Feature Access 1.2.1, LineString y Polygon"
+            }
+          ],
+          "observaciones": "El modelo vectorial expresa trazados y límites mediante geometrías como LineString y Polygon. El ráster representa el espacio como una cuadrícula de celdas."
+        }
+      }
+    },
+    {
+      "id": 12121,
+      "original": {
+        "id": 12121,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "En el diseño orientado a objetos, la ocultación del estado o de los datos miembro de un objeto, de forma que sólo es posible modificar los mismos mediante los métodos definidos para dicho objeto, se conoce como:",
+        "opciones": [
+          "Abstracción.",
+          "Polimorfismo.",
+          "Herencia.",
+          "Encapsulamiento."
+        ],
+        "respuesta_correcta": 3,
+        "comentarios": ""
+      },
+      "actualizada": {
+        "id": 12121,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "¿Qué principio de orientación a objetos consiste en ocultar el estado interno y controlar su acceso mediante la interfaz pública del objeto?",
+        "opciones": [
+          "Abstracción.",
+          "Polimorfismo.",
+          "Herencia.",
+          "Encapsulamiento."
+        ],
+        "respuesta_correcta": 3,
+        "comentarios": "La encapsulación permite que el objeto controle las operaciones con las que otros componentes consultan o cambian su estado.",
+        "clasificacion": {
+          "A1": [
+            "A1-89",
+            "A1-93"
+          ],
+          "A2": [
+            "A2-III-9"
+          ],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [],
+        "revision": {
+          "estado": "corregida",
+          "fecha": "2026-12-10",
+          "fuentes": [
+            {
+              "url": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/object-oriented-programming",
+              "referencia": "Microsoft Learn, orientación a objetos, encapsulación"
+            }
+          ],
+          "observaciones": "La encapsulación permite que el objeto controle las operaciones con las que otros componentes consultan o cambian su estado."
+        }
+      }
+    },
+    {
+      "id": 12122,
+      "original": {
+        "id": 12122,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "Para el análisis de sistemas en tiempo real no se usan:",
+        "opciones": [
+          "Modelos matemáticos.",
+          "Diagramas de bloques.",
+          "Redes de Petri.",
+          "Dominios distribuidos de Halm."
+        ],
+        "respuesta_correcta": 3,
+        "comentarios": ""
+      },
+      "actualizada": {
+        "id": 12122,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "¿Qué modelo permite representar eventos concurrentes mediante plazas y transiciones, incorporando tiempos en sus variantes temporizadas?",
+        "opciones": [
+          "Diagrama entidad-relación.",
+          "Árbol de decisión.",
+          "Red de Petri.",
+          "Diagrama de despliegue."
+        ],
+        "respuesta_correcta": 2,
+        "comentarios": "Las redes de Petri representan el estado mediante marcas en plazas y su evolución mediante el disparo de transiciones. Las variantes temporizadas añaden restricciones o demoras.",
+        "clasificacion": {
+          "A1": [
+            "A1-90"
+          ],
+          "A2": [],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [],
+        "revision": {
+          "estado": "corregida",
+          "fecha": "2026-12-10",
+          "fuentes": [
+            {
+              "url": "https://www-inst.eecs.berkeley.edu/~ee249/fa07/discussions/PetriNets-Murata.pdf",
+              "referencia": "Tadao Murata, Petri Nets: Properties, Analysis and Applications, redes temporizadas"
+            }
+          ],
+          "observaciones": "Las redes de Petri representan el estado mediante marcas en plazas y su evolución mediante el disparo de transiciones. Las variantes temporizadas añaden restricciones o demoras."
+        }
+      }
+    },
+    {
+      "id": 12123,
+      "original": {
+        "id": 12123,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "El patrón de diseño estructural (de la lista Gang of Four) que proporciona una interfaz unificada simple para acceder a una interfaz o grupo de interfaces de un subsistema es:",
+        "opciones": [
+          "Objeto compuesto (Composite).",
+          "Adaptador (Adapter).",
+          "Decorador (Decorator).",
+          "Fachada (Facade)."
+        ],
+        "respuesta_correcta": 3,
+        "comentarios": ""
+      },
+      "actualizada": {
+        "id": 12123,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "¿Qué patrón estructural del Gang of Four ofrece una interfaz de alto nivel que simplifica el uso de un subsistema?",
+        "opciones": [
+          "Objeto compuesto (Composite).",
+          "Adaptador (Adapter).",
+          "Decorador (Decorator).",
+          "Fachada (Facade)."
+        ],
+        "respuesta_correcta": 3,
+        "comentarios": "Facade ofrece un punto de acceso simplificado a las operaciones de varios componentes del subsistema.",
+        "clasificacion": {
+          "A1": [
+            "A1-93"
+          ],
+          "A2": [
+            "A2-III-9"
+          ],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [],
+        "revision": {
+          "estado": "corregida",
+          "fecha": "2026-12-10",
+          "fuentes": [
+            {
+              "url": "https://www.oreilly.com/library/view/design-patterns-elements/0201633612/ch04.html",
+              "referencia": "Gamma, Helm, Johnson y Vlissides, Structural Patterns, Facade"
+            }
+          ],
+          "observaciones": "Facade ofrece un punto de acceso simplificado a las operaciones de varios componentes del subsistema."
+        }
+      }
+    }
+  ]
+}
