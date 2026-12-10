@@ -26581,3 +26581,9 @@ Revisión de 11966–11970 sobre UML, valores ágiles, regresión en MÉTRICA v3
 Revisión de 11971–11975 sobre el bucle de abonado, gNodeB, phpBB, el Tratado de París y el objeto de las leyes 39/2015 y 40/2015. Véase el [registro 2334](cambios-lote-2334.json). Queda pendiente el cotejo con la academia.
 
 **11.970 con revisión registrada**, incluidas 151 pendientes, y **153 sin revisar**.
+
+## Lote 2335 — 10 de diciembre de 2026
+
+Revisión de 11976–11980 sobre contratación armonizada, normas de interoperabilidad, infraestructura como código, autenticación X.509 e identificación documental. Véase el [registro 2335](cambios-lote-2335.json). Queda pendiente el cotejo con la academia.
+
+**11.975 con revisión registrada**, incluidas 151 pendientes, y **148 sin revisar**.
