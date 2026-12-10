@@ -26623,3 +26623,9 @@ Revisión de 12001–12005 sobre PNG, certificados eIDAS, ROLAP, Apache CloudSta
 Revisión de 12006–12010 sobre sincronización con Windows Vista, caché asociativa, características de la nube, enteros PHP y XML. Véase el [registro 2341](cambios-lote-2341.json). Queda pendiente el cotejo con la academia.
 
 **12.005 con revisión registrada**, incluidas 151 pendientes, y **118 sin revisar**.
+
+## Lote 2342 — 10 de diciembre de 2026
+
+Revisión de 12011–12015 sobre INSPIRE, DCOM, representación electrónica, liderazgo democrático y centros especiales de empleo. Véase el [registro 2342](cambios-lote-2342.json). Queda pendiente el cotejo con la academia.
+
+**12.010 con revisión registrada**, incluidas 151 pendientes, y **113 sin revisar**.
