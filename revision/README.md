@@ -26719,3 +26719,9 @@ Inventario y verificador superados. **12.080 con revisión registrada**, incluid
 Revisión de 12086–12090 sobre moción de censura, categorías del modelo E-R extendido, alternativas textuales, Flexbox y etiquetado IEEE 802.1Q. La pregunta de accesibilidad se referencia al criterio 1.1.1 de WCAG 2.2 y la de VLAN pregunta por la posición y el tamaño de la etiqueta. Véase el [registro 2357](cambios-lote-2357.json). Queda pendiente el cotejo con la academia.
 
 Inventario y verificador superados. **12.085 con revisión registrada**, incluidas 151 pendientes, y **38 sin revisar**.
+
+## Lote 2358 — 10 de diciembre de 2026
+
+Revisión de 12091–12095 sobre integridad referencial, WebLogic Server, interfaces de MÉTRICA v3, canales de Hyperledger Fabric y abstracción. Se corrigió la atribución a Corda y se preguntó por la función documentada de los canales de Fabric. Véase el [registro 2358](cambios-lote-2358.json). Queda pendiente el cotejo con la academia.
+
+Inventario y verificador superados. **12.090 con revisión registrada**, incluidas 151 pendientes, y **33 sin revisar**.

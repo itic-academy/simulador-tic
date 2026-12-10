@@ -585083,63 +585083,152 @@
       "id": 12091,
       "bloque": 0,
       "tema": 0,
-      "texto": "En el modelo referencial, ¿qué se entiende por integridad referencial?",
+      "texto": "En una base de datos relacional, ¿qué exige la integridad referencial para una clave foránea de una sola columna cuyo valor no es nulo?",
       "opciones": [
-        "Que todos los datos están referenciados por su clave y ésta que sea única.",
-        "Que todo atributo que represente una relación sea nulo, o bien exista en la clave primaria del elemento relacionado.",
-        "Que todo conjunto de operaciones que constituya una unidad, progrese en conjunto o bien falle en conjunto, pero que no progrese nunca en situaciones intermedias.",
-        "Que se pueda referenciar la totalidad de la base de datos."
+        "Que el valor sea único en la tabla que referencia.",
+        "Que el valor coincida con una clave referenciada existente.",
+        "Que todas las operaciones de la transacción se confirmen juntas.",
+        "Que la columna tenga el mismo nombre que la columna referenciada."
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "La clave foránea exige una fila coincidente para el valor indicado. En PostgreSQL las columnas referenciadas pueden corresponder, por ejemplo, a una clave primaria o a una restricción de unicidad.",
+      "clasificacion": {
+        "A1": [
+          "A1-89"
+        ],
+        "A2": [
+          "A2-II-5",
+          "A2-III-4"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-10",
+        "fuentes": [
+          {
+            "url": "https://www.postgresql.org/docs/17/ddl-constraints.html#DDL-CONSTRAINTS-FK",
+            "referencia": "PostgreSQL 17, restricciones de clave foránea"
+          }
+        ],
+        "observaciones": "La clave foránea exige una fila coincidente para el valor indicado. En PostgreSQL las columnas referenciadas pueden corresponder, por ejemplo, a una clave primaria o a una restricción de unicidad."
+      }
     },
     {
       "id": 12092,
       "bloque": 0,
       "tema": 0,
-      "texto": "¿Cuál de las siguientes herramientas NO sirve para gestionar contenidos?:",
+      "texto": "¿Qué producto de Oracle proporciona un servidor de aplicaciones para desarrollar y desplegar aplicaciones empresariales Jakarta EE?",
       "opciones": [
-        "BLOGGING.",
-        "CMS.",
-        "WEBLOGS.",
-        "WEBLOGIC."
+        "Oracle Database.",
+        "Oracle Linux.",
+        "Oracle VirtualBox.",
+        "Oracle WebLogic Server."
       ],
       "respuesta_correcta": 3,
-      "comentarios": ""
+      "comentarios": "WebLogic Server proporciona el entorno de ejecución y administración para desplegar aplicaciones empresariales Jakarta EE.",
+      "clasificacion": {
+        "A1": [
+          "A1-67"
+        ],
+        "A2": [
+          "A2-II-6"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-10",
+        "fuentes": [
+          {
+            "url": "https://docs.oracle.com/en/middleware/standalone/weblogic-server/",
+            "referencia": "Oracle, documentación de WebLogic Server"
+          }
+        ],
+        "observaciones": "WebLogic Server proporciona el entorno de ejecución y administración para desplegar aplicaciones empresariales Jakarta EE."
+      }
     },
     {
       "id": 12093,
       "bloque": 0,
       "tema": 0,
-      "texto": "¿Cuál de los siguientes no es un proceso de interfaz de MÉTRICA v3?",
+      "texto": "¿Cuál de las siguientes actividades corresponde a un proceso de desarrollo y no a una interfaz de apoyo en MÉTRICA v3?",
       "opciones": [
         "Aseguramiento de la calidad.",
         "Gestión de proyectos.",
         "Gestión de la configuración.",
-        "Diseño de Sistemas de Información."
+        "Diseño del Sistema de Información."
       ],
       "respuesta_correcta": 3,
-      "comentarios": ""
+      "comentarios": "Diseño del Sistema de Información forma parte del desarrollo. Las interfaces son Gestión de Proyectos, Seguridad, Aseguramiento de la Calidad y Gestión de la Configuración.",
+      "clasificacion": {
+        "A1": [
+          "A1-95"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-10",
+        "fuentes": [
+          {
+            "url": "https://administracionelectronica.gob.es/pae_Home/dam/jcr%3Afa21fe9d-7790-4cb4-be89-023b6f8fe954/METRICA_V3_Introduccion.pdf#page=15",
+            "referencia": "MÉTRICA v3, Introducción, Interfaces"
+          }
+        ],
+        "observaciones": "Diseño del Sistema de Información forma parte del desarrollo. Las interfaces son Gestión de Proyectos, Seguridad, Aseguramiento de la Calidad y Gestión de la Configuración."
+      }
     },
     {
       "id": 12094,
       "bloque": 0,
       "tema": 0,
-      "texto": "¿Qué es cierto sobre la plataforma de desarrollo de aplicaciones de blockchain Hyperledger Fabric?",
+      "texto": "¿Qué función cumplen los canales en Hyperledger Fabric?",
       "opciones": [
-        "La versión aportada por R3 Corda ha mejorado la privacidad.",
-        "Para aumentar la rapidez del minado emplea segregación por canales.",
-        "Es una plataforma propietaria organizada por la Fundación Linux.",
-        "Todas las respuestas anteriores son correctas."
+        "Restringen la comunicación y el acceso al libro mayor del canal a sus participantes autorizados.",
+        "Aceleran la minería mediante prueba de trabajo.",
+        "Obligan a que todos los participantes de la red compartan un único libro mayor.",
+        "Convierten las transacciones en operaciones públicas verificables por cualquier nodo de Internet."
       ],
       "respuesta_correcta": 0,
-      "comentarios": ""
+      "comentarios": "Un canal proporciona a un conjunto de miembros comunicación privada, configuración propia y un libro mayor del canal.",
+      "clasificacion": {
+        "A1": [
+          "A1-85"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-10",
+        "fuentes": [
+          {
+            "url": "https://hyperledger-fabric.readthedocs.io/en/release-2.2/create_channel/create_channel_overview.html",
+            "referencia": "Hyperledger Fabric, Creating a channel"
+          }
+        ],
+        "observaciones": "Un canal proporciona a un conjunto de miembros comunicación privada, configuración propia y un libro mayor del canal."
+      }
     },
     {
       "id": 12095,
       "bloque": 0,
       "tema": 0,
-      "texto": "En Orientación a Objetos, ¿cómo se denomina el concepto por el que el análisis se centra en los aspectos esenciales e inherentes de una entidad, ignorarando sus propiedades accidentales?",
+      "texto": "En orientación a objetos, ¿qué principio consiste en modelar los atributos y las interacciones pertinentes de una entidad para el problema que se quiere resolver?",
       "opciones": [
         "Abstracción",
         "Encapsulación",
@@ -585147,7 +585236,30 @@
         "Polimorfismo"
       ],
       "respuesta_correcta": 0,
-      "comentarios": ""
+      "comentarios": "La abstracción selecciona los aspectos relevantes para el modelo. La encapsulación controla el acceso al estado interno mediante la interfaz del objeto.",
+      "clasificacion": {
+        "A1": [
+          "A1-89"
+        ],
+        "A2": [
+          "A2-III-9"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-10",
+        "fuentes": [
+          {
+            "url": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/object-oriented-programming",
+            "referencia": "Microsoft Learn, principios de orientación a objetos"
+          }
+        ],
+        "observaciones": "La abstracción selecciona los aspectos relevantes para el modelo. La encapsulación controla el acceso al estado interno mediante la interfaz del objeto."
+      }
     },
     {
       "id": 12096,
