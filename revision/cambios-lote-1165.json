@@ -327,15 +327,15 @@
         "id": 6150,
         "bloque": 0,
         "tema": 0,
-        "texto": "Ana es responsable de comunicaciones en una entidad pública. La entidad dispone de una LAN con conmutadores (switch) 100Base-TX, con varios puertos libres (no usados) cada uno. El próximo despliegue de una nueva aplicación va a incrementar considerablemente el tráfico, superando con mucho la capacidad de la infraestructura actual. La solución más eficiente para cubrir las demandas de la nueva aplicación, de entre las que se citan a continuación, será:",
+        "texto": "Dos conmutadores admiten agregación de enlaces. ¿Qué técnica permite agrupar varios enlaces Ethernet físicos compatibles en un solo enlace lógico para aumentar la capacidad agregada?",
         "opciones": [
-          "Desplegar una nueva infraestructura de fibra óptica de 1Gb 1000Base-SX.",
-          "Desplegar una nueva infraestructura de fibra óptica de 10Gb 10Gbase-SR/SW.",
-          "Implantar una red WiFi 802.11.",
-          "Tender nuevas líneas 100Base-TX entre los puertos libres de los conmutadores."
+          "Agregación de enlaces.",
+          "Resolución DNS.",
+          "Asignación DHCP.",
+          "Fragmentación IP."
         ],
-        "respuesta_correcta": 3,
-        "comentarios": "No se confirma la clave D como solución de capacidad: tender más enlaces 100BASE-TX entre puertos libres no aumenta por sí solo la capacidad de los enlaces de acceso/ascendentes y puede crear problemas de topología. Tampoco se puede elegir entre 1 Gb/s y 10 Gb/s sin demanda agregada medida/proyectada, topología, compatibilidad de puertos y criterio de coste. Se conserva enunciado y clave heredados como pendiente de ambigüedad. Cotejo curricular ITIC Academy: ITIC Academy, bloque 42 Redes, actualización 2026: arquitectura y dimensionamiento de LAN. El material formativo no indica la demanda cuantitativa/proyección ni restricciones necesarias para seleccionar una solución única. Temas oficiales asociados: A1-118/A2-IV-8. El encaje del temario orienta la clasificación y no reemplaza la evidencia técnica.",
+        "respuesta_correcta": 0,
+        "comentarios": "La agregación distribuye tráfico entre enlaces miembros. Si el reparto se hace por flujo, la capacidad agregada no implica que un flujo individual supere la velocidad de su enlace miembro.",
         "clasificacion": {
           "A1": [
             "A1-118"
@@ -357,35 +357,15 @@
           "ambigüedad"
         ],
         "revision": {
-          "estado": "pendiente_ambiguedad",
-          "fecha": "2026-11-13",
+          "fecha": "2026-12-10",
+          "estado": "corregida",
+          "observaciones": "Se acota la pregunta a una técnica concreta y se retira la elección de infraestructura sin datos de demanda.",
           "fuentes": [
             {
-              "url": "https://www.cisco.com/c/en/us/support/docs/routers/10000-series-routers/46792-ethbase.html",
-              "referencia": "Cisco: 100BASE-TX ofrece 100 Mbit/s y sus especificaciones de cableado; sirve para identificar la limitación nominal de la infraestructura descrita."
-            },
-            {
-              "url": "https://www.cisco.com/c/en/us/products/collateral/interfaces-modules/transceiver-modules/data_sheet_c78-660083.html",
-              "referencia": "Cisco 40G/100G modules data sheet: ilustra que la capacidad y alcance dependen del transceptor/medio y del diseño de enlaces, no solo del medio óptico."
-            },
-            {
-              "url": "https://www.cisco.com/c/en/us/support/docs/availability/high-availability/20769-performwp.html",
-              "referencia": "Cisco Capacity and Performance Management: la capacidad debe dimensionarse según demanda, recursos, colas y latencia; el modelo no se selecciona sin requisitos medidos."
-            },
-            {
-              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25938",
-              "referencia": "Convocatoria GSI A1 2025, anexo I, tema 118: arquitectura y tecnología LAN."
-            },
-            {
-              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26262",
-              "referencia": "Convocatoria GSI A2 2025, anexo IX, tema IV.8: redes locales y dispositivos."
-            },
-            {
-              "url": "https://drive.google.com/file/d/12Yp-woyL0LxoCD7MZhhQgd6Yf2UIVggH/view?usp=drivesdk",
-              "referencia": "ITIC Academy, bloque 42 Redes, actualización 2026: arquitectura y dimensionamiento de LAN. El material formativo no indica la demanda cuantitativa/proyección ni restricciones necesarias para seleccionar una solución única."
+              "url": "https://www.cisco.com/c/en/us/td/docs/routers/asr9000/software/710x/l2vpn/configuration/guide/b-l2vpn-cg-asr9000-710x/configuring-link-bundles.pdf#page=3",
+              "referencia": "Cisco, Configuring Link Bundles, características y reparto por flujo"
             }
-          ],
-          "observaciones": "No se confirma la clave D como solución de capacidad: tender más enlaces 100BASE-TX entre puertos libres no aumenta por sí solo la capacidad de los enlaces de acceso/ascendentes y puede crear problemas de topología. Tampoco se puede elegir entre 1 Gb/s y 10 Gb/s sin demanda agregada medida/proyectada, topología, compatibilidad de puertos y criterio de coste. Se conserva enunciado y clave heredados como pendiente de ambigüedad. Cotejo curricular ITIC Academy: ITIC Academy, bloque 42 Redes, actualización 2026: arquitectura y dimensionamiento de LAN. El material formativo no indica la demanda cuantitativa/proyección ni restricciones necesarias para seleccionar una solución única. Temas oficiales asociados: A1-118/A2-IV-8. El encaje del temario orienta la clasificación y no reemplaza la evidencia técnica."
+          ]
         }
       }
     }

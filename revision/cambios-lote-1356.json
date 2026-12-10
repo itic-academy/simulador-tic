@@ -244,15 +244,15 @@
         "id": 7104,
         "bloque": 0,
         "tema": 0,
-        "texto": "Suponiendo que con el protocolo HDLC tuvieramos un tamaño de ventana de 6000, se hubieran enviado 2000 paquetes y recibido 1001 reconocimientos. ¿Cuántos paquete podriamos seguir enviando?",
+        "texto": "En el modo numerado de PPP del RFC 1663, una ventana de envío de 7 tramas contiene 3 tramas pendientes de confirmación. ¿Cuántas tramas adicionales caben en la ventana?",
         "opciones": [
-          "3000",
-          "6000",
-          "5000",
-          "4000"
+          "3.",
+          "4.",
+          "7.",
+          "10."
         ],
-        "respuesta_correcta": 2,
-        "comentarios": "Pendiente de ambigüedad. No se puede validar la clave propuesta (5000) porque el supuesto central no es compatible con el mecanismo HDLC descrito en los estándares: RFC 1663 limita la ventana PPP/HDLC a 1–127, mientras los formatos HDLC clásicos usan numeración módulo 8 o 128. Además, “1001 acknowledgements” no define si es cuenta de tramas confirmadas o número N(R), ni el esquema de numeración/ventana. Con la lectura aritmética simplificada (6000 máximo en vuelo, 2000 enviados y 1001 tramas confirmadas) quedarían 999 sin confirmar y cabrían 5001 más, cifra que no aparece en opciones; por ello se conserva como pendiente y no se declara verificada. Para resolverlo, el enunciado debe cambiar a una ventana válida e indicar el ACK acumulativo y el modelo de ARQ. Cotejo curricular ITIC Academy: ITIC Academy, bloque 43 «Protocolos», versión 2026.1; El bloque cubre HDLC/protocolos de enlace y ventanas; el ítem queda pendiente porque una ventana 6000 excede el límite normativo citado. Correspondencia oficial: A1-108/A2-II-8, A2-IV-8. No se usa la academia como sustituto de RFC/ITU.",
+        "respuesta_correcta": 1,
+        "comentarios": "La ventana limita las tramas que pueden permanecer pendientes de confirmación. Siete posiciones menos tres ocupadas dejan cuatro disponibles.",
         "clasificacion": {
           "A1": [
             "A1-108"
@@ -274,31 +274,15 @@
           "modulo 128"
         ],
         "revision": {
-          "estado": "pendiente_ambiguedad",
-          "fecha": "2026-11-15",
+          "fecha": "2026-12-10",
+          "estado": "corregida",
+          "observaciones": "Se usa una ventana válida y se indica el número de tramas pendientes sin inferirlo del número de reconocimientos.",
           "fuentes": [
             {
-              "url": "https://www.rfc-editor.org/rfc/rfc1663.html",
-              "referencia": "RFC 1663 §2.1: la ventana HDLC/PPP negociada va de 1 a 127; si es menor de 8 se usa secuenciación módulo 8 y, en otro caso, módulo 128. Una ventana de 6000 no es válida en este mecanismo."
-            },
-            {
-              "url": "https://www.rfc-editor.org/rfc/rfc1662.html",
-              "referencia": "RFC 1662: HDLC-like framing para PPP; la numeración de secuencia y los campos de control están limitados por el formato de control negociado."
-            },
-            {
-              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25938",
-              "referencia": "Convocatoria A1 GSI 2025, tema 108: redes de telecomunicaciones, transmisión y protocolos."
-            },
-            {
-              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26262",
-              "referencia": "Convocatoria A2 GSI 2025, temas II-8/IV-8: modelo TCP/IP y redes locales/protocolos."
-            },
-            {
-              "url": "https://drive.google.com/file/d/1Nbz8x6yaXWFh_4_d1emVOYOIpRj_xiLw/view?usp=drivesdk",
-              "referencia": "ITIC Academy, bloque 43 «Protocolos», versión 2026.1; El bloque cubre HDLC/protocolos de enlace y ventanas; el ítem queda pendiente porque una ventana 6000 excede el límite normativo citado. Cotejo curricular."
+              "url": "https://www.rfc-editor.org/rfc/rfc1663.html#section-4",
+              "referencia": "RFC 1663, §4, campo Window del modo numerado de PPP"
             }
-          ],
-          "observaciones": "Pendiente de ambigüedad. No se puede validar la clave propuesta (5000) porque el supuesto central no es compatible con el mecanismo HDLC descrito en los estándares: RFC 1663 limita la ventana PPP/HDLC a 1–127, mientras los formatos HDLC clásicos usan numeración módulo 8 o 128. Además, “1001 acknowledgements” no define si es cuenta de tramas confirmadas o número N(R), ni el esquema de numeración/ventana. Con la lectura aritmética simplificada (6000 máximo en vuelo, 2000 enviados y 1001 tramas confirmadas) quedarían 999 sin confirmar y cabrían 5001 más, cifra que no aparece en opciones; por ello se conserva como pendiente y no se declara verificada. Para resolverlo, el enunciado debe cambiar a una ventana válida e indicar el ACK acumulativo y el modelo de ARQ. Cotejo curricular ITIC Academy: ITIC Academy, bloque 43 «Protocolos», versión 2026.1; El bloque cubre HDLC/protocolos de enlace y ventanas; el ítem queda pendiente porque una ventana 6000 excede el límite normativo citado. Correspondencia oficial: A1-108/A2-II-8, A2-IV-8. No se usa la academia como sustituto de RFC/ITU."
+          ]
         }
       }
     },

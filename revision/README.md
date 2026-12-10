@@ -26835,3 +26835,5 @@ Se resolvieron las preguntas 7309 y 7544 sobre puntos de presencia de la Red SAR
 Se resolvieron las preguntas 7543 y 7545 sobre los servicios telemáticos básicos de la Red SARA y la persistencia con Hibernate ORM. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-35.json). Inventario y verificador superados. **12.042 verificadas y 81 pendientes**.
 
 Se resolvieron las preguntas 7299 y 8458 sobre copias lógicas de PostgreSQL y modulación QAM en UIT-T V.34. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-36.json). Inventario y verificador superados. **12.044 verificadas y 79 pendientes**.
+
+Se resolvieron las preguntas 6150 y 7104 sobre capacidad agregada de enlaces Ethernet y ventana de envío en PPP numerado. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-37.json). Inventario y verificador superados. **12.046 verificadas y 77 pendientes**.

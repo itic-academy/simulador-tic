@@ -318884,15 +318884,15 @@
       "id": 6150,
       "bloque": 0,
       "tema": 0,
-      "texto": "Ana es responsable de comunicaciones en una entidad pública. La entidad dispone de una LAN con conmutadores (switch) 100Base-TX, con varios puertos libres (no usados) cada uno. El próximo despliegue de una nueva aplicación va a incrementar considerablemente el tráfico, superando con mucho la capacidad de la infraestructura actual. La solución más eficiente para cubrir las demandas de la nueva aplicación, de entre las que se citan a continuación, será:",
+      "texto": "Dos conmutadores admiten agregación de enlaces. ¿Qué técnica permite agrupar varios enlaces Ethernet físicos compatibles en un solo enlace lógico para aumentar la capacidad agregada?",
       "opciones": [
-        "Desplegar una nueva infraestructura de fibra óptica de 1Gb 1000Base-SX.",
-        "Desplegar una nueva infraestructura de fibra óptica de 10Gb 10Gbase-SR/SW.",
-        "Implantar una red WiFi 802.11.",
-        "Tender nuevas líneas 100Base-TX entre los puertos libres de los conmutadores."
+        "Agregación de enlaces.",
+        "Resolución DNS.",
+        "Asignación DHCP.",
+        "Fragmentación IP."
       ],
-      "respuesta_correcta": 3,
-      "comentarios": "No se confirma la clave D como solución de capacidad: tender más enlaces 100BASE-TX entre puertos libres no aumenta por sí solo la capacidad de los enlaces de acceso/ascendentes y puede crear problemas de topología. Tampoco se puede elegir entre 1 Gb/s y 10 Gb/s sin demanda agregada medida/proyectada, topología, compatibilidad de puertos y criterio de coste. Se conserva enunciado y clave heredados como pendiente de ambigüedad. Cotejo curricular ITIC Academy: ITIC Academy, bloque 42 Redes, actualización 2026: arquitectura y dimensionamiento de LAN. El material formativo no indica la demanda cuantitativa/proyección ni restricciones necesarias para seleccionar una solución única. Temas oficiales asociados: A1-118/A2-IV-8. El encaje del temario orienta la clasificación y no reemplaza la evidencia técnica.",
+      "respuesta_correcta": 0,
+      "comentarios": "La agregación distribuye tráfico entre enlaces miembros. Si el reparto se hace por flujo, la capacidad agregada no implica que un flujo individual supere la velocidad de su enlace miembro.",
       "clasificacion": {
         "A1": [
           "A1-118"
@@ -318914,35 +318914,15 @@
         "ambigüedad"
       ],
       "revision": {
-        "estado": "pendiente_ambiguedad",
-        "fecha": "2026-11-13",
+        "fecha": "2026-12-10",
+        "estado": "corregida",
+        "observaciones": "Se acota la pregunta a una técnica concreta y se retira la elección de infraestructura sin datos de demanda.",
         "fuentes": [
           {
-            "url": "https://www.cisco.com/c/en/us/support/docs/routers/10000-series-routers/46792-ethbase.html",
-            "referencia": "Cisco: 100BASE-TX ofrece 100 Mbit/s y sus especificaciones de cableado; sirve para identificar la limitación nominal de la infraestructura descrita."
-          },
-          {
-            "url": "https://www.cisco.com/c/en/us/products/collateral/interfaces-modules/transceiver-modules/data_sheet_c78-660083.html",
-            "referencia": "Cisco 40G/100G modules data sheet: ilustra que la capacidad y alcance dependen del transceptor/medio y del diseño de enlaces, no solo del medio óptico."
-          },
-          {
-            "url": "https://www.cisco.com/c/en/us/support/docs/availability/high-availability/20769-performwp.html",
-            "referencia": "Cisco Capacity and Performance Management: la capacidad debe dimensionarse según demanda, recursos, colas y latencia; el modelo no se selecciona sin requisitos medidos."
-          },
-          {
-            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25938",
-            "referencia": "Convocatoria GSI A1 2025, anexo I, tema 118: arquitectura y tecnología LAN."
-          },
-          {
-            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26262",
-            "referencia": "Convocatoria GSI A2 2025, anexo IX, tema IV.8: redes locales y dispositivos."
-          },
-          {
-            "url": "https://drive.google.com/file/d/12Yp-woyL0LxoCD7MZhhQgd6Yf2UIVggH/view?usp=drivesdk",
-            "referencia": "ITIC Academy, bloque 42 Redes, actualización 2026: arquitectura y dimensionamiento de LAN. El material formativo no indica la demanda cuantitativa/proyección ni restricciones necesarias para seleccionar una solución única."
+            "url": "https://www.cisco.com/c/en/us/td/docs/routers/asr9000/software/710x/l2vpn/configuration/guide/b-l2vpn-cg-asr9000-710x/configuring-link-bundles.pdf#page=3",
+            "referencia": "Cisco, Configuring Link Bundles, características y reparto por flujo"
           }
-        ],
-        "observaciones": "No se confirma la clave D como solución de capacidad: tender más enlaces 100BASE-TX entre puertos libres no aumenta por sí solo la capacidad de los enlaces de acceso/ascendentes y puede crear problemas de topología. Tampoco se puede elegir entre 1 Gb/s y 10 Gb/s sin demanda agregada medida/proyectada, topología, compatibilidad de puertos y criterio de coste. Se conserva enunciado y clave heredados como pendiente de ambigüedad. Cotejo curricular ITIC Academy: ITIC Academy, bloque 42 Redes, actualización 2026: arquitectura y dimensionamiento de LAN. El material formativo no indica la demanda cuantitativa/proyección ni restricciones necesarias para seleccionar una solución única. Temas oficiales asociados: A1-118/A2-IV-8. El encaje del temario orienta la clasificación y no reemplaza la evidencia técnica."
+        ]
       }
     },
     {
@@ -375654,15 +375634,15 @@
       "id": 7104,
       "bloque": 0,
       "tema": 0,
-      "texto": "Suponiendo que con el protocolo HDLC tuvieramos un tamaño de ventana de 6000, se hubieran enviado 2000 paquetes y recibido 1001 reconocimientos. ¿Cuántos paquete podriamos seguir enviando?",
+      "texto": "En el modo numerado de PPP del RFC 1663, una ventana de envío de 7 tramas contiene 3 tramas pendientes de confirmación. ¿Cuántas tramas adicionales caben en la ventana?",
       "opciones": [
-        "3000",
-        "6000",
-        "5000",
-        "4000"
+        "3.",
+        "4.",
+        "7.",
+        "10."
       ],
-      "respuesta_correcta": 2,
-      "comentarios": "Pendiente de ambigüedad. No se puede validar la clave propuesta (5000) porque el supuesto central no es compatible con el mecanismo HDLC descrito en los estándares: RFC 1663 limita la ventana PPP/HDLC a 1–127, mientras los formatos HDLC clásicos usan numeración módulo 8 o 128. Además, “1001 acknowledgements” no define si es cuenta de tramas confirmadas o número N(R), ni el esquema de numeración/ventana. Con la lectura aritmética simplificada (6000 máximo en vuelo, 2000 enviados y 1001 tramas confirmadas) quedarían 999 sin confirmar y cabrían 5001 más, cifra que no aparece en opciones; por ello se conserva como pendiente y no se declara verificada. Para resolverlo, el enunciado debe cambiar a una ventana válida e indicar el ACK acumulativo y el modelo de ARQ. Cotejo curricular ITIC Academy: ITIC Academy, bloque 43 «Protocolos», versión 2026.1; El bloque cubre HDLC/protocolos de enlace y ventanas; el ítem queda pendiente porque una ventana 6000 excede el límite normativo citado. Correspondencia oficial: A1-108/A2-II-8, A2-IV-8. No se usa la academia como sustituto de RFC/ITU.",
+      "respuesta_correcta": 1,
+      "comentarios": "La ventana limita las tramas que pueden permanecer pendientes de confirmación. Siete posiciones menos tres ocupadas dejan cuatro disponibles.",
       "clasificacion": {
         "A1": [
           "A1-108"
@@ -375684,31 +375664,15 @@
         "modulo 128"
       ],
       "revision": {
-        "estado": "pendiente_ambiguedad",
-        "fecha": "2026-11-15",
+        "fecha": "2026-12-10",
+        "estado": "corregida",
+        "observaciones": "Se usa una ventana válida y se indica el número de tramas pendientes sin inferirlo del número de reconocimientos.",
         "fuentes": [
           {
-            "url": "https://www.rfc-editor.org/rfc/rfc1663.html",
-            "referencia": "RFC 1663 §2.1: la ventana HDLC/PPP negociada va de 1 a 127; si es menor de 8 se usa secuenciación módulo 8 y, en otro caso, módulo 128. Una ventana de 6000 no es válida en este mecanismo."
-          },
-          {
-            "url": "https://www.rfc-editor.org/rfc/rfc1662.html",
-            "referencia": "RFC 1662: HDLC-like framing para PPP; la numeración de secuencia y los campos de control están limitados por el formato de control negociado."
-          },
-          {
-            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25938",
-            "referencia": "Convocatoria A1 GSI 2025, tema 108: redes de telecomunicaciones, transmisión y protocolos."
-          },
-          {
-            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26262",
-            "referencia": "Convocatoria A2 GSI 2025, temas II-8/IV-8: modelo TCP/IP y redes locales/protocolos."
-          },
-          {
-            "url": "https://drive.google.com/file/d/1Nbz8x6yaXWFh_4_d1emVOYOIpRj_xiLw/view?usp=drivesdk",
-            "referencia": "ITIC Academy, bloque 43 «Protocolos», versión 2026.1; El bloque cubre HDLC/protocolos de enlace y ventanas; el ítem queda pendiente porque una ventana 6000 excede el límite normativo citado. Cotejo curricular."
+            "url": "https://www.rfc-editor.org/rfc/rfc1663.html#section-4",
+            "referencia": "RFC 1663, §4, campo Window del modo numerado de PPP"
           }
-        ],
-        "observaciones": "Pendiente de ambigüedad. No se puede validar la clave propuesta (5000) porque el supuesto central no es compatible con el mecanismo HDLC descrito en los estándares: RFC 1663 limita la ventana PPP/HDLC a 1–127, mientras los formatos HDLC clásicos usan numeración módulo 8 o 128. Además, “1001 acknowledgements” no define si es cuenta de tramas confirmadas o número N(R), ni el esquema de numeración/ventana. Con la lectura aritmética simplificada (6000 máximo en vuelo, 2000 enviados y 1001 tramas confirmadas) quedarían 999 sin confirmar y cabrían 5001 más, cifra que no aparece en opciones; por ello se conserva como pendiente y no se declara verificada. Para resolverlo, el enunciado debe cambiar a una ventana válida e indicar el ACK acumulativo y el modelo de ARQ. Cotejo curricular ITIC Academy: ITIC Academy, bloque 43 «Protocolos», versión 2026.1; El bloque cubre HDLC/protocolos de enlace y ventanas; el ítem queda pendiente porque una ventana 6000 excede el límite normativo citado. Correspondencia oficial: A1-108/A2-II-8, A2-IV-8. No se usa la academia como sustituto de RFC/ITU."
+        ]
       }
     },
     {
