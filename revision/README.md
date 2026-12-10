@@ -26801,3 +26801,5 @@ Se resolvieron las preguntas 2016 y 2187 sobre el objetivo de punto de recuperac
 Se resolvieron las preguntas 2036 y 2204 sobre GGSN en GPRS y la sentencia EXEC en JCL. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-18.json). Inventario y verificador superados. **12.008 verificadas y 115 pendientes**.
 
 Se resolvieron las preguntas 2121 y 2157 sobre autenticación de pagos mediante EMV 3-D Secure y alcance de ANSI/TIA-942-C. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-19.json). Inventario y verificador superados. **12.010 verificadas y 113 pendientes**.
+
+Se resolvieron las preguntas 2733 y 2788 sobre límites de la potestad reglamentaria e identificación de requisitos en MÉTRICA v3. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-20.json). Inventario y verificador superados. **12.012 verificadas y 111 pendientes**.
