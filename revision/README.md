@@ -26707,3 +26707,9 @@ Inventario y verificador superados. **12.070 con revisión registrada**, incluid
 Revisión de 12076–12080 sobre orquestación de servicios, prototipado, especificación de procesos primitivos y flujos de control y datos. Se sustituyó la generalización sobre todas las metodologías por una pregunta sobre la práctica de prototipado de MÉTRICA v3. Véase el [registro 2355](cambios-lote-2355.json). Queda pendiente el cotejo con la academia.
 
 Inventario y verificador superados. **12.075 con revisión registrada**, incluidas 151 pendientes, y **48 sin revisar**.
+
+## Lote 2356 — 10 de diciembre de 2026
+
+Revisión de 12081–12085 sobre procesos abstractos WS-BPEL, diagrama de contexto y modelado de procesos con DFD, copias auténticas electrónicas y derecho de reunión. Se reformuló la pregunta sobre WS-BPEL para examinar una distinción definida por la especificación. Véase el [registro 2356](cambios-lote-2356.json). Queda pendiente el cotejo con la academia.
+
+Inventario y verificador superados. **12.080 con revisión registrada**, incluidas 151 pendientes, y **43 sin revisar**.
