@@ -26797,3 +26797,5 @@ Se resolvieron las preguntas 1888 y 2007 sobre evidencias en la auditoría del E
 Se resolvieron las preguntas 1299 y 1403 sobre edX y versionado semántico. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-16.json). Inventario y verificador superados. **12.004 verificadas y 119 pendientes**.
 
 Se resolvieron las preguntas 2016 y 2187 sobre el objetivo de punto de recuperación y el origen de FreeBSD. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-17.json). Inventario y verificador superados. **12.006 verificadas y 117 pendientes**.
+
+Se resolvieron las preguntas 2036 y 2204 sobre GGSN en GPRS y la sentencia EXEC en JCL. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-18.json). Inventario y verificador superados. **12.008 verificadas y 115 pendientes**.

@@ -261,15 +261,15 @@
         "id": 2204,
         "bloque": 0,
         "tema": 0,
-        "texto": "El Lenguaje de Control de Trabajos (JCL), es un conjunto de especificaciones que constituyen un lenguaje de programación de tareas para el sistema operativo que gobierna un equipo informático, usado en Mainframes. Entre sus características indicar la respuesta errónea:",
+        "texto": "En JCL de IBM z/OS, ¿qué sentencia identifica el programa o procedimiento que se ejecuta en un paso del trabajo?",
         "opciones": [
-          "Las sentencias JCL comienzan con //",
-          "A partir de la columna 52 se considera comentario",
-          "La primera sentencia es JOB",
-          "Todas las sentencias han de escribirse en MAYÚSCULAS"
+          "JOB.",
+          "DD.",
+          "EXEC.",
+          "OUTPUT."
         ],
-        "respuesta_correcta": 1,
-        "comentarios": "Pendiente de ambigüedad: la opción sobre comentarios «a partir de la columna 52» es falsa como regla general, pero la afirmación de que todas las sentencias han de escribirse en mayúsculas también generaliza la notación de palabras clave y no describe todos los datos/valores. La pregunta puede tener más de una opción errónea; se conserva clave y contenido originales sin marcarlos como verificados. Cotejo curricular: A1-57 y A2-II-1 incluyen sistemas grandes, mainframes, superordenadores y arquitecturas de altas prestaciones. El bloque 30 aporta el marco de sistemas, sin resolver la ambigüedad concreta del formato JCL. Correspondencia A1-57, A2-II-1 cotejada con el material académico indicado y con los programas oficiales de las convocatorias A1 BOE-A-2025-25938 y A2 GSI BOE-A-2025-26262, cotejadas con revision/temario-oficial.json. La academia se utiliza para encuadre curricular; la respuesta se sustenta en las fuentes primarias citadas.",
+        "respuesta_correcta": 2,
+        "comentarios": "EXEC indica qué programa o procedimiento se ejecuta en ese paso. JOB identifica el trabajo y DD describe sus entradas y salidas.",
         "clasificacion": {
           "A1": [
             "A1-57"
@@ -288,31 +288,15 @@
           "columnas de registros"
         ],
         "revision": {
-          "estado": "pendiente_ambiguedad",
-          "fecha": "2026-10-28",
+          "fecha": "2026-12-10",
+          "estado": "corregida",
+          "observaciones": "Se sustituye la pregunta ambigua sobre columnas y mayúsculas por el significado documentado de las sentencias.",
           "fuentes": [
             {
-              "url": "https://www.ibm.com/docs/en/zos/3.1.0?topic=statements-jcl-statement-fields",
-              "referencia": "IBM z/OS 3.1 JCL statement fields: JCL usa registros de hasta 80 columnas; operandos y comentarios tienen reglas de posición, y la continuación puede afectar a la columna 72."
-            },
-            {
-              "url": "https://www.ibm.com/docs/en/zos/3.1.0?topic=parameters-notation-used-show-syntax",
-              "referencia": "IBM z/OS 3.1 notation: las palabras y caracteres en mayúsculas en la sintaxis indican cómo se codifican las palabras clave; los elementos en minúscula representan variables/sustituciones."
-            },
-            {
-              "url": "https://drive.google.com/file/d/1skUPcsGKh1eClZx6ixj2anHUVzEqy9qm/view?usp=drivesdk",
-              "referencia": "ITIC Academy, bloque 30, tecnologías de sistemas y componentes; cotejo curricular. Material usado para encuadre, no como autoridad técnica ni fuente normativa."
-            },
-            {
-              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25938",
-              "referencia": "Convocatoria A1 consultada; programa del anexo, tema(s) A1-57."
-            },
-            {
-              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26262",
-              "referencia": "Convocatoria A2 GSI consultada; programa del anexo, tema(s) A2-II-1."
+              "url": "https://www.ibm.com/docs/en/zos-basic-skills?topic=sdsf-what-is-jcl",
+              "referencia": "IBM z/OS Basic Skills, What is JCL?"
             }
-          ],
-          "observaciones": "Pendiente de ambigüedad: la opción sobre comentarios «a partir de la columna 52» es falsa como regla general, pero la afirmación de que todas las sentencias han de escribirse en mayúsculas también generaliza la notación de palabras clave y no describe todos los datos/valores. La pregunta puede tener más de una opción errónea; se conserva clave y contenido originales sin marcarlos como verificados. Cotejo curricular: A1-57 y A2-II-1 incluyen sistemas grandes, mainframes, superordenadores y arquitecturas de altas prestaciones. El bloque 30 aporta el marco de sistemas, sin resolver la ambigüedad concreta del formato JCL. Correspondencia A1-57, A2-II-1 cotejada con el material académico indicado y con los programas oficiales de las convocatorias A1 BOE-A-2025-25938 y A2 GSI BOE-A-2025-26262, cotejadas con revision/temario-oficial.json. La academia se utiliza para encuadre curricular; la respuesta se sustenta en las fuentes primarias citadas."
+          ]
         }
       }
     },
