@@ -26629,3 +26629,9 @@ Revisión de 12006–12010 sobre sincronización con Windows Vista, caché asoci
 Revisión de 12011–12015 sobre INSPIRE, DCOM, representación electrónica, liderazgo democrático y centros especiales de empleo. Véase el [registro 2342](cambios-lote-2342.json). Queda pendiente el cotejo con la academia.
 
 **12.010 con revisión registrada**, incluidas 151 pendientes, y **113 sin revisar**.
+
+## Lote 2343 — 10 de diciembre de 2026
+
+Revisión de 12016–12020 sobre el Consejo Consultivo de la AEPD, el Defensor del Pueblo Europeo, la Estrategia TIC, ANSI y el control de versiones distribuido. Véase el [registro 2343](cambios-lote-2343.json). Queda pendiente el cotejo con la academia.
+
+**12.015 con revisión registrada**, incluidas 151 pendientes, y **108 sin revisar**.
