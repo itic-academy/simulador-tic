@@ -26659,3 +26659,9 @@ Revisión de 12031–12035 sobre segmentación, transacciones, integridad refere
 Revisión de 12036–12040 sobre Tier IV, certificados del DNI, interfaces Java, ebXML y operaciones OLAP. Véase el [registro 2347](cambios-lote-2347.json). Queda pendiente el cotejo con la academia.
 
 **12.035 con revisión registrada**, incluidas 151 pendientes, y **88 sin revisar**.
+
+## Lote 2348 — 10 de diciembre de 2026
+
+Revisión de 12041–12045 sobre BB84, lógica de negocio, Java EE 7, PGP y metadatos geográficos. Véase el [registro 2348](cambios-lote-2348.json). Queda pendiente el cotejo con la academia.
+
+**12.040 con revisión registrada**, incluidas 151 pendientes, y **83 sin revisar**.
