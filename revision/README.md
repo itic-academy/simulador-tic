@@ -26665,3 +26665,9 @@ Revisión de 12036–12040 sobre Tier IV, certificados del DNI, interfaces Java,
 Revisión de 12041–12045 sobre BB84, lógica de negocio, Java EE 7, PGP y metadatos geográficos. Véase el [registro 2348](cambios-lote-2348.json). Queda pendiente el cotejo con la academia.
 
 **12.040 con revisión registrada**, incluidas 151 pendientes, y **83 sin revisar**.
+
+## Lote 2349 — 10 de diciembre de 2026
+
+Revisión de 12046–12050 sobre FIEX, Reúnete, husos UTM, informes técnicos y declaración de contratación centralizada TIC. Véase el [registro 2349](cambios-lote-2349.json). Queda pendiente el cotejo con la academia.
+
+**12.045 con revisión registrada**, incluidas 151 pendientes, y **78 sin revisar**.
