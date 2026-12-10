@@ -190,15 +190,15 @@
         "id": 8474,
         "bloque": 0,
         "tema": 0,
-        "texto": "Señale la opción más adecuada: Las bandas de frecuencia utilizables en un cable coaxial se encuentran:",
+        "texto": "Según la ficha del coaxial Belden 1672A, ¿en cuál de estas frecuencias es mayor la atenuación nominal por unidad de longitud?",
         "opciones": [
-          "Entre 60 KHz y 3 GHz",
-          "Sobre los 100 MHz",
-          "Entre 4 y 11 GHz",
-          "Ninguna de las respuestas anteriores es correcta"
+          "50 MHz.",
+          "100 MHz.",
+          "400 MHz.",
+          "1.000 MHz."
         ],
-        "respuesta_correcta": 0,
-        "comentarios": "Pendiente. La banda utilizable depende del modelo de coaxial, la longitud y los límites de atenuación del sistema. Falta identificar el caso de referencia de la clave A.",
+        "respuesta_correcta": 3,
+        "comentarios": "La ficha indica 4,1, 6,5, 12,8 y 22,1 dB por cada 100 pies, respectivamente. La pérdida del enlace también depende de su longitud.",
         "clasificacion": {
           "A1": [
             "A1-108"
@@ -214,10 +214,15 @@
           "coaxial"
         ],
         "revision": {
-          "estado": "pendiente_ambiguedad",
-          "fecha": "2026-11-26",
-          "fuentes": [],
-          "observaciones": "Pendiente. La banda utilizable depende del modelo de coaxial, la longitud y los límites de atenuación del sistema. Falta identificar el caso de referencia de la clave A."
+          "fecha": "2026-12-11",
+          "estado": "corregida",
+          "observaciones": "Se fija un modelo y se compara la atenuación a frecuencias documentadas.",
+          "fuentes": [
+            {
+              "url": "https://catalog.belden.com/techdata/EN/1672A_techdata.pdf",
+              "referencia": "Belden 1672A, tabla de atenuación"
+            }
+          ]
         }
       }
     },
