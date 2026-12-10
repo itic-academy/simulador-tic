@@ -1079,15 +1079,15 @@
         "id": 88,
         "bloque": 0,
         "tema": 0,
-        "texto": "¿Cuál de las siguientes características no es propia de la memoria principal (RAM) de un ordenador?",
+        "texto": "¿Qué sucede con el contenido de la DRAM convencional de un ordenador cuando pierde la alimentación?",
         "opciones": [
-          "Volatilidad.",
-          "Estructuración.",
-          "Jerarquización.",
-          "Dinamismo."
+          "Se conserva indefinidamente.",
+          "Se copia al almacenamiento sin intervención de otro componente.",
+          "Se pierde porque la memoria es volátil.",
+          "Se convierte en código de solo lectura."
         ],
         "respuesta_correcta": 2,
-        "comentarios": "",
+        "comentarios": "La DRAM convencional requiere alimentación y refresco periódico para conservar la información.",
         "clasificacion": {
           "A1": [
             "A1-52",
@@ -1105,10 +1105,15 @@
           "memoria"
         ],
         "revision": {
-          "estado": "pendiente_ambiguedad",
-          "fecha": "2026-10-01",
-          "fuentes": [],
-          "observaciones": "La RAM puede ser SRAM o DRAM; «dinamismo», «estructuración» y «jerarquización» no están definidos y mezclan niveles de descripción. No se certifica la respuesta sin precisar el supuesto."
+          "fecha": "2026-12-10",
+          "estado": "corregida",
+          "observaciones": "Se identifica la tecnología concreta y se elimina la clasificación ambigua.",
+          "fuentes": [
+            {
+              "url": "https://www.ibm.com/think/topics/dimm",
+              "referencia": "IBM, What is a DIMM?, RAM volátil y DRAM"
+            }
+          ]
         }
       }
     },
@@ -1475,15 +1480,15 @@
         "id": 95,
         "bloque": 0,
         "tema": 0,
-        "texto": "Los cables troncales de edificio en el cableado estructurado se instalan para:",
+        "texto": "En la jerarquía de cableado estructurado de ISO/IEC 11801, ¿qué niveles enlaza la troncal de edificio?",
         "opciones": [
-          "Conectar entre si los armarios de comunicaciones de planta y con la instalación de acceso o entrada",
-          "Conectar los armarios de comunicaciones con los puestos de usuario",
-          "Conectar los equipos de usuario con el cableado horizontal",
-          "Conectar los equipos de videoconferencia a la red del edificio"
+          "El distribuidor de edificio y los distribuidores de planta.",
+          "El distribuidor de planta y las tomas de usuario.",
+          "Los terminales de usuario con sus tomas.",
+          "El distribuidor de campus y los distribuidores de edificio."
         ],
         "respuesta_correcta": 0,
-        "comentarios": "",
+        "comentarios": "La troncal de edificio une la distribución del edificio con la de planta. La troncal de campus enlaza los niveles de campus y edificio y el cableado horizontal llega a las tomas.",
         "clasificacion": {
           "A1": [
             "A1-110"
@@ -1500,10 +1505,15 @@
           "troncal"
         ],
         "revision": {
-          "estado": "pendiente_fuente",
-          "fecha": "2026-10-01",
-          "fuentes": [],
-          "observaciones": "Pendiente de cotejar la definición de troncal de edificio con la norma de cableado aplicable, distinguiendo distribuidores de campus, edificio y planta."
+          "fecha": "2026-12-10",
+          "estado": "corregida",
+          "observaciones": "Se distingue la troncal de edificio de la de campus y del cableado horizontal.",
+          "fuentes": [
+            {
+              "url": "https://www.cisco.com/c/dam/global/fr_fr/training-events/events/pdf/ccfr25-tr2-s1-smart-workplaces.pdf#page=6",
+              "referencia": "Cisco, jerarquía de distribución descrita en ISO/IEC 11801"
+            }
+          ]
         }
       }
     },
