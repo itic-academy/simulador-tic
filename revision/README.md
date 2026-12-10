@@ -26569,3 +26569,9 @@ Revisión de 11956–11960 sobre partes interesadas, PROMETHEE, contingencia en 
 Revisión de 11961–11965 sobre control de trabajos POSIX, SQL, proyecciones cartográficas, HTTP POST y revocación de certificados. Véase el [registro 2332](cambios-lote-2332.json). Queda pendiente el cotejo con la academia.
 
 **11.960 con revisión registrada**, incluidas 151 pendientes, y **163 sin revisar**.
+
+## Lote 2333 — 10 de diciembre de 2026
+
+Revisión de 11966–11970 sobre UML, valores ágiles, regresión en MÉTRICA v3, fusión en Git y gestión del conocimiento en ITIL 2011. Véase el [registro 2333](cambios-lote-2333.json). Queda pendiente el cotejo con la academia.
+
+**11.965 con revisión registrada**, incluidas 151 pendientes, y **158 sin revisar**.
