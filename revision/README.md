@@ -26653,3 +26653,9 @@ Revisión de 12026–12030 sobre RDSI, Viterbi, creación de la Web, Oracle ANAL
 Revisión de 12031–12035 sobre segmentación, transacciones, integridad referencial histórica, vistas materializadas y Java Web Start. Véase el [registro 2346](cambios-lote-2346.json). Queda pendiente el cotejo con la academia.
 
 **12.030 con revisión registrada**, incluidas 151 pendientes, y **93 sin revisar**.
+
+## Lote 2347 — 10 de diciembre de 2026
+
+Revisión de 12036–12040 sobre Tier IV, certificados del DNI, interfaces Java, ebXML y operaciones OLAP. Véase el [registro 2347](cambios-lote-2347.json). Queda pendiente el cotejo con la academia.
+
+**12.035 con revisión registrada**, incluidas 151 pendientes, y **88 sin revisar**.
