@@ -137,15 +137,15 @@
         "id": 323,
         "bloque": 0,
         "tema": 0,
-        "texto": "Arquitecturas de sistemas distribuidos en el cual sus esquemas que mantienen copias simples de objetos persistentes, y se requiere la invocación remota para acceder a ellos:",
+        "texto": "¿Qué obtiene normalmente un cliente Java RMI para invocar métodos de un objeto que reside en el servidor?",
         "opciones": [
-          "CORBA y Java Persistente",
-          "Java Persistente y Globe",
-          "RMI y CORBA",
-          "Globe y RMI"
+          "Una referencia remota al objeto.",
+          "Una copia completa del proceso del servidor.",
+          "Una copia de la base de datos del servidor.",
+          "Una dirección de memoria local del servidor."
         ],
         "respuesta_correcta": 0,
-        "comentarios": "",
+        "comentarios": "El cliente invoca métodos mediante una referencia remota. RMI transmite los objetos remotos por referencia y los objetos no remotos serializables por copia.",
         "clasificacion": {
           "A1": [
             "A1-92"
@@ -162,10 +162,15 @@
           "persistencia"
         ],
         "revision": {
-          "estado": "pendiente_fuente",
-          "fecha": "2026-10-15",
-          "fuentes": [],
-          "observaciones": "Se ha localizado un fragmento indexado de Distributed Systems: Concepts and Design que compara esquemas concretos de CORBA y Persistent Java, pero el PDF devuelve un bucle de redirección. No permite certificar una regla general sobre estas tecnologías ni delimitar implementación y versión. Se conserva la clave original A sin verificar."
+          "fecha": "2026-12-10",
+          "estado": "corregida",
+          "observaciones": "Se examina el modelo documentado de invocación remota, sin atribuir una estrategia de persistencia a una tecnología entera.",
+          "fuentes": [
+            {
+              "url": "https://docs.oracle.com/en/java/javase/25/docs/specs/rmi/objmodel.html",
+              "referencia": "Java RMI Specification, §§2.1 y 2.6"
+            }
+          ]
         }
       }
     },
