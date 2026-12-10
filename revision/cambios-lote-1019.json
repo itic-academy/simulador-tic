@@ -262,15 +262,15 @@
         "id": 5419,
         "bloque": 0,
         "tema": 0,
-        "texto": "Si decimos que las filas de una tabla están ordenadas en alguna secuencia física, independiente de cualquier ordenamiento que pueda imponerse a la tabla mediante índices, estamos refiriéndonos a un sistema de base de datos:",
+        "texto": "¿Qué efecto tiene el comando CLUSTER sobre una tabla de PostgreSQL?",
         "opciones": [
-          "Orientado a objetos",
-          "Relacional",
-          "De lista invertida",
-          "Jerárquica"
+          "Reordena físicamente la tabla según un índice en esa ejecución.",
+          "Mantiene automáticamente el orden físico ante todas las actualizaciones futuras.",
+          "Desactiva el índice usado por el comando.",
+          "Garantiza el orden de cualquier SELECT sin ORDER BY."
         ],
-        "respuesta_correcta": 2,
-        "comentarios": "Se deja pendiente de ambigüedad y no se valida la clave C. El orden físico de almacenamiento no es una propiedad que identifique por sí sola el tipo de SGBD; en el modelo relacional el orden de las filas no está garantizado sin ordenación explícita. Además, las fuentes consultadas describen la lista/fichero invertido como una estructura de índice secundario, no como un tipo de base de datos definido por la frase del enunciado. No se ha localizado una fuente del temario que establezca la taxonomía pretendida; conservar la respuesta original hasta localizarla o reformular la pregunta con una fuente concreta.",
+        "respuesta_correcta": 0,
+        "comentarios": "CLUSTER reorganiza físicamente la tabla utilizando el índice seleccionado. Las modificaciones posteriores pueden alterar esa organización y las consultas necesitan ORDER BY para garantizar el orden de salida.",
         "clasificacion": {
           "A1": [
             "A1-63"
@@ -291,31 +291,15 @@
           "modelo relacional"
         ],
         "revision": {
-          "estado": "pendiente_ambiguedad",
-          "fecha": "2026-11-12",
+          "fecha": "2026-12-10",
+          "estado": "corregida",
+          "observaciones": "Se delimita el almacenamiento físico a una operación documentada en un SGBD concreto.",
           "fuentes": [
             {
-              "url": "https://www.postgresql.org/docs/current/queries-order.html",
-              "referencia": "PostgreSQL Documentation: sin una cláusula ORDER BY, no hay garantía sobre el orden de filas devuelto; la secuencia física por sí sola no determina semántica relacional."
-            },
-            {
-              "url": "https://opendsax.cs.vt.edu/ODSA/Books/Everything/html/LinearIndexing.html",
-              "referencia": "OpenDSA, Virginia Tech: una inverted list/inverted file es una estructura de índice secundario, no una clase general de SGBD identificable solo por la secuencia física de filas."
-            },
-            {
-              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25938",
-              "referencia": "Convocatoria A1 GSI 2025, tema 63: SGBD y modelo de referencia ANSI."
-            },
-            {
-              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26262",
-              "referencia": "Convocatoria A2 GSI 2025, temas II.5 (SGBD relacionales) y III.4 (modelado y diseño físico/lógico de datos)."
-            },
-            {
-              "url": "https://drive.google.com/file/d/1-wKuG48GY5sRyLdbCrJU5gWxyILwNiqJ/view?usp=drivesdk",
-              "referencia": "ITIC Academy, bloque 29 Bases de Datos, SQL y Modelado 2026: distingue modelos relacionales y diseño lógico/físico, pero no contiene la expresión «lista invertida» ni una clasificación que resuelva la clave."
+              "url": "https://www.postgresql.org/docs/15/sql-cluster.html",
+              "referencia": "PostgreSQL 15, CLUSTER, descripción"
             }
-          ],
-          "observaciones": "Se deja pendiente de ambigüedad y no se valida la clave C. El orden físico de almacenamiento no es una propiedad que identifique por sí sola el tipo de SGBD; en el modelo relacional el orden de las filas no está garantizado sin ordenación explícita. Además, las fuentes consultadas describen la lista/fichero invertido como una estructura de índice secundario, no como un tipo de base de datos definido por la frase del enunciado. No se ha localizado una fuente del temario que establezca la taxonomía pretendida; conservar la respuesta original hasta localizarla o reformular la pregunta con una fuente concreta."
+          ]
         }
       }
     },

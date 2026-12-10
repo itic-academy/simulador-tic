@@ -278410,15 +278410,15 @@
       "id": 5419,
       "bloque": 0,
       "tema": 0,
-      "texto": "Si decimos que las filas de una tabla están ordenadas en alguna secuencia física, independiente de cualquier ordenamiento que pueda imponerse a la tabla mediante índices, estamos refiriéndonos a un sistema de base de datos:",
+      "texto": "¿Qué efecto tiene el comando CLUSTER sobre una tabla de PostgreSQL?",
       "opciones": [
-        "Orientado a objetos",
-        "Relacional",
-        "De lista invertida",
-        "Jerárquica"
+        "Reordena físicamente la tabla según un índice en esa ejecución.",
+        "Mantiene automáticamente el orden físico ante todas las actualizaciones futuras.",
+        "Desactiva el índice usado por el comando.",
+        "Garantiza el orden de cualquier SELECT sin ORDER BY."
       ],
-      "respuesta_correcta": 2,
-      "comentarios": "Se deja pendiente de ambigüedad y no se valida la clave C. El orden físico de almacenamiento no es una propiedad que identifique por sí sola el tipo de SGBD; en el modelo relacional el orden de las filas no está garantizado sin ordenación explícita. Además, las fuentes consultadas describen la lista/fichero invertido como una estructura de índice secundario, no como un tipo de base de datos definido por la frase del enunciado. No se ha localizado una fuente del temario que establezca la taxonomía pretendida; conservar la respuesta original hasta localizarla o reformular la pregunta con una fuente concreta.",
+      "respuesta_correcta": 0,
+      "comentarios": "CLUSTER reorganiza físicamente la tabla utilizando el índice seleccionado. Las modificaciones posteriores pueden alterar esa organización y las consultas necesitan ORDER BY para garantizar el orden de salida.",
       "clasificacion": {
         "A1": [
           "A1-63"
@@ -278439,31 +278439,15 @@
         "modelo relacional"
       ],
       "revision": {
-        "estado": "pendiente_ambiguedad",
-        "fecha": "2026-11-12",
+        "fecha": "2026-12-10",
+        "estado": "corregida",
+        "observaciones": "Se delimita el almacenamiento físico a una operación documentada en un SGBD concreto.",
         "fuentes": [
           {
-            "url": "https://www.postgresql.org/docs/current/queries-order.html",
-            "referencia": "PostgreSQL Documentation: sin una cláusula ORDER BY, no hay garantía sobre el orden de filas devuelto; la secuencia física por sí sola no determina semántica relacional."
-          },
-          {
-            "url": "https://opendsax.cs.vt.edu/ODSA/Books/Everything/html/LinearIndexing.html",
-            "referencia": "OpenDSA, Virginia Tech: una inverted list/inverted file es una estructura de índice secundario, no una clase general de SGBD identificable solo por la secuencia física de filas."
-          },
-          {
-            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25938",
-            "referencia": "Convocatoria A1 GSI 2025, tema 63: SGBD y modelo de referencia ANSI."
-          },
-          {
-            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26262",
-            "referencia": "Convocatoria A2 GSI 2025, temas II.5 (SGBD relacionales) y III.4 (modelado y diseño físico/lógico de datos)."
-          },
-          {
-            "url": "https://drive.google.com/file/d/1-wKuG48GY5sRyLdbCrJU5gWxyILwNiqJ/view?usp=drivesdk",
-            "referencia": "ITIC Academy, bloque 29 Bases de Datos, SQL y Modelado 2026: distingue modelos relacionales y diseño lógico/físico, pero no contiene la expresión «lista invertida» ni una clasificación que resuelva la clave."
+            "url": "https://www.postgresql.org/docs/15/sql-cluster.html",
+            "referencia": "PostgreSQL 15, CLUSTER, descripción"
           }
-        ],
-        "observaciones": "Se deja pendiente de ambigüedad y no se valida la clave C. El orden físico de almacenamiento no es una propiedad que identifique por sí sola el tipo de SGBD; en el modelo relacional el orden de las filas no está garantizado sin ordenación explícita. Además, las fuentes consultadas describen la lista/fichero invertido como una estructura de índice secundario, no como un tipo de base de datos definido por la frase del enunciado. No se ha localizado una fuente del temario que establezca la taxonomía pretendida; conservar la respuesta original hasta localizarla o reformular la pregunta con una fuente concreta."
+        ]
       }
     },
     {
@@ -300220,15 +300204,15 @@
       "id": 5791,
       "bloque": 0,
       "tema": 0,
-      "texto": "Son servicios de una IDE:",
+      "texto": "Según el artículo 11 de la Directiva INSPIRE, ¿qué servicio permite buscar conjuntos de datos espaciales a partir de sus metadatos?",
       "opciones": [
-        "Servicios de mapas en Web (WMS), servicios de elementos en Web (WFS), servicios de coberturas en Web (WCS), servicios de conversión de coordenadas, servicios de catálogos de datos.",
-        "Servicios de nomenclator (gazetteer), descripción de estilo de capas (SLD).",
-        "Servicios de metadatos, establecimiento de estándares, identificación de marcos, establecimiento de acuerdos entre organismos para la producción de información espacial de interés conjunto.",
-        "a, b y c son correctas."
+        "Servicio de transformación.",
+        "Servicio de visualización.",
+        "Servicio de localización.",
+        "Servicio de descarga."
       ],
-      "respuesta_correcta": 3,
-      "comentarios": "Pendiente por ambigüedad. La clave original D agrupa WMS/WFS/WCS y catálogo, un gazetteer y SLD con metadatos, estándares y acuerdos institucionales. Estos últimos son componentes/gobernanza de una IDE, pero no todos son “servicios”; SLD también es una especificación, no un servicio. La pregunta mezcla servicios, recursos y funciones de coordinación, de modo que la clave no puede verificarse sin delimitar qué entiende por “servicio”. Se conserva original y respuesta para trazabilidad; no se valida D. Cotejo curricular ITIC Academy: ITIC Academy, bloque 33, edición 2026.1, tema A1-74 (SIG/IDE): cotejo curricular de servicios geoespaciales y componentes de la infraestructura; el bloque declara que no aplica correspondencia A2 directa. Se conserva la pregunta como pendiente porque mezcla servicios con estándares/funciones de gobernanza. Temas oficiales asociados: A1-74. La academia orienta la cobertura; las fuentes técnicas y jurídicas citadas fundamentan la respuesta.",
+      "respuesta_correcta": 2,
+      "comentarios": "Los servicios de localización permiten buscar conjuntos de datos espaciales y servicios relacionados mediante sus metadatos y mostrar dichos metadatos.",
       "clasificacion": {
         "A1": [
           "A1-74"
@@ -300248,23 +300232,15 @@
         "SLD"
       ],
       "revision": {
-        "estado": "pendiente_ambiguedad",
-        "fecha": "2026-11-12",
+        "fecha": "2026-12-10",
+        "estado": "corregida",
+        "observaciones": "Se distingue un servicio de red de los estándares y los acuerdos de gobernanza de la IDE.",
         "fuentes": [
           {
-            "url": "https://www.idee.es/idee",
-            "referencia": "Geoportal IDEE: una IDE integra servicios geográficos normalizados y metadatos; el portal diferencia las categorías de servicios."
-          },
-          {
-            "url": "https://www.ogc.org/standards/",
-            "referencia": "OGC, catálogo de estándares geoespaciales: WMS/WFS/WCS son estándares de servicios; SLD es una especificación de representación y no el nombre de un servicio."
-          },
-          {
-            "url": "https://drive.google.com/file/d/1RMeoTk_pDMBXS4TRc2URS5940kaOmb4X/view?usp=drivesdk",
-            "referencia": "ITIC Academy: ITIC Academy, bloque 33, edición 2026.1, tema A1-74 (SIG/IDE): cotejo curricular de servicios geoespaciales y componentes de la infraestructura; el bloque declara que no aplica correspondencia A2 directa. Se conserva la pregunta como pendiente porque mezcla servicios con estándares/funciones de gobernanza."
+            "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02007L0002-20241126",
+            "referencia": "Directiva 2007/2/CE, artículo 11.1.a"
           }
-        ],
-        "observaciones": "Pendiente por ambigüedad. La clave original D agrupa WMS/WFS/WCS y catálogo, un gazetteer y SLD con metadatos, estándares y acuerdos institucionales. Estos últimos son componentes/gobernanza de una IDE, pero no todos son “servicios”; SLD también es una especificación, no un servicio. La pregunta mezcla servicios, recursos y funciones de coordinación, de modo que la clave no puede verificarse sin delimitar qué entiende por “servicio”. Se conserva original y respuesta para trazabilidad; no se valida D. Cotejo curricular ITIC Academy: ITIC Academy, bloque 33, edición 2026.1, tema A1-74 (SIG/IDE): cotejo curricular de servicios geoespaciales y componentes de la infraestructura; el bloque declara que no aplica correspondencia A2 directa. Se conserva la pregunta como pendiente porque mezcla servicios con estándares/funciones de gobernanza. Temas oficiales asociados: A1-74. La academia orienta la cobertura; las fuentes técnicas y jurídicas citadas fundamentan la respuesta."
+        ]
       }
     },
     {
