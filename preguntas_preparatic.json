@@ -94477,15 +94477,15 @@
       "id": 2016,
       "bloque": 0,
       "tema": 0,
-      "texto": "Se desea establecer un sistema de salvaguarda de información (back-up) que asegure una pérdida potencial máxima del trabajo realizado en 24 horas. Con el fin de facilitar el proceso se han propuesto diversas medidas. Indicar aquélla que sea válida:",
+      "texto": "Si el objetivo de punto de recuperación (RPO) es de 24 horas, ¿qué condición debe cumplir el punto al que se recuperan los datos tras una interrupción?",
       "opciones": [
-        "Copiar inmediatamente en cinta todas las modificaciones efectuadas por cualquiera de los usuarios según éstas se vayan produciendo",
-        "Realizar salvaguardas al final de cada día de toda la información contenida en los discos mediante algún procedimiento automático lanzado por el administrador del sistema",
-        "Obligar a cada usuario a realizar su copia de seguridad una vez terminado el trabajo efectuado durante el día",
-        "No se puede efectuar un sistema de salvaguarda basado en cinta para un sistema distribuido en el que las estaciones de trabajo no posean cinta magnética"
+        "Puede tener cualquier antigüedad si el servicio vuelve antes de 24 horas.",
+        "Debe situarse como máximo 24 horas antes de la interrupción.",
+        "Debe situarse exactamente en el momento de la interrupción.",
+        "Solo debe incluir los archivos modificados durante las primeras 24 horas de uso."
       ],
       "respuesta_correcta": 1,
-      "comentarios": "Correspondencia cotejada con revision/temario-oficial.json y las convocatorias vigentes: A1 BOE-A-2025-25938 y A2 BOE-A-2025-26262. La academia aporta contexto curricular; no sustituye a las fuentes primarias. Pendiente por ambigüedad material. La clave original propone una copia automática diaria y esta puede limitar a 24 horas la pérdida entre copias si se comprueba su ejecución y recuperación. Sin embargo, copiar inmediatamente todos los cambios a cinta también puede satisfacer el límite (con RPO menor), si la copia es íntegra y recuperable. Como ambas alternativas son válidas bajo el enunciado actual, se conserva la pregunta y su clave sin certificarla. NIST define el RPO como un objetivo temporal de recuperación y advierte que debe guiar el diseño de las copias. A1-56/A2-IV-3.",
+      "comentarios": "El RPO fija el punto temporal al que deben recuperarse los datos. Un RPO de 24 horas admite perder hasta 24 horas de cambios. El RTO se refiere al tiempo de recuperación del servicio.",
       "clasificacion": {
         "A1": [
           "A1-56"
@@ -94498,34 +94498,20 @@
         "nota": "Correspondencia cotejada con revision/temario-oficial.json y las convocatorias vigentes: A1 BOE-A-2025-25938 y A2 BOE-A-2025-26262. La academia aporta contexto curricular; no sustituye a las fuentes primarias. Pendiente por ambigüedad material. La clave original propone una copia automática diaria y esta puede limitar a 24 horas la pérdida entre copias si se comprueba su ejecución y recuperación. Sin embargo, copiar inmediatamente todos los cambios a cinta también puede satisfacer el límite (con RPO menor), si la copia es íntegra y recuperable. Como ambas alternativas son válidas bajo el enunciado actual, se conserva la pregunta y su clave sin certificarla. NIST define el RPO como un objetivo temporal de recuperación y advierte que debe guiar el diseño de las copias. A1-56/A2-IV-3."
       },
       "etiquetas": [
-        "copia de seguridad",
         "RPO",
-        "recuperación ante desastres",
-        "cinta",
-        "ambigüedad"
+        "recuperación",
+        "copias de seguridad"
       ],
       "revision": {
-        "estado": "pendiente_ambiguedad",
-        "fecha": "2026-10-28",
+        "fecha": "2026-12-10",
+        "estado": "corregida",
+        "observaciones": "Se pregunta por el objetivo de recuperación, sin inferir que programar una copia diaria basta para cumplirlo.",
         "fuentes": [
           {
-            "url": "https://csrc.nist.gov/glossary/term/recovery_point_objective",
-            "referencia": "NIST CSRC Glossary: RPO es el punto temporal al que deben recuperarse los datos después de una interrupción."
-          },
-          {
-            "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-209.pdf",
-            "referencia": "NIST SP 800-209, Security Guidelines for Storage Infrastructure: define RPO como pérdida de datos expresada en tiempo y exige fijarlo para cada activo y diseñar la protección según ese objetivo."
-          },
-          {
-            "url": "https://www.nccoe.nist.gov/publication/1800-11/VolB/",
-            "referencia": "NIST SP 1800-11B, Data Integrity: Detecting and Responding to Ransomware and Other Destructive Events: muestra que una copia diaria puede dejar expuesto hasta un día de cambios y que la frecuencia depende del objetivo y el riesgo."
-          },
-          {
-            "url": "https://drive.google.com/file/d/1xwthhXbCj-TsATaIDQSI21MsALa-a-FA/view?usp=drivesdk",
-            "referencia": "ITIC Academy, Bloque 26 Hardware, almacenamiento y virtualización, edición 2026.1 (31-08-2026); cotejo de cobertura temática frente al programa oficial."
+            "url": "https://csrc.nist.gov/glossary/term/Recovery_Point_Objective",
+            "referencia": "NIST CSRC, Recovery Point Objective, SP 800-34 Rev. 1"
           }
-        ],
-        "observaciones": "Correspondencia cotejada con revision/temario-oficial.json y las convocatorias vigentes: A1 BOE-A-2025-25938 y A2 BOE-A-2025-26262. La academia aporta contexto curricular; no sustituye a las fuentes primarias. Pendiente por ambigüedad material. La clave original propone una copia automática diaria y esta puede limitar a 24 horas la pérdida entre copias si se comprueba su ejecución y recuperación. Sin embargo, copiar inmediatamente todos los cambios a cinta también puede satisfacer el límite (con RPO menor), si la copia es íntegra y recuperable. Como ambas alternativas son válidas bajo el enunciado actual, se conserva la pregunta y su clave sin certificarla. NIST define el RPO como un objetivo temporal de recuperación y advierte que debe guiar el diseño de las copias. A1-56/A2-IV-3."
+        ]
       }
     },
     {
@@ -103602,15 +103588,15 @@
       "id": 2187,
       "bloque": 0,
       "tema": 0,
-      "texto": "¿Cuál de las siguientes no es un sistema operativo de la familia BSD?",
+      "texto": "¿Cuál de estos sistemas operativos deriva de BSD, la versión de UNIX desarrollada en la Universidad de California en Berkeley?",
       "opciones": [
-        "SecureBSD",
-        "NetBSD",
-        "DesktopBSD",
-        "DragonflyBSD"
+        "FreeBSD.",
+        "Debian GNU/Linux.",
+        "FreeDOS.",
+        "OpenVMS."
       ],
       "respuesta_correcta": 0,
-      "comentarios": "La clave original no se valida: los proyectos oficiales confirman NetBSD y DragonFly BSD como sistemas BSD, pero no se encontró una fuente primaria del fabricante o del proyecto que permita determinar con suficiente confianza qué significaba SecureBSD en este contexto y si se distribuía como sistema operativo independiente o como solución superpuesta. El material histórico secundario no basta para cerrarlo. Se conserva intacta la pregunta y su clave en estado pendiente de fuente. Cotejo curricular: A1-61/A2-II-2 encuadran sistemas operativos. El bloque 27 aporta contexto BSD/Unix, pero no localiza una fuente primaria suficiente sobre SecureBSD; por ello la respuesta continúa pendiente de fuente y no se valida por descarte. Correspondencia A1-61, A2-II-2 cotejada con los materiales de academia indicados y con los programas oficiales de las convocatorias programas oficiales A1 BOE-A-2025-25938 y A2 GSI BOE-A-2025-26262, cotejados con revision/temario-oficial.json. La academia se utiliza para encuadre curricular; la respuesta se apoya en las fuentes técnicas primarias citadas.",
+      "comentarios": "El proyecto FreeBSD identifica BSD de Berkeley como el origen de su sistema operativo.",
       "clasificacion": {
         "A1": [
           "A1-61"
@@ -103623,46 +103609,20 @@
         "nota": "A1-61/A2-II-2 encuadran sistemas operativos. El bloque 27 aporta contexto BSD/Unix, pero no localiza una fuente primaria suficiente sobre SecureBSD; por ello la respuesta continúa pendiente de fuente y no se valida por descarte. Correspondencia A1-61, A2-II-2 cotejada con los materiales de academia indicados y con los programas oficiales de las convocatorias programas oficiales A1 BOE-A-2025-25938 y A2 GSI BOE-A-2025-26262, cotejados con revision/temario-oficial.json. La academia se utiliza para encuadre curricular; la respuesta se apoya en las fuentes técnicas primarias citadas."
       },
       "etiquetas": [
+        "FreeBSD",
         "BSD",
-        "SecureBSD",
-        "NetBSD",
-        "DesktopBSD",
-        "DragonFlyBSD"
+        "sistemas operativos"
       ],
       "revision": {
-        "estado": "pendiente_fuente",
-        "fecha": "2026-10-28",
+        "fecha": "2026-12-10",
+        "estado": "corregida",
+        "observaciones": "Se sustituye la identificación incierta de SecureBSD por un caso documentado por su propio proyecto.",
         "fuentes": [
           {
-            "url": "https://www.netbsd.org/about/",
-            "referencia": "NetBSD, About: describe NetBSD como sistema operativo de la familia BSD."
-          },
-          {
-            "url": "https://www.dragonflybsd.org/docs/handbook/introduction/",
-            "referencia": "DragonFly BSD Handbook: identifica DragonFly como sistema operativo Unix basado en 4.4BSD-Lite."
-          },
-          {
-            "url": "https://docs.freebsd.org/en/articles/explaining-bsd/index.html",
-            "referencia": "FreeBSD Documentation, Explaining BSD: documenta las ramas BSD principales y su historia, pero no clasifica SecureBSD."
-          },
-          {
-            "url": "https://www.krsaborio.net/bsd/research/2000/0425.htm",
-            "referencia": "Copia archivada de un anuncio corporativo de 2Cactus de 2000 que describe SecureBSD como una solución de seguridad sobre BSD; al no localizarse documentación primaria vigente o archivada en el sitio del editor, no se usa como prueba suficiente para validar la clave."
-          },
-          {
-            "url": "https://drive.google.com/file/d/1-6ZS4MZmc7BjkT6tCk_LmWAgB3pIzZE3/view?usp=drivesdk",
-            "referencia": "ITIC Academy, bloque 27 Sistemas operativos, versión 2026; cotejo curricular. Material usado para encuadre, no como autoridad técnica o normativa."
-          },
-          {
-            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25938",
-            "referencia": "Convocatoria A1 consultada; programa del anexo, tema(s) A1-61."
-          },
-          {
-            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26262",
-            "referencia": "Convocatoria A2 GSI consultada; programa del anexo, tema(s) A2-II-2."
+            "url": "https://www.freebsd.org/about/",
+            "referencia": "The FreeBSD Project, About FreeBSD"
           }
-        ],
-        "observaciones": "La clave original no se valida: los proyectos oficiales confirman NetBSD y DragonFly BSD como sistemas BSD, pero no se encontró una fuente primaria del fabricante o del proyecto que permita determinar con suficiente confianza qué significaba SecureBSD en este contexto y si se distribuía como sistema operativo independiente o como solución superpuesta. El material histórico secundario no basta para cerrarlo. Se conserva intacta la pregunta y su clave en estado pendiente de fuente. Cotejo curricular: A1-61/A2-II-2 encuadran sistemas operativos. El bloque 27 aporta contexto BSD/Unix, pero no localiza una fuente primaria suficiente sobre SecureBSD; por ello la respuesta continúa pendiente de fuente y no se valida por descarte. Correspondencia A1-61, A2-II-2 cotejada con los materiales de academia indicados y con los programas oficiales de las convocatorias programas oficiales A1 BOE-A-2025-25938 y A2 GSI BOE-A-2025-26262, cotejados con revision/temario-oficial.json. La academia se utiliza para encuadre curricular; la respuesta se apoya en las fuentes técnicas primarias citadas."
+        ]
       }
     },
     {
