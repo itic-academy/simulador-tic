@@ -26783,3 +26783,5 @@ Se resolvieron las preguntas 428 y 810 sobre almacenes compartidos en DFD y gene
 Se resolvieron las preguntas 76 y 692 sobre modos de ejecución de Windows y el entorno de ejecución de SCORM. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-09.json). Inventario y verificador superados. **11.990 verificadas y 133 pendientes**.
 
 Se resolvieron las preguntas 821 y 842 sobre triples RDF y flujos de control en los DFD de MÉTRICA v3. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-10.json). Inventario y verificador superados. **11.992 verificadas y 131 pendientes**.
+
+Se resolvieron las preguntas 1304 y 1377 sobre controladores de Windows y enrutamiento en Angular. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-11.json). Inventario y verificador superados. **11.994 verificadas y 129 pendientes**.

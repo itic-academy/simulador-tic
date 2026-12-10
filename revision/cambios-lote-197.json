@@ -224,15 +224,15 @@
         "id": 1304,
         "bloque": 0,
         "tema": 0,
-        "texto": "¿Cuál es la arquitectura del kernel empleado en sistemas Windows?",
+        "texto": "Según Microsoft, ¿qué diferencia a los controladores de modo kernel de los de modo usuario en Windows?",
         "opciones": [
-          "Monolítico",
-          "Microkernel",
-          "Nanokernel",
-          "Hibrida"
+          "Los controladores de modo kernel siempre se ejecutan dentro de la aplicación que los llama.",
+          "Todos los controladores de Windows se ejecutan exclusivamente en modo usuario.",
+          "Los controladores de modo kernel residen en el firmware del dispositivo.",
+          "Los controladores de modo kernel se ejecutan en el contexto de los componentes del sistema operativo que operan en ese modo."
         ],
         "respuesta_correcta": 3,
-        "comentarios": "Pendiente de fuente. «Híbrida» es la respuesta habitual en clasificaciones docentes de Windows NT, que combina características asociadas a microkernel con componentes ejecutados en modo kernel. Sin embargo, la fuente primaria de Microsoft consultada describe arquitectura y componentes, pero no clasifica literalmente el kernel como «híbrido» frente a las opciones del test. No se presenta esa taxonomía como una afirmación oficial verificada; se conserva en revisión hasta localizar una fuente técnica primaria que la formule o reformular el ítem con criterios comprobables. Cotejo temático con ITIC Academy, bloque 27, Sistemas operativos. Cotejo temático con ITIC Academy: Bloque 27, Sistemas operativos, versión 2026.1 (Windows y fundamentos de sistemas operativos). Correspondencia orientativa: A1-59/A1-61/A2-II-2.",
+        "comentarios": "Windows admite controladores en ambos modos. Los de modo kernel se ejecutan como parte del ejecutivo y pueden formar parte de pilas de controladores de entrada y salida.",
         "clasificacion": {
           "A1": [
             "A1-59",
@@ -248,25 +248,18 @@
         "etiquetas": [
           "Windows",
           "kernel",
-          "arquitectura",
-          "microkernel",
-          "híbrida",
-          "pendiente de taxonomía"
+          "controladores"
         ],
         "revision": {
-          "estado": "pendiente_fuente",
-          "fecha": "2026-10-24",
+          "fecha": "2026-12-10",
+          "estado": "corregida",
+          "observaciones": "Se sustituye la taxonomía no respaldada por una distinción documentada por Microsoft.",
           "fuentes": [
             {
-              "url": "https://learn.microsoft.com/en-us/sysinternals/resources/windows-internals",
-              "referencia": "Microsoft Learn, Windows Internals Book: fuente del fabricante que cubre la arquitectura y los componentes internos del kernel y Windows NT. La documentación no adopta literalmente una de las etiquetas docentes monolithic/microkernel/hybrid; por ello no basta para certificar esa taxonomía."
-            },
-            {
-              "url": "https://drive.google.com/file/d/1-6ZS4MZmc7BjkT6tCk_LmWAgB3pIzZE3/view?usp=drivesdk",
-              "referencia": "ITIC Academy, bloque 27 «Sistemas operativos», versión 2026.1: Windows y fundamentos/componentes del sistema operativo. Correspondencia: A1-59/A1-61/A2-II-2."
+              "url": "https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/types-of-windows-drivers",
+              "referencia": "Microsoft Learn, Types of Windows drivers"
             }
-          ],
-          "observaciones": "Pendiente de fuente. «Híbrida» es la respuesta habitual en clasificaciones docentes de Windows NT, que combina características asociadas a microkernel con componentes ejecutados en modo kernel. Sin embargo, la fuente primaria de Microsoft consultada describe arquitectura y componentes, pero no clasifica literalmente el kernel como «híbrido» frente a las opciones del test. No se presenta esa taxonomía como una afirmación oficial verificada; se conserva en revisión hasta localizar una fuente técnica primaria que la formule o reformular el ítem con criterios comprobables. Cotejo temático con ITIC Academy, bloque 27, Sistemas operativos. Cotejo temático con ITIC Academy: Bloque 27, Sistemas operativos, versión 2026.1 (Windows y fundamentos de sistemas operativos). Correspondencia orientativa: A1-59/A1-61/A2-II-2."
+          ]
         }
       }
     },
