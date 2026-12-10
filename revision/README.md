@@ -26689,3 +26689,9 @@ Inventario y verificador superados. **12.055 con revisión registrada**, incluid
 Revisión de 12061–12065 sobre relaciones y nodos de control UML, flujos y descomposición DFD en MÉTRICA v3 y flechas ICOM en IDEF0. La última pregunta se reformula con una regla explícita de IDEF0, porque el original mezclaba tipos de flecha y realimentación. Véase el [registro 2352](cambios-lote-2352.json). Queda pendiente el cotejo con la academia.
 
 Inventario y verificador superados. **12.060 con revisión registrada**, incluidas 151 pendientes, y **63 sin revisar**.
+
+## Lote 2353 — 10 de diciembre de 2026
+
+Revisión de 12066–12070 sobre niveles y entidades externas de un DFD, consistencia de la descomposición, diagramas de secuencia en MÉTRICA v3 y WS-BPEL. Se fijó la numeración de niveles en la 12066 y se reformularon las preguntas de diagramas y lenguajes a partir de definiciones comprobables. Véase el [registro 2353](cambios-lote-2353.json). Queda pendiente el cotejo con la academia.
+
+Inventario y verificador superados. **12.065 con revisión registrada**, incluidas 151 pendientes, y **58 sin revisar**.

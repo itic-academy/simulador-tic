@@ -584178,71 +584178,182 @@
       "id": 12066,
       "bloque": 0,
       "tema": 0,
-      "texto": "El nivel 2 de un DFD se conoce como:",
+      "texto": "Si el diagrama de contexto es el nivel 0 y los subsistemas se representan en el nivel 1, ¿qué muestra el DFD de nivel 2 al descomponer uno de esos subsistemas?",
       "opciones": [
-        "Diagrama de expansión",
-        "Diagrama de paquetes",
-        "Diagrama de nivel superior",
-        "Diagrama de contexto"
+        "Las funciones en que se descompone el subsistema.",
+        "Los paquetes de clases del subsistema.",
+        "El proceso único del diagrama de contexto.",
+        "La secuencia temporal de ejecución de los subsistemas."
       ],
       "respuesta_correcta": 0,
-      "comentarios": ""
+      "comentarios": "El nivel siguiente detalla los procesos del subsistema seleccionado. El enunciado fija la numeración, porque las convenciones sobre el nivel del contexto pueden variar.",
+      "clasificacion": {
+        "A1": [
+          "A1-90",
+          "A1-95"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-10",
+        "fuentes": [
+          {
+            "url": "https://administracionelectronica.gob.es/pae_Home/dam/jcr%3Ada7d91fa-d6bd-467c-be32-a72e27c603b3/METRICA_V3_Tecnicas.pdf#page=36",
+            "referencia": "MÉTRICA v3, DFD, descomposición o explosión por niveles"
+          }
+        ],
+        "observaciones": "El nivel siguiente detalla los procesos del subsistema seleccionado. El enunciado fija la numeración, porque las convenciones sobre el nivel del contexto pueden variar."
+      }
     },
     {
       "id": 12067,
       "bloque": 0,
       "tema": 0,
-      "texto": "Una entidad externa en un DFD:",
+      "texto": "¿Qué representa una entidad externa en un DFD de MÉTRICA v3?",
       "opciones": [
-        "No debe figurar en el DFD",
-        "No se tiene en consideración",
-        "Interactua con el sistema",
-        "Se relaciona con otras entidades externas"
+        "Un almacén interno de datos.",
+        "Un proceso interno que transforma datos.",
+        "Un origen o destino de datos situado fuera del sistema.",
+        "Una condición de ejecución de un proceso."
       ],
       "respuesta_correcta": 2,
-      "comentarios": ""
+      "comentarios": "La entidad externa interactúa con el sistema por medio de flujos de entrada o de salida. Puede ser una persona, una organización u otro sistema.",
+      "clasificacion": {
+        "A1": [
+          "A1-90",
+          "A1-95"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-10",
+        "fuentes": [
+          {
+            "url": "https://administracionelectronica.gob.es/pae_Home/dam/jcr%3Ada7d91fa-d6bd-467c-be32-a72e27c603b3/METRICA_V3_Tecnicas.pdf#page=38",
+            "referencia": "MÉTRICA v3, DFD, entidades externas"
+          }
+        ],
+        "observaciones": "La entidad externa interactúa con el sistema por medio de flujos de entrada o de salida. Puede ser una persona, una organización u otro sistema."
+      }
     },
     {
       "id": 12068,
       "bloque": 0,
       "tema": 0,
-      "texto": "En la realización de DFDs:",
+      "texto": "¿Qué debe conservar el DFD hijo al descomponer un proceso de su diagrama padre?",
       "opciones": [
-        "cada nivel expresa un mayor detalle respecto al anterior, siendo típicos los de contexto (nivel 0), subsistemas (nivel 1), funciones (nivel 2), subfunciones (nivel 3) y los procesos primitivos",
-        "Todo dato que entra a un proceso ha de entrar en el DFD hijo, y todo dato que sale de un DFD ha de salir del DFD hijo",
-        "los almacenes aparecen por primera vez en el primer DFD en el que son compartidos por varios procesos, y a partir de este nivel aparecen siempre",
-        "Todas las respuestas anteriores son correctas"
+        "El mismo número de procesos.",
+        "La correspondencia entre los flujos que cruzan el límite del proceso padre y los flujos de entrada y salida del DFD hijo.",
+        "La presencia de todos los almacenes definidos en el sistema.",
+        "La misma disposición gráfica de los elementos."
       ],
-      "respuesta_correcta": 3,
-      "comentarios": ""
+      "respuesta_correcta": 1,
+      "comentarios": "El diagrama hijo detalla el interior del proceso y conserva su interfaz de datos. Los flujos internos pueden añadirse al detallar la descomposición.",
+      "clasificacion": {
+        "A1": [
+          "A1-90",
+          "A1-95"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-10",
+        "fuentes": [
+          {
+            "url": "https://administracionelectronica.gob.es/pae_Home/dam/jcr%3Ada7d91fa-d6bd-467c-be32-a72e27c603b3/METRICA_V3_Tecnicas.pdf#page=36",
+            "referencia": "MÉTRICA v3, DFD, consistencia de la descomposición"
+          }
+        ],
+        "observaciones": "El diagrama hijo detalla el interior del proceso y conserva su interfaz de datos. Los flujos internos pueden añadirse al detallar la descomposición."
+      }
     },
     {
       "id": 12069,
       "bloque": 0,
       "tema": 0,
-      "texto": "Cuál de los siguientes diagramas de comportamiento no está recogido en la metodología Metrica 3:",
+      "texto": "¿Qué diagrama de interacción de MÉTRICA v3 destaca el orden temporal de los mensajes entre objetos?",
       "opciones": [
-        "Diagrama de actividades.",
+        "Diagrama de clases.",
         "Diagrama de casos de uso.",
         "Diagrama de secuencia.",
-        "Diagrama de estados."
+        "Diagrama de transición de estados."
       ],
-      "respuesta_correcta": 0,
-      "comentarios": ""
+      "respuesta_correcta": 2,
+      "comentarios": "MÉTRICA v3 distingue los diagramas de secuencia y de colaboración. El primero prioriza el orden de los mensajes en un escenario de un caso de uso.",
+      "clasificacion": {
+        "A1": [
+          "A1-90",
+          "A1-95"
+        ],
+        "A2": [
+          "A2-III-9"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-10",
+        "fuentes": [
+          {
+            "url": "https://administracionelectronica.gob.es/pae_Home/dam/jcr%3Ada7d91fa-d6bd-467c-be32-a72e27c603b3/METRICA_V3_Tecnicas.pdf#page=53",
+            "referencia": "MÉTRICA v3, Diagrama de Interacción y Diagrama de Secuencia"
+          }
+        ],
+        "observaciones": "MÉTRICA v3 distingue los diagramas de secuencia y de colaboración. El primero prioriza el orden de los mensajes en un escenario de un caso de uso."
+      }
     },
     {
       "id": 12070,
       "bloque": 0,
       "tema": 0,
-      "texto": "Entre los lenguajes de especificación de workflows, NO se encuentra:",
+      "texto": "¿Qué lenguaje estandarizó OASIS para especificar procesos de negocio ejecutables y abstractos que interactúan con servicios web?",
       "opciones": [
         "YAWL.",
-        "ETL.",
+        "WS-BPEL.",
         "XPDL.",
-        "BPEL."
+        "SQL."
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "La especificación WS-BPEL 2.0 define un lenguaje para describir procesos de negocio ejecutables y abstractos basados en servicios web.",
+      "clasificacion": {
+        "A1": [
+          "A1-90"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-10",
+        "fuentes": [
+          {
+            "url": "https://docs.oasis-open.org/wsbpel/2.0/OS/wsbpel-v2.0-OS.html",
+            "referencia": "OASIS, WS-BPEL 2.0, resumen y sección 1"
+          }
+        ],
+        "observaciones": "La especificación WS-BPEL 2.0 define un lenguaje para describir procesos de negocio ejecutables y abstractos basados en servicios web."
+      }
     },
     {
       "id": 12071,
