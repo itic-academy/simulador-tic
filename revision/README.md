@@ -26815,3 +26815,5 @@ Se resolvieron las preguntas 2680 y 3966 sobre ISO/IEC 25010:2023 y estimación 
 Se resolvieron las preguntas 910 y 3577 sobre participación de usuarios en el prototipado y planificación con diagramas de Gantt en MÉTRICA v3. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-25.json). Inventario y verificador superados. **12.022 verificadas y 101 pendientes**.
 
 Se resolvieron las preguntas 2014 y 2015 sobre la capa de Internet en TCP/IP y la identificación de documentos electrónicos en el ENI. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-26.json). Inventario y verificador superados. **12.024 verificadas y 99 pendientes**.
+
+Se resolvieron las preguntas 4996 y 5024 sobre la definición de ciudad inteligente sostenible de la UIT y la interoperabilidad de los registros electrónicos de apoderamientos. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-27.json). Inventario y verificador superados. **12.026 verificadas y 97 pendientes**.
