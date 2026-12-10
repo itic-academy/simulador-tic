@@ -26827,3 +26827,5 @@ Se resolvieron las preguntas 5419 y 5791 sobre la reorganización física de tab
 Se resolvieron las preguntas 5848 y 6009 sobre el objeto de la Ley 39/2015 y Drupal como CMS. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-31.json). Inventario y verificador superados. **12.034 verificadas y 89 pendientes**.
 
 Se resolvieron las preguntas 6142 y 6360 sobre decisiones de reenvío IP y evitación del riesgo. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-32.json). Inventario y verificador superados. **12.036 verificadas y 87 pendientes**.
+
+Se resolvieron las preguntas 6362 y 6629 sobre el plan de recuperación ante desastres según NIST y la estrategia de copias del DBA en Oracle Database. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-33.json). Inventario y verificador superados. **12.038 verificadas y 85 pendientes**.
