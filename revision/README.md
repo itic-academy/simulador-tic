@@ -26611,3 +26611,9 @@ Revisión de 11991–11995 sobre JPEG, informes, paginación bajo demanda, prueb
 Revisión de 11996–12000 sobre la FSF, ordenación por burbuja, SANE, claves primarias y cargas OLAP. Véase el [registro 2339](cambios-lote-2339.json). Queda pendiente el cotejo con la academia.
 
 **11.995 con revisión registrada**, incluidas 151 pendientes, y **128 sin revisar**.
+
+## Lote 2340 — 10 de diciembre de 2026
+
+Revisión de 12001–12005 sobre PNG, certificados eIDAS, ROLAP, Apache CloudStack y WMTS. Véase el [registro 2340](cambios-lote-2340.json). Queda pendiente el cotejo con la academia.
+
+**12.000 con revisión registrada**, incluidas 151 pendientes, y **123 sin revisar**.
