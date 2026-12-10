@@ -26635,3 +26635,9 @@ Revisión de 12011–12015 sobre INSPIRE, DCOM, representación electrónica, li
 Revisión de 12016–12020 sobre el Consejo Consultivo de la AEPD, el Defensor del Pueblo Europeo, la Estrategia TIC, ANSI y el control de versiones distribuido. Véase el [registro 2343](cambios-lote-2343.json). Queda pendiente el cotejo con la academia.
 
 **12.015 con revisión registrada**, incluidas 151 pendientes, y **108 sin revisar**.
+
+## Lote 2344 — 10 de diciembre de 2026
+
+Revisión de 12021–12025 sobre DHCP, S/MIME, receta electrónica interoperable, PDF/A y procesos de MÉTRICA v3. Véase el [registro 2344](cambios-lote-2344.json). Queda pendiente el cotejo con la academia.
+
+**12.020 con revisión registrada**, incluidas 151 pendientes, y **103 sin revisar**.
