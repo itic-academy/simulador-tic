@@ -582899,35 +582899,81 @@
       "id": 12031,
       "bloque": 0,
       "tema": 0,
-      "texto": "La segmentación es un esquema de asignación de memoria que:",
+      "texto": "¿Cómo organiza el espacio de direcciones virtuales de un proceso la segmentación clásica?",
       "opciones": [
         "Divide la memoria física disponible en un número fijo de particiones cuyo tamaño también es fijo.",
         "Divide la memoria física disponible en particiones cuyo número y tamaño varía para adaptarse a las exigencias los procesos.",
-        "Divide el espacio de direcciones de cada proceso en bloques que puedan ser situados en áreas de memoria no contiguas.",
+        "Lo divide en segmentos lógicos de longitud variable que pueden ubicarse en zonas físicas no contiguas entre sí.",
         "Divide la memoria en dos particiones: una para el sistema operativo (modo privilegiado) y otra para los procesos de usuario."
       ],
       "respuesta_correcta": 2,
-      "comentarios": ""
+      "comentarios": "Cada segmento tiene una base y un límite propios. Por ejemplo, el código, el montón y la pila pueden situarse en regiones físicas separadas.",
+      "clasificacion": {
+        "A1": [
+          "A1-59"
+        ],
+        "A2": [
+          "A2-II-2"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-10",
+        "fuentes": [
+          {
+            "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-segmentation.pdf",
+            "referencia": "Arpaci-Dusseau y Arpaci-Dusseau, Operating Systems: Three Easy Pieces, Segmentation"
+          }
+        ],
+        "observaciones": "Cada segmento tiene una base y un límite propios. Por ejemplo, el código, el montón y la pila pueden situarse en regiones físicas separadas."
+      }
     },
     {
       "id": 12032,
       "bloque": 0,
       "tema": 0,
-      "texto": "Según el estándar SQL, una transacción es una secuencia de operaciones que:",
+      "texto": "¿Qué ocurre al ejecutar un ROLLBACK completo en una transacción de Oracle Database?",
       "opciones": [
-        "Se inicia con una sentencia BEGIN TRANSACTION y termina con una sentencia END TRANSACTION",
-        "Si se termina con un sentencia ROLLBACK, todos los cambios realizados por las diferentes transacciones desde el inicio de la sesión son cancelados",
-        "Puede iniciarse con la ejecución de una sentencia DML y se finaliza con una sentencia COMMIT o ROLLBACK",
-        "Si no finaliza con una sentencia COMMIT, el sistema debe devolver un mensaje de error"
+        "Se confirman todos los cambios de la sesión.",
+        "Se revierten incluso las transacciones confirmadas anteriormente.",
+        "Se deshacen los cambios sin confirmar de la transacción actual.",
+        "Solo se deshace la última sentencia ejecutada."
       ],
       "respuesta_correcta": 2,
-      "comentarios": ""
+      "comentarios": "ROLLBACK sin punto de salvaguarda deshace la transacción actual. COMMIT confirma sus cambios.",
+      "clasificacion": {
+        "A1": [
+          "A1-64"
+        ],
+        "A2": [
+          "A2-II-5"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-10",
+        "fuentes": [
+          {
+            "url": "https://docs.oracle.com/en/database/oracle/oracle-database/19/cncpt/transactions.html",
+            "referencia": "Oracle Database 19c, Transactions"
+          }
+        ],
+        "observaciones": "ROLLBACK sin punto de salvaguarda deshace la transacción actual. COMMIT confirma sus cambios."
+      }
     },
     {
       "id": 12033,
       "bloque": 0,
       "tema": 0,
-      "texto": "¿Qué versión de SQL incorporó las reglas de integridad referencial?",
+      "texto": "¿A qué revisión histórica del estándar SQL se asocia la extensión Integrity Enhancement Feature, que incorporó restricciones de integridad referencial?",
       "opciones": [
         "SQL-86",
         "SQL-89",
@@ -582935,27 +582981,73 @@
         "SQL-1999"
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "La revisión de 1989 incorporó la extensión de integridad. FIPS PUB 127-2 indica que dicha extensión ya aparecía como opción en FIPS PUB 127-1.",
+      "clasificacion": {
+        "A1": [
+          "A1-64"
+        ],
+        "A2": [
+          "A2-II-5"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "historica",
+        "fecha": "2026-12-10",
+        "fuentes": [
+          {
+            "url": "https://www.govinfo.gov/content/pkg/GOVPUB-C13-944dc69076ab0e4475894eaa364acdee/pdf/GOVPUB-C13-944dc69076ab0e4475894eaa364acdee.pdf#page=12",
+            "referencia": "NIST, FIPS PUB 127-2, antecedentes de Integrity Enhancement Feature"
+          }
+        ],
+        "observaciones": "La revisión de 1989 incorporó la extensión de integridad. FIPS PUB 127-2 indica que dicha extensión ya aparecía como opción en FIPS PUB 127-1."
+      }
     },
     {
       "id": 12034,
       "bloque": 0,
       "tema": 0,
-      "texto": "¿Cúal es un método aceptado de desnormalización de bases de datos?",
+      "texto": "¿Qué objeto de PostgreSQL almacena el resultado de una consulta para reutilizarlo y permite volver a generarlo con REFRESH?",
       "opciones": [
-        "Vistas materializadas.",
-        "Esquemas de copo de nieve.",
-        "Cubos OLAP.",
-        "Todos los anteriores."
+        "Una vista materializada.",
+        "Una vista ordinaria.",
+        "Una restricción CHECK.",
+        "Una clave ajena."
       ],
-      "respuesta_correcta": 3,
-      "comentarios": ""
+      "respuesta_correcta": 0,
+      "comentarios": "La vista materializada persiste el resultado de la consulta. REFRESH MATERIALIZED VIEW vuelve a calcularlo y actualiza los datos almacenados.",
+      "clasificacion": {
+        "A1": [
+          "A1-64"
+        ],
+        "A2": [
+          "A2-II-5"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-10",
+        "fuentes": [
+          {
+            "url": "https://www.postgresql.org/docs/current/rules-materializedviews.html",
+            "referencia": "PostgreSQL, Materialized Views"
+          }
+        ],
+        "observaciones": "La vista materializada persiste el resultado de la consulta. REFRESH MATERIALIZED VIEW vuelve a calcularlo y actualiza los datos almacenados."
+      }
     },
     {
       "id": 12035,
       "bloque": 0,
       "tema": 0,
-      "texto": "Un archivo creado en el formato de Protocolo de Inicio de Java Network, utilizado para lanzar y administrar programas de Java en una red o en la Web tiene la extensión:",
+      "texto": "¿Qué extensión identificaba los descriptores Java Network Launch Protocol utilizados por Java Web Start?",
       "opciones": [
         ".jre",
         ".jnlp",
@@ -582963,7 +583055,32 @@
         ".jstl"
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "Los descriptores .jnlp indicaban cómo iniciar una aplicación y obtener sus recursos. Oracle retiró Java Web Start del JDK 11.",
+      "clasificacion": {
+        "A1": [
+          "A1-67"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "historica",
+        "fecha": "2026-12-10",
+        "fuentes": [
+          {
+            "url": "https://docs.oracle.com/javase/8/docs/technotes/guides/javaws/developersguide/faq.html",
+            "referencia": "Oracle, preguntas frecuentes de Java Web Start en Java 8"
+          },
+          {
+            "url": "https://docs.oracle.com/en/java/javase/11/migrate/",
+            "referencia": "Oracle, guía de migración a JDK 11"
+          }
+        ],
+        "observaciones": "Los descriptores .jnlp indicaban cómo iniciar una aplicación y obtener sus recursos. Oracle retiró Java Web Start del JDK 11."
+      }
     },
     {
       "id": 12036,
