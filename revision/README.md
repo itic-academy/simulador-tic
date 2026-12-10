@@ -26765,3 +26765,5 @@ Las **12.123 preguntas** tienen revisión individual registrada. De ellas, **11.
 ## Resolución de pendientes — 10 de diciembre de 2026
 
 Se resolvieron las preguntas 54 y 60 sobre autoevaluación de sistemas de categoría básica del ENS e índices en PostgreSQL. Se conservan los estados previos en el [registro de resolución](resolucion-pendientes-2026-12-10.json). Inventario y verificador superados. **11.974 verificadas y 149 pendientes**.
+
+Se resolvieron las preguntas 68 y 73 sobre reenvío Ethernet y la clasificación de medidas en el anexo I de España Digital 2025. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-02.json). Inventario y verificador superados. **11.976 verificadas y 147 pendientes**.

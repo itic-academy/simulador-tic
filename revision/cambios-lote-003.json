@@ -1593,15 +1593,15 @@
         "id": 68,
         "bloque": 0,
         "tema": 0,
-        "texto": "Los equipos utilizados para la interconexión de redes en general se clasifican según el modelo OSI para la interconexión de Sistemas Abiertos. ¿Cuál de las siguientes afirmaciones es verdadera?",
+        "texto": "¿Qué criterio utiliza un conmutador Ethernet de capa 2 para reenviar una trama unicast cuyo destino figura en su tabla?",
         "opciones": [
-          "Los repetidores trabajan a nivel 1, los concentradores a nivel 2 y las pasarelas pueden trabajar desde el nivel 4 al 7.",
-          "Los repetidores trabajan a nivel 1, los conmutadores a nivel 2 y las pasarelas pueden trabajar desde el nivel 4 al 7.",
-          "Los concentradores y conmutadores trabajan a nivel 2, y los puentes a nivel 3.",
-          "Los conmutadores y los puentes trabajan a nivel 2 y los enrutadores a nivel 4."
+          "La dirección IP de origen.",
+          "La dirección MAC de destino.",
+          "El puerto TCP de destino.",
+          "El nombre DNS del equipo."
         ],
         "respuesta_correcta": 1,
-        "comentarios": "",
+        "comentarios": "El conmutador consulta la dirección MAC de destino en su tabla de reenvío del dominio de capa 2.",
         "clasificacion": {
           "A1": [
             "A1-110",
@@ -1620,10 +1620,15 @@
           "interconexion"
         ],
         "revision": {
-          "estado": "pendiente_ambiguedad",
-          "fecha": "2026-10-01",
-          "fuentes": [],
-          "observaciones": "La clasificación necesita distinguir conmutadores de capa 2 y multicapa; «pasarela» tiene varios usos y no fija por sí sola las capas 4–7. Pendiente de reformular con una fuente que delimite los dispositivos."
+          "estado": "corregida",
+          "fecha": "2026-12-10",
+          "fuentes": [
+            {
+              "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst6500/ios/15-3SY/config_guide/sup2T/15_2_sy_swcg_2T/ethernet_virtual_connection.html",
+              "referencia": "Cisco, Layer 2 Destination MAC Address-Based Forwarding"
+            }
+          ],
+          "observaciones": "Se acota la pregunta al reenvío Ethernet y se elimina la clasificación ambigua de pasarelas."
         }
       }
     },
