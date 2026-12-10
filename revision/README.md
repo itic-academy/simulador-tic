@@ -26593,3 +26593,9 @@ Revisión de 11976–11980 sobre contratación armonizada, normas de interoperab
 Revisión de 11981–11985 sobre prototipado evolutivo, Visitor, aseguramiento de calidad, madurez CMMI y encaminamiento. Véase el [registro 2336](cambios-lote-2336.json). Queda pendiente el cotejo con la academia.
 
 **11.980 con revisión registrada**, incluidas 151 pendientes, y **143 sin revisar**.
+
+## Lote 2337 — 10 de diciembre de 2026
+
+Revisión de 11986–11990 sobre circuitos ATM, reanuncios iBGP, EudraNet, capacidad HFC y virtualización completa. Véase el [registro 2337](cambios-lote-2337.json). Queda pendiente el cotejo con la academia.
+
+**11.985 con revisión registrada**, incluidas 151 pendientes, y **138 sin revisar**.
