@@ -583997,71 +583997,182 @@
       "id": 12061,
       "bloque": 0,
       "tema": 0,
-      "texto": "En UML (Unified Modeling Language), ¿cuál de estas relaciones NO es correcta?",
+      "texto": "¿Cuál de estos términos no designa una relación estructural de UML ni una forma de agregación?",
       "opciones": [
-        "De asociación.",
-        "De composición.",
-        "De herencia.",
-        "De concatenación."
+        "Asociación.",
+        "Agregación compuesta.",
+        "Generalización.",
+        "Concatenación."
       ],
       "respuesta_correcta": 3,
-      "comentarios": ""
+      "comentarios": "La generalización modela la relación entre un clasificador específico y otro más general. UML representa la composición como agregación compuesta en una asociación. La concatenación no es una relación estructural de UML.",
+      "clasificacion": {
+        "A1": [
+          "A1-89"
+        ],
+        "A2": [
+          "A2-III-9"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-10",
+        "fuentes": [
+          {
+            "url": "https://www.omg.org/spec/UML/2.5.1",
+            "referencia": "OMG UML 2.5.1, Generalization y Associations"
+          }
+        ],
+        "observaciones": "La generalización modela la relación entre un clasificador específico y otro más general. UML representa la composición como agregación compuesta en una asociación. La concatenación no es una relación estructural de UML."
+      }
     },
     {
       "id": 12062,
       "bloque": 0,
       "tema": 0,
-      "texto": "En un DFD, señalar aquella situación que no es correcta:",
+      "texto": "Según las convenciones del DFD de MÉTRICA v3, ¿cuál de estas afirmaciones es incorrecta?",
       "opciones": [
-        "Una entidad externa se relaciona con un proceso mediante uno o varios flujos de datos",
-        "Un almacén se repite en varios niveles de DFDs",
-        "Dos procesos se pueden comunicar, enviando datos de uno a otro, siempre que la comunicación entre ellos sea asíncrona",
-        "Un flujo de datos entra en un proceso que sólo realiza la transformación de dividir el flujo entrante en dos flujos salientes"
+        "Una entidad externa puede intercambiar datos con un proceso.",
+        "Un almacén puede aparecer en varios niveles de descomposición.",
+        "Un flujo directo entre procesos exige que el intercambio sea asíncrono.",
+        "Un proceso puede transformar un flujo de entrada en varios de salida."
       ],
       "respuesta_correcta": 2,
-      "comentarios": ""
+      "comentarios": "MÉTRICA v3 permite un flujo directo entre procesos cuando la información es síncrona. En la descripción de la técnica, el proceso de destino comienza al terminar el de origen.",
+      "clasificacion": {
+        "A1": [
+          "A1-90",
+          "A1-95"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-10",
+        "fuentes": [
+          {
+            "url": "https://administracionelectronica.gob.es/pae_Home/dam/jcr%3Ada7d91fa-d6bd-467c-be32-a72e27c603b3/METRICA_V3_Tecnicas.pdf#page=38",
+            "referencia": "MÉTRICA v3, Diagrama de Flujo de Datos, elementos"
+          }
+        ],
+        "observaciones": "MÉTRICA v3 permite un flujo directo entre procesos cuando la información es síncrona. En la descripción de la técnica, el proceso de destino comienza al terminar el de origen."
+      }
     },
     {
       "id": 12063,
       "bloque": 0,
       "tema": 0,
-      "texto": "¿Qué conceptos o elementos están presentes en un Diagrama de Actividad de UML?",
+      "texto": "¿Qué conjunto contiene únicamente tipos de nodos de control de un diagrama de actividades UML 2.5.1?",
       "opciones": [
-        "Condición, impresora, fork y conectador.",
-        "Estado inicial, condición, join y fork.",
-        "Acción, condición, paquete y asociación.",
-        "Conectador, paquete, condición y postcondición."
+        "Nodo inicial, impresora y nodo de bifurcación.",
+        "Nodo inicial, nodo de decisión, nodo de unión y nodo de bifurcación.",
+        "Acción, paquete y asociación.",
+        "Paquete, condición y postcondición."
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "El nodo inicial habilita el flujo inicial. El de decisión selecciona una rama, el de bifurcación abre flujos concurrentes y el de unión los sincroniza.",
+      "clasificacion": {
+        "A1": [
+          "A1-90"
+        ],
+        "A2": [
+          "A2-III-9"
+        ],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-10",
+        "fuentes": [
+          {
+            "url": "https://www.omg.org/spec/UML/2.5.1",
+            "referencia": "OMG UML 2.5.1, capítulo 15, Activities"
+          }
+        ],
+        "observaciones": "El nodo inicial habilita el flujo inicial. El de decisión selecciona una rama, el de bifurcación abre flujos concurrentes y el de unión los sincroniza."
+      }
     },
     {
       "id": 12064,
       "bloque": 0,
       "tema": 0,
-      "texto": "En un DFD los niveles de los diagramas que recogen la descomposición en niveles, desde el más general al más específico, se denominan:",
+      "texto": "En MÉTRICA v3, ¿qué muestra el primer DFD que se obtiene al descomponer el proceso único del diagrama de contexto?",
       "opciones": [
-        "Diagrama de sistema, subsistemas, funciones, subfunciones, procesos y subprocesos.",
-        "Diagrama de contexto, sistemas, subsistemas, funciones y subfunciones.",
-        "Diagrama de contexto, sistemas, funciones y subfunciones.",
-        "Diagrama de contexto, subsistemas, funciones, subfunciones y procesos."
+        "El diseño físico de todas las bases de datos.",
+        "Todos los procesos primitivos, con independencia de la complejidad.",
+        "Solo las entidades externas del sistema.",
+        "Los procesos principales o subsistemas."
       ],
       "respuesta_correcta": 3,
-      "comentarios": ""
+      "comentarios": "El diagrama de contexto representa el sistema como un único proceso. Su primera descomposición muestra los subsistemas, que se detallan en diagramas sucesivos hasta llegar a procesos primitivos.",
+      "clasificacion": {
+        "A1": [
+          "A1-90",
+          "A1-95"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-10",
+        "fuentes": [
+          {
+            "url": "https://administracionelectronica.gob.es/pae_Home/dam/jcr%3Ada7d91fa-d6bd-467c-be32-a72e27c603b3/METRICA_V3_Tecnicas.pdf#page=36",
+            "referencia": "MÉTRICA v3, Diagrama de Flujo de Datos, descomposición por niveles"
+          }
+        ],
+        "observaciones": "El diagrama de contexto representa el sistema como un único proceso. Su primera descomposición muestra los subsistemas, que se detallan en diagramas sucesivos hasta llegar a procesos primitivos."
+      }
     },
     {
       "id": 12065,
       "bloque": 0,
       "tema": 0,
-      "texto": "En el diagrama SADT, ¿qué interconexión NO existe?",
+      "texto": "En IDEF0, técnica derivada de SADT, ¿qué categoría ICOM se representa con una flecha que sale por el lado derecho de una caja?",
       "opciones": [
-        "salida-mecanismo",
-        "salida-realimentación",
-        "control-realimentación",
-        "entrada-realimentación"
+        "Entrada.",
+        "Salida.",
+        "Control.",
+        "Mecanismo."
       ],
       "respuesta_correcta": 1,
-      "comentarios": ""
+      "comentarios": "En la especificación histórica FIPS 183, las salidas se dibujan a la derecha, las entradas a la izquierda, los controles arriba y los mecanismos abajo. Se pregunta por la sintaxis documentada de IDEF0.",
+      "clasificacion": {
+        "A1": [
+          "A1-90"
+        ],
+        "A2": [],
+        "bloque_academia": null,
+        "estado": "revisada",
+        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+      },
+      "etiquetas": [],
+      "revision": {
+        "estado": "corregida",
+        "fecha": "2026-12-10",
+        "fuentes": [
+          {
+            "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/FIPS/fipspub183.pdf#page=24",
+            "referencia": "NIST FIPS 183, IDEF0, sintaxis de flechas ICOM"
+          }
+        ],
+        "observaciones": "En la especificación histórica FIPS 183, las salidas se dibujan a la derecha, las entradas a la izquierda, los controles arriba y los mecanismos abajo. Se pregunta por la sintaxis documentada de IDEF0."
+      }
     },
     {
       "id": 12066,

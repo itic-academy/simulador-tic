@@ -26683,3 +26683,9 @@ Revisión de 12051–12055 sobre Mi Carpeta Ciudadana, PKCS #11, riesgo material
 Revisión de 12056–12060 sobre viabilidad en MÉTRICA v3, acceso MAC, características de la nube según NIST, biometría del DNI y polimorfismo de subtipos. Véase el [registro 2351](cambios-lote-2351.json). Queda pendiente el cotejo con la academia.
 
 Inventario y verificador superados. **12.055 con revisión registrada**, incluidas 151 pendientes, y **68 sin revisar**.
+
+## Lote 2352 — 10 de diciembre de 2026
+
+Revisión de 12061–12065 sobre relaciones y nodos de control UML, flujos y descomposición DFD en MÉTRICA v3 y flechas ICOM en IDEF0. La última pregunta se reformula con una regla explícita de IDEF0, porque el original mezclaba tipos de flecha y realimentación. Véase el [registro 2352](cambios-lote-2352.json). Queda pendiente el cotejo con la academia.
+
+Inventario y verificador superados. **12.060 con revisión registrada**, incluidas 151 pendientes, y **63 sin revisar**.
