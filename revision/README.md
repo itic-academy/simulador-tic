@@ -26713,3 +26713,9 @@ Inventario y verificador superados. **12.075 con revisión registrada**, incluid
 Revisión de 12081–12085 sobre procesos abstractos WS-BPEL, diagrama de contexto y modelado de procesos con DFD, copias auténticas electrónicas y derecho de reunión. Se reformuló la pregunta sobre WS-BPEL para examinar una distinción definida por la especificación. Véase el [registro 2356](cambios-lote-2356.json). Queda pendiente el cotejo con la academia.
 
 Inventario y verificador superados. **12.080 con revisión registrada**, incluidas 151 pendientes, y **43 sin revisar**.
+
+## Lote 2357 — 10 de diciembre de 2026
+
+Revisión de 12086–12090 sobre moción de censura, categorías del modelo E-R extendido, alternativas textuales, Flexbox y etiquetado IEEE 802.1Q. La pregunta de accesibilidad se referencia al criterio 1.1.1 de WCAG 2.2 y la de VLAN pregunta por la posición y el tamaño de la etiqueta. Véase el [registro 2357](cambios-lote-2357.json). Queda pendiente el cotejo con la academia.
+
+Inventario y verificador superados. **12.085 con revisión registrada**, incluidas 151 pendientes, y **38 sin revisar**.
