@@ -26779,3 +26779,5 @@ Se resolvieron las preguntas 306 y 323 sobre los flujos SADT y las referencias r
 Se resolvieron las preguntas 438 y 700 sobre estructura alternativa y aprobación del Plan de Sistemas en MÉTRICA v3. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-07.json). Inventario y verificador superados. **11.986 verificadas y 137 pendientes**.
 
 Se resolvieron las preguntas 428 y 810 sobre almacenes compartidos en DFD y generación de imágenes arrancables con GNU GRUB. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-08.json). Inventario y verificador superados. **11.988 verificadas y 135 pendientes**.
+
+Se resolvieron las preguntas 76 y 692 sobre modos de ejecución de Windows y el entorno de ejecución de SCORM. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-09.json). Inventario y verificador superados. **11.990 verificadas y 133 pendientes**.

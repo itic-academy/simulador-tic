@@ -305,15 +305,15 @@
         "id": 76,
         "bloque": 0,
         "tema": 0,
-        "texto": "La arquitectura del kernel de Windows Server es:",
+        "texto": "En Windows, ¿dónde se ejecutan los componentes centrales del sistema operativo y los controladores de modo kernel?",
         "opciones": [
-          "Híbrida",
-          "Microkernel",
-          "Monolítica",
-          "Nuclear"
+          "En modo kernel, con un espacio de direcciones virtual compartido por el código de ese modo.",
+          "En un proceso aislado de modo usuario para cada componente central.",
+          "En el espacio de direcciones privado de la aplicación que los llama.",
+          "En el firmware, fuera del sistema operativo."
         ],
         "respuesta_correcta": 0,
-        "comentarios": "",
+        "comentarios": "El código de modo kernel comparte un espacio de direcciones virtual. Las aplicaciones de modo usuario tienen espacios de direcciones privados.",
         "clasificacion": {
           "A1": [
             "A1-61",
@@ -331,10 +331,15 @@
           "kernel"
         ],
         "revision": {
-          "estado": "pendiente_fuente",
-          "fecha": "2026-10-01",
-          "fuentes": [],
-          "observaciones": "Pendiente de localizar una fuente primaria que fundamente la clasificación híbrida del núcleo de la familia NT y delimitar la versión."
+          "fecha": "2026-12-10",
+          "estado": "corregida",
+          "observaciones": "Se examina la separación documentada de modos de ejecución y se elimina la clasificación ambigua del núcleo.",
+          "fuentes": [
+            {
+              "url": "https://learn.microsoft.com/en-us/windows-hardware/drivers/gettingstarted/user-mode-and-kernel-mode",
+              "referencia": "Microsoft Learn, User mode and kernel mode"
+            }
+          ]
         }
       }
     },
