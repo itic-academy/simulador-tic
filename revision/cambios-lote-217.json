@@ -154,15 +154,15 @@
         "id": 1403,
         "bloque": 0,
         "tema": 0,
-        "texto": "En relación con la gestión de versiones y su clasificación según su impacto en la infraestructura TI, ¿cómo se denomina la versión que representa importantes despliegues de software y hardware y que introduce modificaciones relevantes en la funcionalidad, características técnicas, etc.?",
+        "texto": "En SemVer 2.0.0, para un software con versión estable y una API pública declarada, ¿qué componente se incrementa al introducir un cambio incompatible en la API?",
         "opciones": [
-          "Línea base.",
-          "Mayor.",
-          "Menor.",
-          "Estándar."
+          "El número de compilación.",
+          "El componente mayor (MAJOR).",
+          "El componente menor (MINOR).",
+          "El componente de parche (PATCH)."
         ],
         "respuesta_correcta": 1,
-        "comentarios": "Pendiente de fuente primaria: se ha localizado la pregunta en un cuestionario oficial de examen con la clave «Mayor», y el temario de ITIC Academy, bloque 39, Calidad y mantenimiento, versión 2026, incluye versionado, releases y gestión de cambios. Sin embargo, no se ha localizado una fuente primaria vigente que defina universalmente esta taxonomía por impacto; major/minor no tiene significado idéntico en todos los esquemas de versiones y la guía histórica de ITIL no debe presentarse como norma actual. Se conserva en pendiente hasta verificar la versión concreta del marco al que aludía el examen. Correspondencia temática: A1-102 y A2-IV-4. Cotejo temático: ITIC Academy, bloque 39, Calidad y mantenimiento, versión 2026: versionado, releases y gestión de cambios; correspondencia A1-102 y A2-IV-4. El temario orienta la clasificación, no resuelve la falta de fuente primaria sobre la taxonomía concreta. La academia se usa para ubicar el contenido en el temario; las fuentes normativas/técnicas primarias citadas por separado sustentan la respuesta.",
+        "comentarios": "En SemVer, los cambios incompatibles incrementan MAJOR. MINOR se usa para funcionalidad compatible y PATCH para correcciones compatibles.",
         "clasificacion": {
           "A1": [
             "A1-102"
@@ -170,30 +170,25 @@
           "A2": [
             "A2-IV-4"
           ],
-          "bloque_academia": "ITIC Academy, bloque 39, Calidad y mantenimiento, versión 2026: versionado, releases y gestión de cambios; correspondencia A1-102 y A2-IV-4. El temario orienta la clasificación, no resuelve la falta de fuente primaria sobre la taxonomía concreta.",
+          "bloque_academia": "ITIC Academy, bloque 39, Calidad y mantenimiento, versión 2026",
           "estado": "revisada",
-          "nota": "Cotejo temático: ITIC Academy, bloque 39, Calidad y mantenimiento, versión 2026: versionado, releases y gestión de cambios; correspondencia A1-102 y A2-IV-4. El temario orienta la clasificación, no resuelve la falta de fuente primaria sobre la taxonomía concreta. La academia se usa para ubicar el contenido en el temario; las fuentes normativas/técnicas primarias citadas por separado sustentan la respuesta."
+          "nota": "Se conserva el cotejo académico temático del lote original. La respuesta se verifica en la fuente primaria indicada."
         },
         "etiquetas": [
-          "gestión de versiones",
-          "release management",
-          "versión mayor",
-          "clasificación histórica"
+          "SemVer",
+          "versionado",
+          "API"
         ],
         "revision": {
-          "estado": "pendiente_fuente",
-          "fecha": "2026-10-24",
+          "fecha": "2026-12-10",
+          "estado": "corregida",
+          "observaciones": "Se fija la especificación de versionado y se elimina la clasificación dependiente del impacto del despliegue.",
           "fuentes": [
             {
-              "url": "https://www.valladolid.gob.es/en/tablon-oficial/ayuntamiento-valladolid-tablon-oficial/convocatoria-provision-acceso-libre-6-plazas-tecnico-superi.files/897545-Cuestionario%20preguntas%20test%206%20plazas%20TSTI.pdf",
-              "referencia": "Ayuntamiento de Valladolid, cuestionario oficial de seis plazas de Técnico Superior de Tecnologías de la Información, pregunta que reproduce esta formulación y señala «Mayor» como respuesta. Es evidencia de procedencia/clave del banco de examen, no fuente normativa o primaria que valide el esquema."
-            },
-            {
-              "url": "https://drive.google.com/file/d/17PDaqPVVwhzfeplx9bzp8XjEXm_qlami/view",
-              "referencia": "ITIC Academy, ITIC Academy, bloque 39, Calidad y mantenimiento, versión 2026: versionado, releases y gestión de cambios; correspondencia A1-102 y A2-IV-4. El temario orienta la clasificación, no resuelve la falta de fuente primaria sobre la taxonomía concreta."
+              "url": "https://semver.org/spec/v2.0.0.html",
+              "referencia": "Semantic Versioning 2.0.0, apartado 8"
             }
-          ],
-          "observaciones": "Pendiente de fuente primaria: se ha localizado la pregunta en un cuestionario oficial de examen con la clave «Mayor», y el temario de ITIC Academy, bloque 39, Calidad y mantenimiento, versión 2026, incluye versionado, releases y gestión de cambios. Sin embargo, no se ha localizado una fuente primaria vigente que defina universalmente esta taxonomía por impacto; major/minor no tiene significado idéntico en todos los esquemas de versiones y la guía histórica de ITIL no debe presentarse como norma actual. Se conserva en pendiente hasta verificar la versión concreta del marco al que aludía el examen. Correspondencia temática: A1-102 y A2-IV-4. Cotejo temático: ITIC Academy, bloque 39, Calidad y mantenimiento, versión 2026: versionado, releases y gestión de cambios; correspondencia A1-102 y A2-IV-4. El temario orienta la clasificación, no resuelve la falta de fuente primaria sobre la taxonomía concreta. La academia se usa para ubicar el contenido en el temario; las fuentes normativas/técnicas primarias citadas por separado sustentan la respuesta."
+          ]
         }
       }
     },

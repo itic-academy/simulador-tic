@@ -26793,3 +26793,5 @@ Se resolvieron las preguntas 1603 y 1771 sobre monitorización de sesiones en Po
 Se resolvieron las preguntas 1797 y 2000 sobre el propósito de R y la separación de /home en RHEL 7. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-14.json). Inventario y verificador superados. **12.000 verificadas y 123 pendientes**.
 
 Se resolvieron las preguntas 1888 y 2007 sobre evidencias en la auditoría del ENS y el marco ITAF de ISACA. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-15.json). Inventario y verificador superados. **12.002 verificadas y 121 pendientes**.
+
+Se resolvieron las preguntas 1299 y 1403 sobre edX y versionado semántico. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-16.json). Inventario y verificador superados. **12.004 verificadas y 119 pendientes**.
