@@ -26731,3 +26731,9 @@ Inventario y verificador superados. **12.090 con revisión registrada**, incluid
 Revisión de 12096–12100 sobre Observer, cohesión, acoplamiento y patrones de comportamiento. Se concretó la variante pull de Observer y se sustituyó la lista genérica de principios de diseño por los criterios de evaluación de MÉTRICA v3. Véase el [registro 2359](cambios-lote-2359.json). Queda pendiente el cotejo con la academia.
 
 Inventario y verificador superados. **12.095 con revisión registrada**, incluidas 151 pendientes, y **28 sin revisar**.
+
+## Lote 2360 — 10 de diciembre de 2026
+
+Revisión de 12101–12105 sobre diseño modular, cohesión lógica, GRASP, Observer y acoplamiento de datos. Se sustituyó la opción «ninguna de las anteriores» por un ejemplo concreto de cohesión lógica y se precisó la distinción entre acoplamiento de datos, de marca y de control. Véase el [registro 2360](cambios-lote-2360.json). Queda pendiente el cotejo con la academia.
+
+Inventario y verificador superados. **12.100 con revisión registrada**, incluidas 151 pendientes, y **23 sin revisar**.
