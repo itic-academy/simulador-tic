@@ -26805,3 +26805,5 @@ Se resolvieron las preguntas 2121 y 2157 sobre autenticación de pagos mediante 
 Se resolvieron las preguntas 2733 y 2788 sobre límites de la potestad reglamentaria e identificación de requisitos en MÉTRICA v3. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-20.json). Inventario y verificador superados. **12.012 verificadas y 111 pendientes**.
 
 Se resolvieron las preguntas 2867 y 3262 sobre beneficios intangibles y el especialista en modelización de las sesiones JAD según MÉTRICA v3. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-21.json). Inventario y verificador superados. **12.014 verificadas y 109 pendientes**.
+
+Se resolvieron las preguntas 3265 y 4002 sobre la notación de mecanismos en SADT y el bajo acoplamiento para facilitar el mantenimiento. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-22.json). Inventario y verificador superados. **12.016 verificadas y 107 pendientes**.
