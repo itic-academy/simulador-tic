@@ -30,6 +30,6 @@ assert.match(context.questionTopicLabel(current.preguntas[9]), /A2 · I · Tema 
 assert.match(context.questionTopicLabel(current.preguntas[10]), /Corregida/);
 assert.match(context.questionTopicLabel(current.preguntas[12]), /ambiguo/);
 assert.match(context.questionTopicLabel(current.preguntas[24]), /Histórica verificada/);
-assert.match(context.questionTopicLabel(current.preguntas.find(q => !q.revision)), /Vigencia sin revisar/);
+assert.match(context.questionTopicLabel(before.preguntas.find(q => !q.revision)), /Vigencia sin revisar/);
 assert.match(context.questionTopicLabel(current.preguntas[40]), /Bloque de academia pendiente/);
 console.log(`Banco válido: ${changed.size} cambios registrados; ${current.preguntas.length - changed.size} preguntas restantes idénticas al original. Etiquetas de interfaz verificadas.`);
