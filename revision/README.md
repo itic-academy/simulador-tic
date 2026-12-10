@@ -26701,3 +26701,9 @@ Inventario y verificador superados. **12.065 con revisión registrada**, incluid
 Revisión de 12071–12075 sobre Scrum, diagramas de comunicación UML, modelo esencial de Yourdon, almacenes repetidos en DFD e historia de vida de entidades en SSADM. Se reformuló la pregunta sobre Scrum para evitar depender de la disponibilidad comercial de productos BPM. Véase el [registro 2354](cambios-lote-2354.json). Queda pendiente el cotejo con la academia.
 
 Inventario y verificador superados. **12.070 con revisión registrada**, incluidas 151 pendientes, y **53 sin revisar**.
+
+## Lote 2355 — 10 de diciembre de 2026
+
+Revisión de 12076–12080 sobre orquestación de servicios, prototipado, especificación de procesos primitivos y flujos de control y datos. Se sustituyó la generalización sobre todas las metodologías por una pregunta sobre la práctica de prototipado de MÉTRICA v3. Véase el [registro 2355](cambios-lote-2355.json). Queda pendiente el cotejo con la academia.
+
+Inventario y verificador superados. **12.075 con revisión registrada**, incluidas 151 pendientes, y **48 sin revisar**.
