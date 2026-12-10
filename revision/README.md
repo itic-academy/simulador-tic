@@ -26771,3 +26771,5 @@ Se resolvieron las preguntas 68 y 73 sobre reenvío Ethernet y la clasificación
 Se resolvieron las preguntas 80 y 86 sobre herencia directa en Java y circuitos X.25 en XOT. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-03.json). Inventario y verificador superados. **11.978 verificadas y 145 pendientes**.
 
 Se resolvieron las preguntas 88 y 95 sobre volatilidad de DRAM y troncal de edificio. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-04.json). Inventario y verificador superados. **11.980 verificadas y 143 pendientes**.
+
+Se resolvieron las preguntas 105 y 111 sobre HDB3 en la interfaz E12 y Moodle como LMS. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-05.json). Inventario y verificador superados. **11.982 verificadas y 141 pendientes**.
