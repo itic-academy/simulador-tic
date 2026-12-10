@@ -26809,3 +26809,5 @@ Se resolvieron las preguntas 2867 y 3262 sobre beneficios intangibles y el espec
 Se resolvieron las preguntas 3265 y 4002 sobre la notación de mecanismos en SADT y el bajo acoplamiento para facilitar el mantenimiento. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-22.json). Inventario y verificador superados. **12.016 verificadas y 107 pendientes**.
 
 Se resolvieron las preguntas 2254 y 4279 sobre actualización de estimaciones de costes y objetivo de tiempo de recuperación. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-23.json). Inventario y verificador superados. **12.018 verificadas y 105 pendientes**.
+
+Se resolvieron las preguntas 2680 y 3966 sobre ISO/IEC 25010:2023 y estimación de costes de mantenimiento en MÉTRICA v3. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-24.json). Inventario y verificador superados. **12.020 verificadas y 103 pendientes**.
