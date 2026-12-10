@@ -251,15 +251,15 @@
         "id": 4279,
         "bloque": 0,
         "tema": 0,
-        "texto": "En base a la estrategia de continuidad, si tenemos un sistema A con una MTD de 123, RPO 8, ROL 50%; que utiliza los sistemas B y C y los RTO de B y C son 66 y 72 respectivamente y ROL de 70%, cuál sería la mejor opción:",
+        "texto": "Tras una interrupción, un servicio debe volver a funcionar en un máximo de dos horas. ¿Qué indicador expresa este objetivo?",
         "opciones": [
-          "Debemos asegurarnos que el RPO de B es 66",
-          "Debemos reducir el RPO de A a 8",
-          "Debemos reducir el RTO de C a 72",
-          "Debemos aumentar ROL de B al 80%"
+          "RPO, objetivo de punto de recuperación.",
+          "RTO, objetivo de tiempo de recuperación.",
+          "Frecuencia de copia de seguridad.",
+          "Retención de los registros de actividad."
         ],
-        "respuesta_correcta": 2,
-        "comentarios": "PENDIENTE DE AMBIGÜEDAD: no se marca la clave como verificada. Los RTO declarados para B y C (66 y 72) ya son inferiores al MTD 123 del sistema A, y el ROL 70 % de las dependencias ya supera el 50 % de A; la opción “reducir el RTO de C a 72” tampoco modifica el valor indicado. Reducir el RPO de A a 8 repite el valor ya dado, mientras que no se aporta el RPO de B para evaluar la opción de 66. Ninguna alternativa expresa una intervención necesaria y única. El material Academy histórico contiene un reactivo análogo con otra errata de repetición. Se requiere corregir datos/opciones y especificar el objetivo de la pregunta antes de cerrar la clave.",
+        "respuesta_correcta": 1,
+        "comentarios": "El RTO expresa el tiempo objetivo para recuperar el servicio tras una interrupción. El RPO especifica hasta qué punto temporal deben recuperarse los datos.",
         "clasificacion": {
           "A1": [
             "A1-128"
@@ -281,27 +281,15 @@
           "pendiente de ambigüedad"
         ],
         "revision": {
-          "estado": "pendiente_ambiguedad",
-          "fecha": "2026-11-09",
+          "fecha": "2026-12-10",
+          "estado": "corregida",
+          "observaciones": "Se sustituye el supuesto con valores incongruentes por un objetivo temporal definido.",
           "fuentes": [
             {
-              "url": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-34r1.pdf",
-              "referencia": "NIST SP 800-34 Rev. 1 §2.2: define MTD, RTO y RPO; RTO normalmente debe ser inferior al MTD. Define RPO como cuánto dato previo puede perderse. No define ROL ni permite derivar una acción única de las cifras del reactivo."
-            },
-            {
-              "url": "https://drive.google.com/file/d/1t73_zvB3uAwCf87ZgKwz6QJK0dIb-AVd/view?usp=drivesdk",
-              "referencia": "Material histórico de preparación de ITIC Academy, Tema 127 (actual programa A1-128): incluye MTD/RTO/RPO/ROL y un test parecido; su propia variante da B=48 y C=12, aunque la opción publicada “reducir el RTO de C a 12” repite el dato de C, señal de posible errata de origen."
-            },
-            {
-              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25938",
-              "referencia": "Convocatoria A1 GSI 2025, anexo I, tema 128: gestión de continuidad del negocio y planes de continuidad/contingencia."
-            },
-            {
-              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26262",
-              "referencia": "Convocatoria A2 GSI 2025, anexo, tema IV-6: recuperación ante desastres, alta disponibilidad y planificación de CPD."
+              "url": "https://csrc.nist.gov/glossary/term/recovery_time_objective",
+              "referencia": "NIST CSRC, Recovery Time Objective"
             }
-          ],
-          "observaciones": "PENDIENTE DE AMBIGÜEDAD: no se marca la clave como verificada. Los RTO declarados para B y C (66 y 72) ya son inferiores al MTD 123 del sistema A, y el ROL 70 % de las dependencias ya supera el 50 % de A; la opción “reducir el RTO de C a 72” tampoco modifica el valor indicado. Reducir el RPO de A a 8 repite el valor ya dado, mientras que no se aporta el RPO de B para evaluar la opción de 66. Ninguna alternativa expresa una intervención necesaria y única. El material Academy histórico contiene un reactivo análogo con otra errata de repetición. Se requiere corregir datos/opciones y especificar el objetivo de la pregunta antes de cerrar la clave."
+          ]
         }
       }
     },

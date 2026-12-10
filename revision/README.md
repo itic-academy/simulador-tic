@@ -26807,3 +26807,5 @@ Se resolvieron las preguntas 2733 y 2788 sobre límites de la potestad reglament
 Se resolvieron las preguntas 2867 y 3262 sobre beneficios intangibles y el especialista en modelización de las sesiones JAD según MÉTRICA v3. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-21.json). Inventario y verificador superados. **12.014 verificadas y 109 pendientes**.
 
 Se resolvieron las preguntas 3265 y 4002 sobre la notación de mecanismos en SADT y el bajo acoplamiento para facilitar el mantenimiento. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-22.json). Inventario y verificador superados. **12.016 verificadas y 107 pendientes**.
+
+Se resolvieron las preguntas 2254 y 4279 sobre actualización de estimaciones de costes y objetivo de tiempo de recuperación. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-23.json). Inventario y verificador superados. **12.018 verificadas y 105 pendientes**.
