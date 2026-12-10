@@ -26737,3 +26737,9 @@ Inventario y verificador superados. **12.095 con revisión registrada**, incluid
 Revisión de 12101–12105 sobre diseño modular, cohesión lógica, GRASP, Observer y acoplamiento de datos. Se sustituyó la opción «ninguna de las anteriores» por un ejemplo concreto de cohesión lógica y se precisó la distinción entre acoplamiento de datos, de marca y de control. Véase el [registro 2360](cambios-lote-2360.json). Queda pendiente el cotejo con la academia.
 
 Inventario y verificador superados. **12.100 con revisión registrada**, incluidas 151 pendientes, y **23 sin revisar**.
+
+## Lote 2361 — 10 de diciembre de 2026
+
+Revisión de 12106–12110 sobre módulos, wireframes, tipos abstractos de datos, programación declarativa y clases e instancias de Java. Se corrigió la restricción injustificada de los TAD a datos simples y se sustituyó el enunciado ambiguo sobre clases por una pregunta referida a Java. Véase el [registro 2361](cambios-lote-2361.json). Queda pendiente el cotejo con la academia.
+
+Inventario y verificador superados. **12.105 con revisión registrada**, incluidas 151 pendientes, y **18 sin revisar**.
