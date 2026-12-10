@@ -1,0 +1,270 @@
+{
+  "fecha": "2026-12-10",
+  "alcance": "IDs 11991–11995; revisión individual con fuentes y pendientes explícitos.",
+  "cambios": [
+    {
+      "id": 11991,
+      "original": {
+        "id": 11991,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "En relación con las tecnologías de tratamiento de imágenes:",
+        "opciones": [
+          "En la norma CCITT (ahora UIT-T) grupo 4 se utiliza la técnica de la transformada discreta del coseno",
+          "En la norma JPEG se emplea la técnica de compresión Huffman para generar la DCT",
+          "La norma CCITT (ahora UIT-T) grupo 4 realiza una compresión sin pérdida de la información y, por el contrario, la compresión JPEG produce pérdida de información",
+          "JPEG es una norma de compresión y descompresión de imágenes en movimiento"
+        ],
+        "respuesta_correcta": 2,
+        "comentarios": ""
+      },
+      "actualizada": {
+        "id": 11991,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "¿Qué técnica de codificación caracteriza al modo secuencial básico (baseline) de JPEG?",
+        "opciones": [
+          "Codificación bidimensional de fax Grupo 4.",
+          "Codificación predictiva sin pérdidas.",
+          "Transformada discreta del coseno con cuantificación y codificación Huffman.",
+          "Predicción temporal entre fotogramas."
+        ],
+        "respuesta_correcta": 2,
+        "comentarios": "JPEG baseline transforma bloques mediante DCT y cuantifica sus coeficientes, paso en el que se pierde información. Luego los codifica mediante Huffman. JPEG 1 también especifica otros modos.",
+        "clasificacion": {
+          "A1": [
+            "A1-56"
+          ],
+          "A2": [],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [],
+        "revision": {
+          "estado": "corregida",
+          "fecha": "2026-12-10",
+          "fuentes": [
+            {
+              "url": "https://jpeg.org/jpeg/index.html",
+              "referencia": "JPEG Committee, JPEG 1, parte 1"
+            }
+          ],
+          "observaciones": "JPEG baseline transforma bloques mediante DCT y cuantifica sus coeficientes, paso en el que se pierde información. Luego los codifica mediante Huffman. JPEG 1 también especifica otros modos."
+        }
+      }
+    },
+    {
+      "id": 11992,
+      "original": {
+        "id": 11992,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "Respecto a las herramientas de explotación:",
+        "opciones": [
+          "Query and reporting' sirve para la elaboración de informes y listados a partir de la información de los almacenes de datos y los datamart.",
+          "El cuadro de mando analítico contiene información de toda la organización.",
+          "OLAP no es una herramienta de explotación.",
+          "A es falsa."
+        ],
+        "respuesta_correcta": 0,
+        "comentarios": ""
+      },
+      "actualizada": {
+        "id": 11992,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "¿Para qué se utiliza un conjunto de datos compartido en SQL Server Reporting Services?",
+        "opciones": [
+          "Para reutilizar la definición de una consulta y sus campos en varios informes.",
+          "Para crear una base de datos física por cada informe.",
+          "Para asignar al informe un tipo de gráfico fijo.",
+          "Para impedir que dos informes consulten el mismo origen."
+        ],
+        "respuesta_correcta": 0,
+        "comentarios": "Un conjunto compartido se define en el servidor y puede reutilizarse en distintos informes. Cada informe da su propia presentación a los datos.",
+        "clasificacion": {
+          "A1": [],
+          "A2": [
+            "A2-II-4"
+          ],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [],
+        "revision": {
+          "estado": "corregida",
+          "fecha": "2026-12-10",
+          "fuentes": [
+            {
+              "url": "https://learn.microsoft.com/en-us/sql/reporting-services/report-data/report-datasets-ssrs",
+              "referencia": "Microsoft Learn, conjuntos de datos de informes en SSRS"
+            }
+          ],
+          "observaciones": "Un conjunto compartido se define en el servidor y puede reutilizarse en distintos informes. Cada informe da su propia presentación a los datos."
+        }
+      }
+    },
+    {
+      "id": 11993,
+      "original": {
+        "id": 11993,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "En un sistema de memoria virtual, cuando un proceso en ejecución genera un 'fallo de página':",
+        "opciones": [
+          "Es un error grave del sistema operativo que ocasiona el aborto del programa",
+          "El sistema operativo busca en memoria secundaria (disco) la página que falta y la carga en memoria",
+          "El sistema operativo busca en memoria secundaria la página que falta y la intenta llevar a memoria; si no hay espacio para la nueva página, interrumpe la ejecución del programa, dando el control a otro proceso",
+          "Un proceso en ejecución nunca puede generar un fallo de página ya que de lo contrario todo el equipo 'caerá' produciéndose una reinicialización de la máquina"
+        ],
+        "respuesta_correcta": 1,
+        "comentarios": ""
+      },
+      "actualizada": {
+        "id": 11993,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "En un sistema con paginación bajo demanda, ¿qué hace normalmente el sistema operativo si un proceso accede a una página válida que solo está en el área de intercambio?",
+        "opciones": [
+          "Finaliza el proceso sin comprobar el acceso.",
+          "Recupera la página en memoria física y actualiza la traducción.",
+          "Reinicia el equipo para reconstruir las tablas de páginas.",
+          "Devuelve una página vacía en lugar de recuperar su contenido."
+        ],
+        "respuesta_correcta": 1,
+        "comentarios": "El fallo permite al sistema recuperar la página y reintentar el acceso. Otros fallos de página pueden tener causas diferentes, como un acceso inválido o la asignación inicial de memoria.",
+        "clasificacion": {
+          "A1": [
+            "A1-59"
+          ],
+          "A2": [
+            "A2-II-2"
+          ],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [],
+        "revision": {
+          "estado": "corregida",
+          "fecha": "2026-12-10",
+          "fuentes": [
+            {
+              "url": "https://docs.kernel.org/mm/page_tables.html",
+              "referencia": "Linux Kernel Documentation, Page Tables, page faults"
+            }
+          ],
+          "observaciones": "El fallo permite al sistema recuperar la página y reintentar el acceso. Otros fallos de página pueden tener causas diferentes, como un acceso inválido o la asignación inicial de memoria."
+        }
+      }
+    },
+    {
+      "id": 11994,
+      "original": {
+        "id": 11994,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "Indique cual de las siguientes opciones es un mecanismo de consenso utilizado en una blockchain:",
+        "opciones": [
+          "Singleton.",
+          "Semáforos.",
+          "Prueba de trabajo.",
+          "Algoritmo de Dijkstra."
+        ],
+        "respuesta_correcta": 2,
+        "comentarios": ""
+      },
+      "actualizada": {
+        "id": 11994,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "¿Cuál de estos mecanismos de consenso se utiliza en algunas cadenas de bloques?",
+        "opciones": [
+          "Singleton.",
+          "Semáforos.",
+          "Prueba de trabajo.",
+          "Algoritmo de Dijkstra."
+        ],
+        "respuesta_correcta": 2,
+        "comentarios": "La prueba de trabajo exige resolver un problema computacional para proponer un bloque. Otros diseños emplean mecanismos distintos, como la prueba de participación.",
+        "clasificacion": {
+          "A1": [
+            "A1-85"
+          ],
+          "A2": [],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [],
+        "revision": {
+          "estado": "corregida",
+          "fecha": "2026-12-10",
+          "fuentes": [
+            {
+              "url": "https://csrc.nist.gov/pubs/ir/8202/final",
+              "referencia": "NIST IR 8202, modelos de consenso en cadenas de bloques"
+            }
+          ],
+          "observaciones": "La prueba de trabajo exige resolver un problema computacional para proponer un bloque. Otros diseños emplean mecanismos distintos, como la prueba de participación."
+        }
+      }
+    },
+    {
+      "id": 11995,
+      "original": {
+        "id": 11995,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "Respecto a HTML5, señale la respuesta correcta:",
+        "opciones": [
+          "Su uso está recomendado para el desarrollo web de los sitios de la Administración General del Estado, siempre que no se incumpla la normativa de accesibilidad.",
+          "En ningún caso se recomienda el uso de HTML5 en el desarrollo web de los sitios de la Administración General del Estado.",
+          "Simplifica el desarrollo de sitios web porque elimina el uso de CSS (Cascading Style Sheets).",
+          "No permite incluir vídeo de forma nativa, siendo necesario recurrir siempre a complementos (plugins) externos."
+        ],
+        "respuesta_correcta": 0,
+        "comentarios": ""
+      },
+      "actualizada": {
+        "id": 11995,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "¿Qué elemento nativo de HTML permite incorporar vídeo a una página web?",
+        "opciones": [
+          "<video>",
+          "<canvas>",
+          "<picture>",
+          "<style>"
+        ],
+        "respuesta_correcta": 0,
+        "comentarios": "El elemento video representa un reproductor de vídeo y puede ofrecer controles nativos. Su reproducción depende de que el navegador admita el formato y el códec del archivo.",
+        "clasificacion": {
+          "A1": [
+            "A1-65"
+          ],
+          "A2": [
+            "A2-III-12"
+          ],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [],
+        "revision": {
+          "estado": "corregida",
+          "fecha": "2026-12-10",
+          "fuentes": [
+            {
+              "url": "https://html.spec.whatwg.org/multipage/media.html#the-video-element",
+              "referencia": "WHATWG HTML, elemento video"
+            }
+          ],
+          "observaciones": "El elemento video representa un reproductor de vídeo y puede ofrecer controles nativos. Su reproducción depende de que el navegador admita el formato y el códec del archivo."
+        }
+      }
+    }
+  ]
+}
