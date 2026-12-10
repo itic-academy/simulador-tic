@@ -1,0 +1,153 @@
+{
+  "fecha": "2026-12-11",
+  "resoluciones": [
+    {
+      "id": 8459,
+      "pregunta_anterior": {
+        "id": 8459,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "En cuál de las siguientes combinaciones de topologías de red, un fallo en el cableado de red, impedirá el funcionamiento de toda ella:",
+        "opciones": [
+          "Topología Estrella física y Mallada lógica.",
+          "Topología Anillo física y Bus lógica.",
+          "Topología Mallada física y Anillo lógica.",
+          "Topología Bus física y Estrella lógica."
+        ],
+        "respuesta_correcta": 3,
+        "comentarios": "Pendiente. El alcance de un fallo depende del tramo, del tipo de fallo y de la redundancia. La combinación de topologías no basta para identificar un fallo global. ",
+        "clasificacion": {
+          "A1": [
+            "A1-118"
+          ],
+          "A2": [
+            "A2-IV-8"
+          ],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [
+          "transmisión y cableado"
+        ],
+        "revision": {
+          "estado": "pendiente_ambiguedad",
+          "fecha": "2026-11-26",
+          "fuentes": [],
+          "observaciones": "Pendiente. El alcance de un fallo depende del tramo, del tipo de fallo y de la redundancia. La combinación de topologías no basta para identificar un fallo global. "
+        }
+      },
+      "pregunta_actualizada": {
+        "id": 8459,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "En una red con topología física en estrella y un único conmutador central, ¿qué ocurre si se corta únicamente el cable de un equipo y el conmutador sigue operativo?",
+        "opciones": [
+          "Se desconecta ese equipo y los demás pueden seguir comunicándose.",
+          "Dejan de funcionar todos los enlaces.",
+          "La red se convierte en un anillo.",
+          "Los equipos restantes pierden permanentemente sus direcciones MAC."
+        ],
+        "respuesta_correcta": 0,
+        "comentarios": "Cada equipo tiene un enlace independiente al conmutador central. El corte de uno de esos enlaces solo aísla al equipo conectado a él.",
+        "clasificacion": {
+          "A1": [
+            "A1-118"
+          ],
+          "A2": [
+            "A2-IV-8"
+          ],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [
+          "transmisión y cableado"
+        ],
+        "revision": {
+          "fecha": "2026-12-11",
+          "estado": "corregida",
+          "observaciones": "Se identifica el enlace afectado y se elimina la inferencia a partir de topologías física y lógica sin más detalle.",
+          "fuentes": [
+            {
+              "url": "https://www.ibm.com/think/topics/network-configuration",
+              "referencia": "IBM, Network Configuration, Star topologies"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 8573,
+      "pregunta_anterior": {
+        "id": 8573,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "¿Cuál de las siguientes alternativas NO se corresponde con el diseño básico de la arquitectura de un conmutador multinivel Gigabit Ethernet?",
+        "opciones": [
+          "Bus compartido.",
+          "Memoria compartida.",
+          "I/O compartida.",
+          "Crossbar."
+        ],
+        "respuesta_correcta": 0,
+        "comentarios": "Pendiente. El enunciado no define una arquitectura de referencia. Un bus compartido puede emplearse como tejido de conmutación, así que falta una fuente que justifique su exclusión.",
+        "clasificacion": {
+          "A1": [
+            "A1-115"
+          ],
+          "A2": [],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [
+          "tejido de conmutación"
+        ],
+        "revision": {
+          "estado": "pendiente_ambiguedad",
+          "fecha": "2026-11-26",
+          "fuentes": [],
+          "observaciones": "Pendiente. El enunciado no define una arquitectura de referencia. Un bus compartido puede emplearse como tejido de conmutación, así que falta una fuente que justifique su exclusión."
+        }
+      },
+      "pregunta_actualizada": {
+        "id": 8573,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "En un conmutador Cisco de capa 3, ¿qué interfaz lógica permite asignar una dirección IP a una VLAN para encaminar tráfico entre VLAN?",
+        "opciones": [
+          "Una interfaz virtual de conmutador (SVI).",
+          "Un puerto espejo SPAN.",
+          "Un enlace de consola serie.",
+          "Una interfaz de bucle invertido desligada de la VLAN."
+        ],
+        "respuesta_correcta": 0,
+        "comentarios": "Una SVI representa la VLAN como interfaz de capa 3. Puede actuar como puerta de enlace de los equipos de esa VLAN cuando el conmutador tiene habilitado el encaminamiento.",
+        "clasificacion": {
+          "A1": [
+            "A1-115"
+          ],
+          "A2": [],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [
+          "tejido de conmutación"
+        ],
+        "revision": {
+          "fecha": "2026-12-11",
+          "estado": "corregida",
+          "observaciones": "Se acota la pregunta a una función documentada de conmutación multicapa.",
+          "fuentes": [
+            {
+              "url": "https://www.cisco.com/c/en/us/td/docs/switches/datacenter/nexus5600/sw/interfaces/7x/b_5600_Interfaces_Config_Guide_Release_7x/m_6k_configuring_layer_3_interfaces.html",
+              "referencia": "Cisco Nexus 5600, Configuring Layer 3 Interfaces"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

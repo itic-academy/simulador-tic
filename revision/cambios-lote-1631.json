@@ -190,15 +190,15 @@
         "id": 8459,
         "bloque": 0,
         "tema": 0,
-        "texto": "En cuál de las siguientes combinaciones de topologías de red, un fallo en el cableado de red, impedirá el funcionamiento de toda ella:",
+        "texto": "En una red con topología física en estrella y un único conmutador central, ¿qué ocurre si se corta únicamente el cable de un equipo y el conmutador sigue operativo?",
         "opciones": [
-          "Topología Estrella física y Mallada lógica.",
-          "Topología Anillo física y Bus lógica.",
-          "Topología Mallada física y Anillo lógica.",
-          "Topología Bus física y Estrella lógica."
+          "Se desconecta ese equipo y los demás pueden seguir comunicándose.",
+          "Dejan de funcionar todos los enlaces.",
+          "La red se convierte en un anillo.",
+          "Los equipos restantes pierden permanentemente sus direcciones MAC."
         ],
-        "respuesta_correcta": 3,
-        "comentarios": "Pendiente. El alcance de un fallo depende del tramo, del tipo de fallo y de la redundancia. La combinación de topologías no basta para identificar un fallo global. ",
+        "respuesta_correcta": 0,
+        "comentarios": "Cada equipo tiene un enlace independiente al conmutador central. El corte de uno de esos enlaces solo aísla al equipo conectado a él.",
         "clasificacion": {
           "A1": [
             "A1-118"
@@ -214,10 +214,15 @@
           "transmisión y cableado"
         ],
         "revision": {
-          "estado": "pendiente_ambiguedad",
-          "fecha": "2026-11-26",
-          "fuentes": [],
-          "observaciones": "Pendiente. El alcance de un fallo depende del tramo, del tipo de fallo y de la redundancia. La combinación de topologías no basta para identificar un fallo global. "
+          "fecha": "2026-12-11",
+          "estado": "corregida",
+          "observaciones": "Se identifica el enlace afectado y se elimina la inferencia a partir de topologías física y lógica sin más detalle.",
+          "fuentes": [
+            {
+              "url": "https://www.ibm.com/think/topics/network-configuration",
+              "referencia": "IBM, Network Configuration, Star topologies"
+            }
+          ]
         }
       }
     },

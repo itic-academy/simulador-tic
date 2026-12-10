@@ -132,15 +132,15 @@
         "id": 8573,
         "bloque": 0,
         "tema": 0,
-        "texto": "¿Cuál de las siguientes alternativas NO se corresponde con el diseño básico de la arquitectura de un conmutador multinivel Gigabit Ethernet?",
+        "texto": "En un conmutador Cisco de capa 3, ¿qué interfaz lógica permite asignar una dirección IP a una VLAN para encaminar tráfico entre VLAN?",
         "opciones": [
-          "Bus compartido.",
-          "Memoria compartida.",
-          "I/O compartida.",
-          "Crossbar."
+          "Una interfaz virtual de conmutador (SVI).",
+          "Un puerto espejo SPAN.",
+          "Un enlace de consola serie.",
+          "Una interfaz de bucle invertido desligada de la VLAN."
         ],
         "respuesta_correcta": 0,
-        "comentarios": "Pendiente. El enunciado no define una arquitectura de referencia. Un bus compartido puede emplearse como tejido de conmutación, así que falta una fuente que justifique su exclusión.",
+        "comentarios": "Una SVI representa la VLAN como interfaz de capa 3. Puede actuar como puerta de enlace de los equipos de esa VLAN cuando el conmutador tiene habilitado el encaminamiento.",
         "clasificacion": {
           "A1": [
             "A1-115"
@@ -154,10 +154,15 @@
           "tejido de conmutación"
         ],
         "revision": {
-          "estado": "pendiente_ambiguedad",
-          "fecha": "2026-11-26",
-          "fuentes": [],
-          "observaciones": "Pendiente. El enunciado no define una arquitectura de referencia. Un bus compartido puede emplearse como tejido de conmutación, así que falta una fuente que justifique su exclusión."
+          "fecha": "2026-12-11",
+          "estado": "corregida",
+          "observaciones": "Se acota la pregunta a una función documentada de conmutación multicapa.",
+          "fuentes": [
+            {
+              "url": "https://www.cisco.com/c/en/us/td/docs/switches/datacenter/nexus5600/sw/interfaces/7x/b_5600_Interfaces_Config_Guide_Release_7x/m_6k_configuring_layer_3_interfaces.html",
+              "referencia": "Cisco Nexus 5600, Configuring Layer 3 Interfaces"
+            }
+          ]
         }
       }
     },
