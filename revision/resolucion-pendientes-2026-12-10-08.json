@@ -1,0 +1,169 @@
+{
+  "fecha": "2026-12-10",
+  "resoluciones": [
+    {
+      "id": 428,
+      "pregunta_anterior": {
+        "id": 428,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "Respecto a los DFD: ¿Cuál de las siguientes afirmaciones no es verdadera?",
+        "opciones": [
+          "No es necesario que los nombres en los almacenes de datos y los de las entidades coincidan",
+          "Cada almacén de los DFD debe corresponder con una entidad, o una relación o una combinación de ambos",
+          "En el caso de utilizar un único diccionario de datos las entradas deberán coincidir",
+          "Deben existir procesos en el DFD para crear y eliminar ocurrencias de cada una de las entidades del modelo de datos"
+        ],
+        "respuesta_correcta": 3,
+        "comentarios": "",
+        "clasificacion": {
+          "A1": [
+            "A1-90",
+            "A1-95"
+          ],
+          "A2": [
+            "A2-III-2"
+          ],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [
+          "DFD",
+          "pendiente-fuente"
+        ],
+        "revision": {
+          "estado": "pendiente_fuente",
+          "fecha": "2026-10-15",
+          "fuentes": [],
+          "observaciones": "El original mezcla reglas de correspondencia entre DFD y modelo de datos sin identificar metodología. No se ha confirmado la clave D ni la universalidad de A–C. El PDF oficial de técnicas de MÉTRICA en https://administracionelectronica.gob.es/pae_Home/dam/jcr:da7d91fa-d6bd-467c-be32-a72e27c603b3/METRICA_V3_Tecnicas.pdf devuelve Request Rejected; las búsquedas no recuperaron el pasaje necesario. Se conserva íntegro y no se certifica."
+        }
+      },
+      "pregunta_actualizada": {
+        "id": 428,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "En un DFD de MÉTRICA v3, ¿a partir de qué nivel aparece por primera vez un almacén de datos compartido?",
+        "opciones": [
+          "El diagrama de contexto, en todos los casos.",
+          "El nivel en el que solo aparece una entidad externa.",
+          "El nivel en el que dos o más procesos acceden al almacén.",
+          "El nivel más bajo, aunque varios procesos accedan a él antes."
+        ],
+        "respuesta_correcta": 2,
+        "comentarios": "MÉTRICA v3 sitúa la primera aparición del almacén en el nivel donde acceden a él dos o más procesos.",
+        "clasificacion": {
+          "A1": [
+            "A1-90",
+            "A1-95"
+          ],
+          "A2": [
+            "A2-III-2"
+          ],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [
+          "DFD",
+          "almacenes de datos",
+          "MÉTRICA v3"
+        ],
+        "revision": {
+          "fecha": "2026-12-10",
+          "estado": "corregida",
+          "observaciones": "Se acota la pregunta a una regla explícita sobre almacenes en DFD.",
+          "fuentes": [
+            {
+              "url": "https://administracionelectronica.gob.es/pae_Home/dam/jcr%3Ada7d91fa-d6bd-467c-be32-a72e27c603b3/METRICA_V3_Tecnicas.pdf#page=34",
+              "referencia": "MÉTRICA v3, DFD, almacén de datos"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 810,
+      "pregunta_anterior": {
+        "id": 810,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "¿Cuál de los siguientes comandos se utilizan para crear un cd boot de una instalación de Linux?",
+        "opciones": [
+          "mkboot disk.",
+          "bootfp disk.",
+          "ww and rawrite.",
+          "dd and rawrite."
+        ],
+        "respuesta_correcta": 3,
+        "comentarios": "Pendiente de ambigüedad. El enunciado no precisa distribución, época ni si pregunta por crear un CD arrancable o escribir una imagen de arranque en otro medio. `dd` y `rawrite` tienen usos y plataformas distintos, y la clave original no permite inferir un procedimiento único. Se conserva pregunta y respuesta sin certificarlas hasta cotejar el manual de academia o el supuesto histórico concreto.",
+        "clasificacion": {
+          "A1": [
+            "A1-60"
+          ],
+          "A2": [
+            "A2-IV-1"
+          ],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [
+          "Linux",
+          "arranque",
+          "CD de instalación",
+          "dd",
+          "rawrite",
+          "mkbootdisk"
+        ],
+        "revision": {
+          "estado": "pendiente_ambiguedad",
+          "fecha": "2026-10-22",
+          "fuentes": [],
+          "observaciones": "Pendiente de ambigüedad. El enunciado no precisa distribución, época ni si pregunta por crear un CD arrancable o escribir una imagen de arranque en otro medio. `dd` y `rawrite` tienen usos y plataformas distintos, y la clave original no permite inferir un procedimiento único. Se conserva pregunta y respuesta sin certificarlas hasta cotejar el manual de academia o el supuesto histórico concreto."
+        }
+      },
+      "pregunta_actualizada": {
+        "id": 810,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "¿Qué utilidad de GNU GRUB genera una imagen ISO arrancable para un medio de rescate?",
+        "opciones": [
+          "grub-mkrescue.",
+          "grub-set-default.",
+          "grub-editenv.",
+          "grub-script-check."
+        ],
+        "respuesta_correcta": 0,
+        "comentarios": "grub-mkrescue genera la imagen de rescate arrancable, que después puede grabarse en un disco óptico o escribirse en una unidad USB.",
+        "clasificacion": {
+          "A1": [
+            "A1-60"
+          ],
+          "A2": [
+            "A2-IV-1"
+          ],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [
+          "Linux",
+          "arranque",
+          "GRUB"
+        ],
+        "revision": {
+          "fecha": "2026-12-10",
+          "estado": "corregida",
+          "observaciones": "Se distingue generar la imagen arrancable de escribir una imagen existente.",
+          "fuentes": [
+            {
+              "url": "https://www.gnu.org/software/grub/manual/grub/html_node/Invoking-grub_002dmkrescue.html",
+              "referencia": "GNU GRUB Manual, Invoking grub-mkrescue"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -26777,3 +26777,5 @@ Se resolvieron las preguntas 105 y 111 sobre HDB3 en la interfaz E12 y Moodle co
 Se resolvieron las preguntas 306 y 323 sobre los flujos SADT y las referencias remotas de Java RMI. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-06.json). Inventario y verificador superados. **11.984 verificadas y 139 pendientes**.
 
 Se resolvieron las preguntas 438 y 700 sobre estructura alternativa y aprobación del Plan de Sistemas en MÉTRICA v3. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-07.json). Inventario y verificador superados. **11.986 verificadas y 137 pendientes**.
+
+Se resolvieron las preguntas 428 y 810 sobre almacenes compartidos en DFD y generación de imágenes arrancables con GNU GRUB. Véase el [registro de resolución](resolucion-pendientes-2026-12-10-08.json). Inventario y verificador superados. **11.988 verificadas y 135 pendientes**.

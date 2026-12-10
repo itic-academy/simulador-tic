@@ -421,15 +421,15 @@
         "id": 428,
         "bloque": 0,
         "tema": 0,
-        "texto": "Respecto a los DFD: ¿Cuál de las siguientes afirmaciones no es verdadera?",
+        "texto": "En un DFD de MÉTRICA v3, ¿a partir de qué nivel aparece por primera vez un almacén de datos compartido?",
         "opciones": [
-          "No es necesario que los nombres en los almacenes de datos y los de las entidades coincidan",
-          "Cada almacén de los DFD debe corresponder con una entidad, o una relación o una combinación de ambos",
-          "En el caso de utilizar un único diccionario de datos las entradas deberán coincidir",
-          "Deben existir procesos en el DFD para crear y eliminar ocurrencias de cada una de las entidades del modelo de datos"
+          "El diagrama de contexto, en todos los casos.",
+          "El nivel en el que solo aparece una entidad externa.",
+          "El nivel en el que dos o más procesos acceden al almacén.",
+          "El nivel más bajo, aunque varios procesos accedan a él antes."
         ],
-        "respuesta_correcta": 3,
-        "comentarios": "",
+        "respuesta_correcta": 2,
+        "comentarios": "MÉTRICA v3 sitúa la primera aparición del almacén en el nivel donde acceden a él dos o más procesos.",
         "clasificacion": {
           "A1": [
             "A1-90",
@@ -444,13 +444,19 @@
         },
         "etiquetas": [
           "DFD",
-          "pendiente-fuente"
+          "almacenes de datos",
+          "MÉTRICA v3"
         ],
         "revision": {
-          "estado": "pendiente_fuente",
-          "fecha": "2026-10-15",
-          "fuentes": [],
-          "observaciones": "El original mezcla reglas de correspondencia entre DFD y modelo de datos sin identificar metodología. No se ha confirmado la clave D ni la universalidad de A–C. El PDF oficial de técnicas de MÉTRICA en https://administracionelectronica.gob.es/pae_Home/dam/jcr:da7d91fa-d6bd-467c-be32-a72e27c603b3/METRICA_V3_Tecnicas.pdf devuelve Request Rejected; las búsquedas no recuperaron el pasaje necesario. Se conserva íntegro y no se certifica."
+          "fecha": "2026-12-10",
+          "estado": "corregida",
+          "observaciones": "Se acota la pregunta a una regla explícita sobre almacenes en DFD.",
+          "fuentes": [
+            {
+              "url": "https://administracionelectronica.gob.es/pae_Home/dam/jcr%3Ada7d91fa-d6bd-467c-be32-a72e27c603b3/METRICA_V3_Tecnicas.pdf#page=34",
+              "referencia": "MÉTRICA v3, DFD, almacén de datos"
+            }
+          ]
         }
       }
     },

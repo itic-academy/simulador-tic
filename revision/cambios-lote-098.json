@@ -270,15 +270,15 @@
         "id": 810,
         "bloque": 0,
         "tema": 0,
-        "texto": "¿Cuál de los siguientes comandos se utilizan para crear un cd boot de una instalación de Linux?",
+        "texto": "¿Qué utilidad de GNU GRUB genera una imagen ISO arrancable para un medio de rescate?",
         "opciones": [
-          "mkboot disk.",
-          "bootfp disk.",
-          "ww and rawrite.",
-          "dd and rawrite."
+          "grub-mkrescue.",
+          "grub-set-default.",
+          "grub-editenv.",
+          "grub-script-check."
         ],
-        "respuesta_correcta": 3,
-        "comentarios": "Pendiente de ambigüedad. El enunciado no precisa distribución, época ni si pregunta por crear un CD arrancable o escribir una imagen de arranque en otro medio. `dd` y `rawrite` tienen usos y plataformas distintos, y la clave original no permite inferir un procedimiento único. Se conserva pregunta y respuesta sin certificarlas hasta cotejar el manual de academia o el supuesto histórico concreto.",
+        "respuesta_correcta": 0,
+        "comentarios": "grub-mkrescue genera la imagen de rescate arrancable, que después puede grabarse en un disco óptico o escribirse en una unidad USB.",
         "clasificacion": {
           "A1": [
             "A1-60"
@@ -293,16 +293,18 @@
         "etiquetas": [
           "Linux",
           "arranque",
-          "CD de instalación",
-          "dd",
-          "rawrite",
-          "mkbootdisk"
+          "GRUB"
         ],
         "revision": {
-          "estado": "pendiente_ambiguedad",
-          "fecha": "2026-10-22",
-          "fuentes": [],
-          "observaciones": "Pendiente de ambigüedad. El enunciado no precisa distribución, época ni si pregunta por crear un CD arrancable o escribir una imagen de arranque en otro medio. `dd` y `rawrite` tienen usos y plataformas distintos, y la clave original no permite inferir un procedimiento único. Se conserva pregunta y respuesta sin certificarlas hasta cotejar el manual de academia o el supuesto histórico concreto."
+          "fecha": "2026-12-10",
+          "estado": "corregida",
+          "observaciones": "Se distingue generar la imagen arrancable de escribir una imagen existente.",
+          "fuentes": [
+            {
+              "url": "https://www.gnu.org/software/grub/manual/grub/html_node/Invoking-grub_002dmkrescue.html",
+              "referencia": "GNU GRUB Manual, Invoking grub-mkrescue"
+            }
+          ]
         }
       }
     }
