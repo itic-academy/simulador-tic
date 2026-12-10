@@ -1,0 +1,186 @@
+{
+  "fecha": "2026-12-10",
+  "resoluciones": [
+    {
+      "id": 1603,
+      "pregunta_anterior": {
+        "id": 1603,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "En el Sistema Gestor de Base de Datos BASIS queremos saber los usuarios conectados en un determinado momento. ¿Qué comando permite mostrar un listado con dicha información?",
+        "opciones": [
+          "select user from basis_user",
+          "Select from pg_user",
+          "select username from v$session",
+          "sh/s k=1"
+        ],
+        "respuesta_correcta": 3,
+        "comentarios": "La respuesta original se conserva sin validar. No se ha localizado una fuente primaria identificable del producto BASIS que confirme la orden propietaria `sh/s k=1`; otras opciones parecen pertenecer a Oracle/PostgreSQL y no pueden atribuirse a BASIS. Pendiente localizar el manual exacto (producto, versión y sintaxis) antes de certificar una clave. Cotejo curricular: ITIC Academy, bloque 29 Bases de Datos, SQL y Modelado de Datos, versión 2026.1 (31-08-2026); el bloque de SGBD y administración de bases de datos sitúa curricularmente la consulta de sesiones BASIS (A1-63 y A2-IV-2); se deja pendiente la respuesta hasta hallar el manual primario del producto y versión. Correspondencia con A1-63, A2-IV-2 contrastada con revision/temario-oficial.json y BOE-A-2025-25938/BOE-A-2025-26262. El temario de academia orienta la clasificación; las fuentes técnicas primarias determinan las respuestas.",
+        "clasificacion": {
+          "A1": [
+            "A1-63"
+          ],
+          "A2": [
+            "A2-IV-2"
+          ],
+          "bloque_academia": "ITIC Academy, bloque 29 Bases de Datos, SQL y Modelado de Datos, versión 2026.1 (31-08-2026); el bloque de SGBD y administración de bases de datos sitúa curricularmente la consulta de sesiones BASIS (A1-63 y A2-IV-2); se deja pendiente la respuesta hasta hallar el manual primario del producto y versión",
+          "estado": "revisada",
+          "nota": "Cotejo curricular: ITIC Academy, bloque 29 Bases de Datos, SQL y Modelado de Datos, versión 2026.1 (31-08-2026); el bloque de SGBD y administración de bases de datos sitúa curricularmente la consulta de sesiones BASIS (A1-63 y A2-IV-2); se deja pendiente la respuesta hasta hallar el manual primario del producto y versión. Correspondencia con A1-63, A2-IV-2 contrastada con revision/temario-oficial.json y BOE-A-2025-25938/BOE-A-2025-26262. El temario de academia orienta la clasificación; las fuentes técnicas primarias determinan las respuestas."
+        },
+        "etiquetas": [
+          "BASIS",
+          "SGBD",
+          "sesiones",
+          "usuarios conectados",
+          "administración"
+        ],
+        "revision": {
+          "estado": "pendiente_fuente",
+          "fecha": "2026-10-27",
+          "fuentes": [
+            {
+              "url": "https://drive.google.com/file/d/1-wKuG48GY5sRyLdbCrJU5gWxyILwNiqJ/view?usp=drivesdk",
+              "referencia": "ITIC Academy, bloque 29 Bases de Datos, SQL y Modelado de Datos, versión 2026.1 (31-08-2026); el bloque de SGBD y administración de bases de datos sitúa curricularmente la consulta de sesiones BASIS (A1-63 y A2-IV-2); se deja pendiente la respuesta hasta hallar el manual primario del producto y versión. Correspondencia oficial contrastada con revision/temario-oficial.json y los programas BOE-A-2025-25938 (A1) y BOE-A-2025-26262 (A2)."
+            }
+          ],
+          "observaciones": "La respuesta original se conserva sin validar. No se ha localizado una fuente primaria identificable del producto BASIS que confirme la orden propietaria `sh/s k=1`; otras opciones parecen pertenecer a Oracle/PostgreSQL y no pueden atribuirse a BASIS. Pendiente localizar el manual exacto (producto, versión y sintaxis) antes de certificar una clave. Cotejo curricular: ITIC Academy, bloque 29 Bases de Datos, SQL y Modelado de Datos, versión 2026.1 (31-08-2026); el bloque de SGBD y administración de bases de datos sitúa curricularmente la consulta de sesiones BASIS (A1-63 y A2-IV-2); se deja pendiente la respuesta hasta hallar el manual primario del producto y versión. Correspondencia con A1-63, A2-IV-2 contrastada con revision/temario-oficial.json y BOE-A-2025-25938/BOE-A-2025-26262. El temario de academia orienta la clasificación; las fuentes técnicas primarias determinan las respuestas."
+        }
+      },
+      "pregunta_actualizada": {
+        "id": 1603,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "¿Qué vista de PostgreSQL muestra una fila por proceso de servidor e incluye el usuario asociado cuando procede?",
+        "opciones": [
+          "pg_database.",
+          "pg_stat_activity.",
+          "pg_stat_replication.",
+          "pg_tables."
+        ],
+        "respuesta_correcta": 1,
+        "comentarios": "pg_stat_activity describe la actividad actual de cada proceso de servidor. En un proceso asociado a una sesión, usename identifica el usuario.",
+        "clasificacion": {
+          "A1": [
+            "A1-63"
+          ],
+          "A2": [
+            "A2-IV-2"
+          ],
+          "bloque_academia": "ITIC Academy, bloque 29 Bases de Datos, SQL y Modelado de Datos, versión 2026.1",
+          "estado": "revisada",
+          "nota": "Se conserva el cotejo temático del lote original sobre administración de bases de datos. La vista concreta se verifica en la documentación de PostgreSQL."
+        },
+        "etiquetas": [
+          "PostgreSQL",
+          "sesiones",
+          "monitorización"
+        ],
+        "revision": {
+          "fecha": "2026-12-10",
+          "estado": "corregida",
+          "observaciones": "Se conserva el original BASIS en el historial y se evalúa la misma operación administrativa en un motor con documentación pública.",
+          "fuentes": [
+            {
+              "url": "https://www.postgresql.org/docs/16/monitoring-stats.html#MONITORING-PG-STAT-ACTIVITY-VIEW",
+              "referencia": "PostgreSQL 16, pg_stat_activity"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 1771,
+      "pregunta_anterior": {
+        "id": 1771,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "Los términos EDA, ZDA y HDA bajo TIA-942 de un CPD:",
+        "opciones": [
+          "tiene que ver con sistemas de alimentación ininterrumpida.",
+          "tiene que ver con sistemas de control de acceso.",
+          "tiene que ver con sistemas ignífugos.",
+          "tiene que ver con áreas del CPD."
+        ],
+        "respuesta_correcta": 3,
+        "comentarios": "Cotejo de temario: el bloque cubre CPD, áreas de distribución y TIA-942-C. La fuente formativa confirma la cobertura, pero no sustituye la fuente primaria técnica que falta para dar por probadas las expansiones exactas de EDA/HDA/ZDA; por eso permanece pendiente de fuente. Cotejo curricular: ITIC Academy, bloque 26, Hardware, servidores, CPD, almacenamiento y virtualización, versión 2026.1 (31-08-2026); apartados de CPD e infraestructura de cableado y § 5 sobre TIA-942-C; los epígrafes de programa A1-53 y A1-110 cubren centros de proceso de datos e interconexión/cableado.. Encaje A1-53, A1-110 comprobado frente a revision/temario-oficial.json y convocatorias BOE-A-2025-25938 (A1) y BOE-A-2025-26262 (A2). El temario de academia se usa para cotejo de cobertura, no como autoridad normativa/técnica.",
+        "clasificacion": {
+          "A1": [
+            "A1-53",
+            "A1-110"
+          ],
+          "A2": [],
+          "bloque_academia": "ITIC Academy, bloque 26, Hardware, servidores, CPD, almacenamiento y virtualización, versión 2026.1 (31-08-2026); apartados de CPD e infraestructura de cableado y § 5 sobre TIA-942-C; los epígrafes de programa A1-53 y A1-110 cubren centros de proceso de datos e interconexión/cableado",
+          "estado": "revisada",
+          "nota": "Cotejo curricular: ITIC Academy, bloque 26, Hardware, servidores, CPD, almacenamiento y virtualización, versión 2026.1 (31-08-2026); apartados de CPD e infraestructura de cableado y § 5 sobre TIA-942-C; los epígrafes de programa A1-53 y A1-110 cubren centros de proceso de datos e interconexión/cableado. Encaje A1-53, A1-110 comprobado frente a revision/temario-oficial.json y convocatorias BOE-A-2025-25938 (A1) y BOE-A-2025-26262 (A2). El temario de academia se usa para cotejo de cobertura, no como autoridad normativa/técnica."
+        },
+        "etiquetas": [
+          "TIA-942",
+          "CPD",
+          "EDA",
+          "HDA",
+          "ZDA",
+          "cableado estructurado"
+        ],
+        "revision": {
+          "estado": "pendiente_fuente",
+          "fecha": "2026-10-27",
+          "fuentes": [
+            {
+              "url": "https://tiaonline.org/standard/tia-942/",
+              "referencia": "TIA, ficha oficial del estándar ANSI/TIA-942, revisión C publicada en mayo de 2024: confirma que la norma vigente aborda infraestructura y topología de centros de datos; la ficha pública no incluye el glosario/definiciones de EDA, HDA y ZDA."
+            },
+            {
+              "url": "https://tiaonline.org/wp-content/uploads/2024/05/TIA-942-C-DC-infrastructure-stadard_TIA-white-paper.pdf",
+              "referencia": "TIA, TIA-942-C Data Center Infrastructure Standard, white paper (2024): material oficial de introducción al estándar, pero no expone las definiciones completas de las tres siglas preguntadas."
+            },
+            {
+              "url": "https://drive.google.com/file/d/1xwthhXbCj-TsATaIDQSI21MsALa-a-FA/view?usp=drivesdk",
+              "referencia": "ITIC Academy, bloque 26, Hardware, servidores, CPD, almacenamiento y virtualización, versión 2026.1 (31-08-2026); apartados de CPD e infraestructura de cableado y § 5 sobre TIA-942-C; los epígrafes de programa A1-53 y A1-110 cubren centros de proceso de datos e interconexión/cableado; epígrafe revisado en el documento de Drive. Correspondencia oficial cotejada con los programas publicados en BOE."
+            }
+          ],
+          "observaciones": "Cotejo de temario: el bloque cubre CPD, áreas de distribución y TIA-942-C. La fuente formativa confirma la cobertura, pero no sustituye la fuente primaria técnica que falta para dar por probadas las expansiones exactas de EDA/HDA/ZDA; por eso permanece pendiente de fuente. Cotejo curricular: ITIC Academy, bloque 26, Hardware, servidores, CPD, almacenamiento y virtualización, versión 2026.1 (31-08-2026); apartados de CPD e infraestructura de cableado y § 5 sobre TIA-942-C; los epígrafes de programa A1-53 y A1-110 cubren centros de proceso de datos e interconexión/cableado. Encaje A1-53, A1-110 comprobado frente a revision/temario-oficial.json y convocatorias BOE-A-2025-25938 (A1) y BOE-A-2025-26262 (A2). El temario de academia se usa para cotejo de cobertura, no como autoridad normativa/técnica."
+        }
+      },
+      "pregunta_actualizada": {
+        "id": 1771,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "Según la terminología TIA-942 recogida en el diccionario de la TIA, ¿qué espacio del CPD se denomina EDA?",
+        "opciones": [
+          "El espacio ocupado por los armarios o bastidores de equipos.",
+          "El punto de entrada de la red externa al edificio.",
+          "El espacio reservado a las oficinas del personal.",
+          "El conducto vertical de la troncal."
+        ],
+        "respuesta_correcta": 0,
+        "comentarios": "EDA significa Equipment Distribution Area. Identifica el espacio de la sala informática ocupado por los bastidores o armarios de equipos.",
+        "clasificacion": {
+          "A1": [
+            "A1-53",
+            "A1-110"
+          ],
+          "A2": [],
+          "bloque_academia": "ITIC Academy, bloque 26, Hardware, servidores, CPD, almacenamiento y virtualización, versión 2026.1 (31-08-2026); apartados de CPD e infraestructura de cableado y § 5 sobre TIA-942-C; los epígrafes de programa A1-53 y A1-110 cubren centros de proceso de datos e interconexión/cableado",
+          "estado": "revisada",
+          "nota": "Cotejo curricular: ITIC Academy, bloque 26, Hardware, servidores, CPD, almacenamiento y virtualización, versión 2026.1 (31-08-2026); apartados de CPD e infraestructura de cableado y § 5 sobre TIA-942-C; los epígrafes de programa A1-53 y A1-110 cubren centros de proceso de datos e interconexión/cableado. Encaje A1-53, A1-110 comprobado frente a revision/temario-oficial.json y convocatorias BOE-A-2025-25938 (A1) y BOE-A-2025-26262 (A2). El temario de academia se usa para cotejo de cobertura, no como autoridad normativa/técnica."
+        },
+        "etiquetas": [
+          "CPD",
+          "TIA-942",
+          "EDA"
+        ],
+        "revision": {
+          "fecha": "2026-12-10",
+          "estado": "corregida",
+          "observaciones": "Se acota la pregunta a la definición confirmada en el diccionario de la entidad normalizadora.",
+          "fuentes": [
+            {
+              "url": "https://standards.tiaonline.org/standards_/committees/documents/2017-02_TIA_Working_Dictionary.pdf#page=22",
+              "referencia": "TIA Working Dictionary, Equipment Distribution Area, referencia a TIA-942"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -166,15 +166,15 @@
         "id": 1603,
         "bloque": 0,
         "tema": 0,
-        "texto": "En el Sistema Gestor de Base de Datos BASIS queremos saber los usuarios conectados en un determinado momento. ¿Qué comando permite mostrar un listado con dicha información?",
+        "texto": "¿Qué vista de PostgreSQL muestra una fila por proceso de servidor e incluye el usuario asociado cuando procede?",
         "opciones": [
-          "select user from basis_user",
-          "Select from pg_user",
-          "select username from v$session",
-          "sh/s k=1"
+          "pg_database.",
+          "pg_stat_activity.",
+          "pg_stat_replication.",
+          "pg_tables."
         ],
-        "respuesta_correcta": 3,
-        "comentarios": "La respuesta original se conserva sin validar. No se ha localizado una fuente primaria identificable del producto BASIS que confirme la orden propietaria `sh/s k=1`; otras opciones parecen pertenecer a Oracle/PostgreSQL y no pueden atribuirse a BASIS. Pendiente localizar el manual exacto (producto, versión y sintaxis) antes de certificar una clave. Cotejo curricular: ITIC Academy, bloque 29 Bases de Datos, SQL y Modelado de Datos, versión 2026.1 (31-08-2026); el bloque de SGBD y administración de bases de datos sitúa curricularmente la consulta de sesiones BASIS (A1-63 y A2-IV-2); se deja pendiente la respuesta hasta hallar el manual primario del producto y versión. Correspondencia con A1-63, A2-IV-2 contrastada con revision/temario-oficial.json y BOE-A-2025-25938/BOE-A-2025-26262. El temario de academia orienta la clasificación; las fuentes técnicas primarias determinan las respuestas.",
+        "respuesta_correcta": 1,
+        "comentarios": "pg_stat_activity describe la actividad actual de cada proceso de servidor. En un proceso asociado a una sesión, usename identifica el usuario.",
         "clasificacion": {
           "A1": [
             "A1-63"
@@ -182,27 +182,25 @@
           "A2": [
             "A2-IV-2"
           ],
-          "bloque_academia": "ITIC Academy, bloque 29 Bases de Datos, SQL y Modelado de Datos, versión 2026.1 (31-08-2026); el bloque de SGBD y administración de bases de datos sitúa curricularmente la consulta de sesiones BASIS (A1-63 y A2-IV-2); se deja pendiente la respuesta hasta hallar el manual primario del producto y versión",
+          "bloque_academia": "ITIC Academy, bloque 29 Bases de Datos, SQL y Modelado de Datos, versión 2026.1",
           "estado": "revisada",
-          "nota": "Cotejo curricular: ITIC Academy, bloque 29 Bases de Datos, SQL y Modelado de Datos, versión 2026.1 (31-08-2026); el bloque de SGBD y administración de bases de datos sitúa curricularmente la consulta de sesiones BASIS (A1-63 y A2-IV-2); se deja pendiente la respuesta hasta hallar el manual primario del producto y versión. Correspondencia con A1-63, A2-IV-2 contrastada con revision/temario-oficial.json y BOE-A-2025-25938/BOE-A-2025-26262. El temario de academia orienta la clasificación; las fuentes técnicas primarias determinan las respuestas."
+          "nota": "Se conserva el cotejo temático del lote original sobre administración de bases de datos. La vista concreta se verifica en la documentación de PostgreSQL."
         },
         "etiquetas": [
-          "BASIS",
-          "SGBD",
+          "PostgreSQL",
           "sesiones",
-          "usuarios conectados",
-          "administración"
+          "monitorización"
         ],
         "revision": {
-          "estado": "pendiente_fuente",
-          "fecha": "2026-10-27",
+          "fecha": "2026-12-10",
+          "estado": "corregida",
+          "observaciones": "Se conserva el original BASIS en el historial y se evalúa la misma operación administrativa en un motor con documentación pública.",
           "fuentes": [
             {
-              "url": "https://drive.google.com/file/d/1-wKuG48GY5sRyLdbCrJU5gWxyILwNiqJ/view?usp=drivesdk",
-              "referencia": "ITIC Academy, bloque 29 Bases de Datos, SQL y Modelado de Datos, versión 2026.1 (31-08-2026); el bloque de SGBD y administración de bases de datos sitúa curricularmente la consulta de sesiones BASIS (A1-63 y A2-IV-2); se deja pendiente la respuesta hasta hallar el manual primario del producto y versión. Correspondencia oficial contrastada con revision/temario-oficial.json y los programas BOE-A-2025-25938 (A1) y BOE-A-2025-26262 (A2)."
+              "url": "https://www.postgresql.org/docs/16/monitoring-stats.html#MONITORING-PG-STAT-ACTIVITY-VIEW",
+              "referencia": "PostgreSQL 16, pg_stat_activity"
             }
-          ],
-          "observaciones": "La respuesta original se conserva sin validar. No se ha localizado una fuente primaria identificable del producto BASIS que confirme la orden propietaria `sh/s k=1`; otras opciones parecen pertenecer a Oracle/PostgreSQL y no pueden atribuirse a BASIS. Pendiente localizar el manual exacto (producto, versión y sintaxis) antes de certificar una clave. Cotejo curricular: ITIC Academy, bloque 29 Bases de Datos, SQL y Modelado de Datos, versión 2026.1 (31-08-2026); el bloque de SGBD y administración de bases de datos sitúa curricularmente la consulta de sesiones BASIS (A1-63 y A2-IV-2); se deja pendiente la respuesta hasta hallar el manual primario del producto y versión. Correspondencia con A1-63, A2-IV-2 contrastada con revision/temario-oficial.json y BOE-A-2025-25938/BOE-A-2025-26262. El temario de academia orienta la clasificación; las fuentes técnicas primarias determinan las respuestas."
+          ]
         }
       }
     },
