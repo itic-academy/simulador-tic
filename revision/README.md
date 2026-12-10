@@ -26587,3 +26587,9 @@ Revisión de 11971–11975 sobre el bucle de abonado, gNodeB, phpBB, el Tratado 
 Revisión de 11976–11980 sobre contratación armonizada, normas de interoperabilidad, infraestructura como código, autenticación X.509 e identificación documental. Véase el [registro 2335](cambios-lote-2335.json). Queda pendiente el cotejo con la academia.
 
 **11.975 con revisión registrada**, incluidas 151 pendientes, y **148 sin revisar**.
+
+## Lote 2336 — 10 de diciembre de 2026
+
+Revisión de 11981–11985 sobre prototipado evolutivo, Visitor, aseguramiento de calidad, madurez CMMI y encaminamiento. Véase el [registro 2336](cambios-lote-2336.json). Queda pendiente el cotejo con la academia.
+
+**11.980 con revisión registrada**, incluidas 151 pendientes, y **143 sin revisar**.
