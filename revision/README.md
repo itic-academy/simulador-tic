@@ -26605,3 +26605,9 @@ Revisión de 11986–11990 sobre circuitos ATM, reanuncios iBGP, EudraNet, capac
 Revisión de 11991–11995 sobre JPEG, informes, paginación bajo demanda, prueba de trabajo y vídeo en HTML. Véase el [registro 2338](cambios-lote-2338.json). Queda pendiente el cotejo con la academia.
 
 **11.990 con revisión registrada**, incluidas 151 pendientes, y **133 sin revisar**.
+
+## Lote 2339 — 10 de diciembre de 2026
+
+Revisión de 11996–12000 sobre la FSF, ordenación por burbuja, SANE, claves primarias y cargas OLAP. Véase el [registro 2339](cambios-lote-2339.json). Queda pendiente el cotejo con la academia.
+
+**11.995 con revisión registrada**, incluidas 151 pendientes, y **128 sin revisar**.
