@@ -26695,3 +26695,9 @@ Inventario y verificador superados. **12.060 con revisión registrada**, incluid
 Revisión de 12066–12070 sobre niveles y entidades externas de un DFD, consistencia de la descomposición, diagramas de secuencia en MÉTRICA v3 y WS-BPEL. Se fijó la numeración de niveles en la 12066 y se reformularon las preguntas de diagramas y lenguajes a partir de definiciones comprobables. Véase el [registro 2353](cambios-lote-2353.json). Queda pendiente el cotejo con la academia.
 
 Inventario y verificador superados. **12.065 con revisión registrada**, incluidas 151 pendientes, y **58 sin revisar**.
+
+## Lote 2354 — 10 de diciembre de 2026
+
+Revisión de 12071–12075 sobre Scrum, diagramas de comunicación UML, modelo esencial de Yourdon, almacenes repetidos en DFD e historia de vida de entidades en SSADM. Se reformuló la pregunta sobre Scrum para evitar depender de la disponibilidad comercial de productos BPM. Véase el [registro 2354](cambios-lote-2354.json). Queda pendiente el cotejo con la academia.
+
+Inventario y verificador superados. **12.070 con revisión registrada**, incluidas 151 pendientes, y **53 sin revisar**.
