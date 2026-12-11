@@ -103405,15 +103405,15 @@
       "id": 2185,
       "bloque": 0,
       "tema": 0,
-      "texto": "En el procesamiento cooperativo de arquitecturas cliente-servidor, ¿Cuál de los siguientes NO es propio de dicho procesamiento cooperativo?",
+      "texto": "Según la descripción del procesamiento distribuido en la documentación de Oracle SQL*Net, ¿qué ocurre al completar una transacción cooperativa?",
       "opciones": [
-        "Múltiple Server",
-        "Cooperación de procesos paralelos",
-        "Cooperación de base de datos",
-        "Cooperación de balanceadores"
+        "El cliente y uno o varios servidores interactúan para completar la misma transacción.",
+        "El cliente ejecuta por sí solo todos los pasos de la transacción.",
+        "Cada participante ejecuta una transacción independiente sin intercambiar datos.",
+        "El reparto de conexiones sustituye el intercambio de peticiones y resultados."
       ],
-      "respuesta_correcta": 3,
-      "comentarios": "No se verifica la clave heredada. Las fuentes técnicas consultadas describen cooperación como división/coordinación de trabajo entre procesos o plataformas, pero no respaldan una lista canónica con las cuatro categorías de las opciones. «Cooperación de balanceadores» podría ser arquitectura de alta disponibilidad o distribución de carga, pero el enunciado no delimita el marco taxonómico ni la definición de «propio». Se conserva texto y clave originales y queda pendiente de aclaración o referencia al manual/temario del que se extrajo. Cotejo curricular: A1-65/A2-II-6 encuadran arquitecturas de desarrollo web y cliente-servidor. El bloque 30 da contexto de sistemas de información. La fuente de academia disponible no permite validar la lista histórica de categorías; el registro conserva la pregunta como pendiente de ambigüedad. Correspondencia A1-65, A2-II-6 cotejada con los materiales de academia indicados y con los programas oficiales de las convocatorias programas oficiales A1 BOE-A-2025-25938 y A2 GSI BOE-A-2025-26262, cotejados con revision/temario-oficial.json. La academia se utiliza para encuadre curricular; la respuesta se apoya en las fuentes técnicas primarias citadas.",
+      "respuesta_correcta": 0,
+      "comentarios": "El cliente y los servidores intercambian peticiones y resultados para completar una misma transacción. La aplicación y la base de datos pueden residir en máquinas distintas.",
       "clasificacion": {
         "A1": [
           "A1-65"
@@ -103421,9 +103421,9 @@
         "A2": [
           "A2-II-6"
         ],
-        "bloque_academia": "ITIC Academy, bloque 30 Tecnologías de sistemas de información, versión 2026.1; A1-65/A2-II-6 encuadran arquitecturas de desarrollo web y cliente-servidor. El bloque 30 da contexto de sistemas de información. La fuente de academia disponible no permite validar la lista histórica de categorías; el registro conserva la pregunta como pendiente de ambigüedad.",
+        "bloque_academia": "ITIC Academy, bloque 30 Tecnologías de sistemas de información, versión 2026.1",
         "estado": "revisada",
-        "nota": "A1-65/A2-II-6 encuadran arquitecturas de desarrollo web y cliente-servidor. El bloque 30 da contexto de sistemas de información. La fuente de academia disponible no permite validar la lista histórica de categorías; el registro conserva la pregunta como pendiente de ambigüedad. Correspondencia A1-65, A2-II-6 cotejada con los materiales de academia indicados y con los programas oficiales de las convocatorias programas oficiales A1 BOE-A-2025-25938 y A2 GSI BOE-A-2025-26262, cotejados con revision/temario-oficial.json. La academia se utiliza para encuadre curricular; la respuesta se apoya en las fuentes técnicas primarias citadas."
+        "nota": "Arquitectura cliente-servidor y procesamiento distribuido. Cotejo curricular con el bloque 30 y los temas oficiales A1-65 y A2-II-6."
       },
       "etiquetas": [
         "procesamiento cooperativo",
@@ -103431,12 +103431,12 @@
         "procesamiento distribuido"
       ],
       "revision": {
-        "estado": "pendiente_ambiguedad",
-        "fecha": "2026-10-28",
+        "estado": "corregida",
+        "fecha": "2026-12-11",
         "fuentes": [
           {
             "url": "https://docs.oracle.com/cd/A59447_01/nt_804ee/doc/network.804/a48385/ch1.htm",
-            "referencia": "Oracle SQL*Net, introducción al procesamiento distribuido: describe el procesamiento cooperativo como interacción entre cliente y servidores para completar una transacción distribuida; no establece la taxonomía de las cuatro opciones de esta pregunta."
+            "referencia": "Oracle SQL*Net, «Distributed Processing» y «SQL*Net in Distributed Processing»."
           },
           {
             "url": "https://public.dhe.ibm.com/s390/zos/racf/pdf/r99_rrsf_appc.pdf",
@@ -103455,7 +103455,7 @@
             "referencia": "Convocatoria A2 GSI consultada; programa del anexo, tema(s) A2-II-6."
           }
         ],
-        "observaciones": "No se verifica la clave heredada. Las fuentes técnicas consultadas describen cooperación como división/coordinación de trabajo entre procesos o plataformas, pero no respaldan una lista canónica con las cuatro categorías de las opciones. «Cooperación de balanceadores» podría ser arquitectura de alta disponibilidad o distribución de carga, pero el enunciado no delimita el marco taxonómico ni la definición de «propio». Se conserva texto y clave originales y queda pendiente de aclaración o referencia al manual/temario del que se extrajo. Cotejo curricular: A1-65/A2-II-6 encuadran arquitecturas de desarrollo web y cliente-servidor. El bloque 30 da contexto de sistemas de información. La fuente de academia disponible no permite validar la lista histórica de categorías; el registro conserva la pregunta como pendiente de ambigüedad. Correspondencia A1-65, A2-II-6 cotejada con los materiales de academia indicados y con los programas oficiales de las convocatorias programas oficiales A1 BOE-A-2025-25938 y A2 GSI BOE-A-2025-26262, cotejados con revision/temario-oficial.json. La academia se utiliza para encuadre curricular; la respuesta se apoya en las fuentes técnicas primarias citadas."
+        "observaciones": "Se sustituye la taxonomía histórica de las opciones por una pregunta sobre la cooperación en una transacción. El registro conserva la versión previa."
       }
     },
     {

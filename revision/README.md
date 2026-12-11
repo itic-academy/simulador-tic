@@ -26851,3 +26851,5 @@ Se resolvieron las preguntas 6329 y 8625 sobre redundancia de fuentes de aliment
 Se resolvieron las preguntas 6744 y 8379 sobre etiquetas de formulario y ampliación de texto según WCAG 2.2. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-06.json). Inventario y verificador superados. **12.058 verificadas y 65 pendientes**.
 
 Se resolvió la pregunta 1303 sobre la gestión de interacciones con clientes mediante CRM. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-07.json). Inventario y verificador superados. **12.059 verificadas y 64 pendientes**.
+
+Se resolvió la pregunta 2185 sobre la cooperación entre cliente y servidores en una transacción distribuida. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-08.json). Inventario y verificador superados. **12.060 verificadas y 63 pendientes**.
