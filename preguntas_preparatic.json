@@ -226586,15 +226586,15 @@
       "id": 4492,
       "bloque": 0,
       "tema": 0,
-      "texto": "En una auditoría de comunicaciones al realizar un análisis detallado de los costes operativos, no será relevante considerar:",
+      "texto": "Al auditar el coste operativo de una NAT Gateway zonal de Amazon VPC, ¿qué magnitudes explican sus cargos propios de disponibilidad y procesamiento, sin contar cargos adicionales de transferencia?",
       "opciones": [
-        "Volumen de datos transmitidos",
-        "Tiempos de duración de conexión",
-        "Protocolo de comunicación",
-        "Facilidades estáticas y dinámicas de conexión"
+        "Las horas de disponibilidad de la pasarela y los gigabytes que procesa.",
+        "Los minutos de cada conexión y el número de protocolos utilizados.",
+        "El número de instancias y la duración de cada sesión TCP.",
+        "El número de usuarios y las conexiones establecidas por segundo."
       ],
-      "respuesta_correcta": 2,
-      "comentarios": "Pendiente de resolución: sin definir el servicio, el contrato ni el modelo tarifario no es posible afirmar que el protocolo carezca de relevancia para los costes. Puede afectar indirectamente a consumo, rendimiento o infraestructura; las opciones sobre volumen, duración y modalidad de conexión también dependen del plan contratado. Se conserva la clave heredada solo como dato del banco, no como respuesta verificada.",
+      "respuesta_correcta": 0,
+      "comentarios": "AWS distingue el cargo por tiempo de disponibilidad de la NAT Gateway y el cargo por volumen de datos procesados. Los cargos de transferencia dependen además de la ruta del tráfico y se contabilizan por separado.",
       "clasificacion": {
         "A1": [
           "A1-38"
@@ -226604,18 +226604,24 @@
         ],
         "bloque_academia": 16,
         "estado": "revisada",
-        "nota": "ITIC Academy, bloque 16. La respuesta concreta queda pendiente porque depende del modelo tarifario, no fijado en el reactivo."
+        "nota": "Análisis de costes operativos de comunicaciones. Cotejo curricular con ITIC Academy, bloque 16."
       },
       "etiquetas": [
         "auditoría de comunicaciones",
         "costes operativos",
-        "tarifas de telecomunicaciones"
+        "Amazon VPC",
+        "NAT Gateway"
       ],
       "revision": {
-        "estado": "pendiente_ambiguedad",
-        "fecha": "2026-11-10",
-        "fuentes": [],
-        "observaciones": "No se verifica la clave heredada: el peso de protocolo, volumen, duración y modalidad de conexión depende de la arquitectura y el contrato/tarifa. Para cerrar el reactivo, indicar un plan tarifario concreto o preguntar por conceptos de facturación frente a elementos técnicos."
+        "estado": "corregida",
+        "fecha": "2026-12-11",
+        "fuentes": [
+          {
+            "url": "https://aws.amazon.com/vpc/pricing/",
+            "referencia": "AWS, Amazon VPC Pricing, sección NAT Gateway Pricing y ejemplo zonal."
+          }
+        ],
+        "observaciones": "Se fija un servicio y un modelo tarifario verificable. El registro conserva las opciones y clave originales."
       }
     },
     {
