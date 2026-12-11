@@ -25521,14 +25521,15 @@
       "id": 635,
       "bloque": 0,
       "tema": 0,
-      "texto": "Las Normas Gamma son unas técnicas de recuperación de información:",
+      "texto": "En un sistema de recuperación de información que pondera los términos del documento y de la consulta, ¿qué representan los pesos numéricos?",
       "opciones": [
-        "también conocidas como retroalimentación",
-        "que asignan valores relativos de importancia a los términos de la consulta y grados de indexación a los términos de cada documento",
-        "menos eficaces que las basadas en sistemas booleanos tradicionales"
+        "La importancia relativa de los términos para representar el documento o la consulta.",
+        "El orden alfabético de los términos en el vocabulario.",
+        "La posición exacta del término en el fichero original.",
+        "El orden cronológico de indexación de los documentos."
       ],
-      "respuesta_correcta": 1,
-      "comentarios": "",
+      "respuesta_correcta": 0,
+      "comentarios": "Los pesos permiten diferenciar la contribución de los términos a la representación de documentos y consultas. Entre los factores usados para calcularlos figuran la frecuencia del término y la frecuencia inversa de documento.",
       "clasificacion": {
         "A1": [
           "A1-105"
@@ -25541,13 +25542,20 @@
         "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
       },
       "etiquetas": [
-        "normas-gamma"
+        "recuperación de información",
+        "indización",
+        "ponderación de términos"
       ],
       "revision": {
-        "estado": "pendiente_fuente",
-        "fecha": "2026-10-21",
-        "fuentes": [],
-        "observaciones": "No se ha localizado una fuente primaria que defina Normas Gamma en este contexto y confirme la opción B. Se buscaron las expresiones exactas normas gamma con información y gamma norms con retrieval, sin obtener una definición pertinente. Falta identificar autor, publicación o denominación original en el temario de academia. Se conservan enunciado y clave sin certificarlos; no se equipara por conjetura a ponderación vectorial ni a códigos gamma de compresión."
+        "estado": "corregida",
+        "fecha": "2026-12-11",
+        "fuentes": [
+          {
+            "url": "https://courses.cs.umbc.edu/graduate/676/umbconly/SaltonBuckleyIPM88.PDF",
+            "referencia": "Salton y Buckley, Term-weighting approaches in automatic text retrieval, secciones 1 y 2."
+          }
+        ],
+        "observaciones": "Se sustituye la denominación histórica «Normas Gamma», cuya atribución quedó sin confirmar, por el concepto documentado de ponderación de términos."
       }
     },
     {
