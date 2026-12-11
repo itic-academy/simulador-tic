@@ -26893,3 +26893,5 @@ Se resolvió la pregunta 2585 sobre el coste de corregir un defecto antes de la 
 Se resolvió la pregunta 2591 sobre la medición de productividad del desarrollo de software según SPACE. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-27.json). Inventario y verificador superados. **12.079 verificadas y 44 pendientes**.
 
 Se resolvió la pregunta 2592 sobre el coste de la formación para prevenir defectos. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-28.json). Inventario y verificador superados. **12.080 verificadas y 43 pendientes**.
+
+Se resolvió la pregunta 3325 sobre la reingeniería de software según Chikofsky y Cross. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-29.json). Inventario y verificador superados. **12.081 verificadas y 42 pendientes**.
