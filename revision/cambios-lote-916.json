@@ -229,15 +229,15 @@
         "id": 4904,
         "bloque": 0,
         "tema": 0,
-        "texto": "Se dispone de dos centros de proceso de datos (CPDs) separados una distancia de 80 km entre sí. En ambos CPDs se dispone de cabinas de almacenamiento SAN (Storage Area Network) que conforman un clúster geográfico entre sí. ¿Qué tecnología utilizaría para unir ambas cabinas?",
+        "texto": "Dos centros de datos disponen de redes SAN Fibre Channel y se conectan mediante una red IP. ¿Qué protocolo permite extender la fabric Fibre Channel encapsulando sus tramas sobre TCP/IP?",
         "opciones": [
-          "CWDM, Coarse Wavelength Division Multiplexing.",
-          "DWDM, Dense Wavelength Division Multiplexing.",
-          "EWDM, Enhanced Wavelength Division Multiplexing.",
-          "FWDM, Far Wavelength Division Multiplexing."
+          "FCIP.",
+          "iSCSI.",
+          "FCoE.",
+          "NVMe/TCP."
         ],
-        "respuesta_correcta": 1,
-        "comentarios": "Pendiente de ambigüedad; no se valida la clave heredada DWDM. La distancia de 80 km no basta para seleccionar DWDM: la guía ITU-T indica que tanto CWDM como DWDM sin amplificadores pueden cubrir aproximadamente ese alcance. Harían falta capacidad/canales requeridos, presupuesto óptico, fibra y transceptores, latencia y solución SAN. Se conservan el enunciado, opciones y clave originales sin certificar una respuesta única; reformular con los requisitos ausentes o aceptar ambas si se pregunta solo por alcance. ITIC Academy 2026, bloque 42 de redes, tema 113 y sección WDM: cotejo de CWDM/DWDM y redes de transporte; sus apuntes no permiten concluir que solo DWDM sea válido a 80 km.",
+        "respuesta_correcta": 0,
+        "comentarios": "FCIP enlaza segmentos de una fabric Fibre Channel mediante una red IP. Los extremos FCIP encapsulan y reenvían tramas Fibre Channel usando TCP. La distancia por sí sola no determina la tecnología ni garantiza que se cumplan los requisitos de replicación.",
         "clasificacion": {
           "A1": [
             "A1-113"
@@ -250,28 +250,18 @@
           "nota": "pendiente_ambiguedad. Cotejo ITIC Academy: ITIC Academy 2026, bloque 42 de redes, tema 113 y sección WDM: cotejo de CWDM/DWDM y redes de transporte; sus apuntes no permiten concluir que solo DWDM sea válido a 80 km. Fuentes y alcance documentados en el registro de cambios."
         },
         "etiquetas": [
-          "WDM",
-          "CWDM",
-          "DWDM",
           "SAN",
-          "clúster geográfico",
-          "pendiente de ambigüedad"
+          "Fibre Channel",
+          "FCIP",
+          "CPD"
         ],
         "revision": {
-          "estado": "pendiente_ambiguedad",
-          "fecha": "2026-11-11",
+          "estado": "corregida",
+          "fecha": "2026-12-11",
           "fuentes": [
             {
-              "url": "https://www.itu.int/dms_pub/itu-t/opb/hdb/t-hdb-out.10-2009-1-pdf-e.pdf",
-              "referencia": "ITU-T, Handbook on optical fibres, cables and systems: indica que sistemas CWDM o DWDM sin amplificadores de línea se emplean para cubrir distancias de hasta aproximadamente 80 km en redes metro/acceso; por tanto, 80 km por sí solos no determinan DWDM."
-            },
-            {
-              "url": "https://www.itu.int/rec/T-REC-G.694.1-202010-I",
-              "referencia": "ITU-T G.694.1, rejilla espectral DWDM: especifica una rejilla de canales densa, pero no selecciona DWDM por la sola distancia del enlace."
-            },
-            {
-              "url": "https://www.itu.int/rec/T-REC-G.694.2-200312-I/en",
-              "referencia": "ITU-T G.694.2, rejilla espectral CWDM: especifica separación de canales CWDM; la elección requiere capacidad, presupuesto óptico, interfaces y requisitos de servicio."
+              "url": "https://www.rfc-editor.org/rfc/rfc3821.html",
+              "referencia": "IETF, RFC 3821, Fibre Channel Over TCP/IP (FCIP), secciones 3 y 4."
             },
             {
               "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25938",
@@ -286,7 +276,7 @@
               "referencia": "ITIC Academy: ITIC Academy 2026, bloque 42 de redes, tema 113 y sección WDM: cotejo de CWDM/DWDM y redes de transporte; sus apuntes no permiten concluir que solo DWDM sea válido a 80 km."
             }
           ],
-          "observaciones": "Pendiente de ambigüedad; no se valida la clave heredada DWDM. La distancia de 80 km no basta para seleccionar DWDM: la guía ITU-T indica que tanto CWDM como DWDM sin amplificadores pueden cubrir aproximadamente ese alcance. Harían falta capacidad/canales requeridos, presupuesto óptico, fibra y transceptores, latencia y solución SAN. Se conservan el enunciado, opciones y clave originales sin certificar una respuesta única; reformular con los requisitos ausentes o aceptar ambas si se pregunta solo por alcance. ITIC Academy 2026, bloque 42 de redes, tema 113 y sección WDM: cotejo de CWDM/DWDM y redes de transporte; sus apuntes no permiten concluir que solo DWDM sea válido a 80 km."
+          "observaciones": "Se explicitan el tipo de SAN, el transporte entre sedes y el objetivo de conservar las tramas Fibre Channel. El registro conserva el escenario original."
         }
       }
     },
