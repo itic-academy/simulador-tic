@@ -26899,3 +26899,5 @@ Se resolvió la pregunta 3325 sobre la reingeniería de software según Chikofsk
 Se resolvió la pregunta 3313 sobre la gestión de riesgos en el modelo en espiral. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-30.json). Inventario y verificador superados. **12.082 verificadas y 41 pendientes**.
 
 Se resolvió la pregunta 4241 sobre la aclaración de respuestas en entrevistas de requisitos. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-31.json). Inventario y verificador superados. **12.083 verificadas y 40 pendientes**.
+
+Se resolvió la pregunta 4712 sobre la numeración de actividades en MÉTRICA Versión 3. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-32.json). Inventario y verificador superados. **12.084 verificadas y 39 pendientes**.
