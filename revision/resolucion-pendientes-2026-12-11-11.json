@@ -1,0 +1,97 @@
+{
+  "fecha": "2026-12-11",
+  "resoluciones": [
+    {
+      "id": 822,
+      "pregunta_anterior": {
+        "id": 822,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "Indicar la respuesta falsa sobre las redes semánticas en inteligencia artificial:",
+        "opciones": [
+          "Las redes semánticas conciben el pensamiento mediante un conjunto de ideas básicas y relaciones que interconectan unas con otras formando una red, de forma que el razonamiento se basa en una navegación por dicha red",
+          "El emparejamiento proporciona respuestas mediante la búsqueda de parejas de idea-relación en la red",
+          "Los mecanismos de inferencia en una red semántica son la herencia y el emparejamiento",
+          "El procedimiento de herencia extiende a las características asociadas a un concepto con las características de los nodos con los que le une la relación es-un, de forma que el concepto hereda cualidades propias de otros conceptos más generales"
+        ],
+        "respuesta_correcta": 1,
+        "comentarios": "Pendiente de ambigüedad. La herencia sí es un mecanismo clásico en redes semánticas, pero «emparejamiento» y la afirmación de que esos son los mecanismos de inferencia dependen del modelo o texto didáctico empleado. El enunciado no identifica ese marco y la opción B no define con precisión qué se empareja. Se conserva clave y texto hasta hallar la fuente de academia o reformular el marco de referencia.",
+        "clasificacion": {
+          "A1": [
+            "A1-70"
+          ],
+          "A2": [
+            "A2-III-5"
+          ],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [
+          "redes semánticas",
+          "inteligencia artificial",
+          "herencia",
+          "emparejamiento",
+          "inferencia"
+        ],
+        "revision": {
+          "estado": "pendiente_ambiguedad",
+          "fecha": "2026-10-22",
+          "fuentes": [
+            {
+              "url": "https://www.jfsowa.com/pubs/semnet.htm",
+              "referencia": "John F. Sowa, Semantic Networks (artículo revisado para Encyclopedia of Artificial Intelligence): describe las redes como grafos de conceptos y relaciones, y la herencia como un mecanismo de inferencia en jerarquías de generalización."
+            },
+            {
+              "url": "https://plato.stanford.edu/entries/reasoning-defeasible/",
+              "referencia": "Stanford Encyclopedia of Philosophy, Defeasible Reasoning: expone que existen distintas teorías y mecanismos de inferencia sobre redes de herencia semántica, con alcance y reglas propios."
+            }
+          ],
+          "observaciones": "Pendiente de ambigüedad. La herencia sí es un mecanismo clásico en redes semánticas, pero «emparejamiento» y la afirmación de que esos son los mecanismos de inferencia dependen del modelo o texto didáctico empleado. El enunciado no identifica ese marco y la opción B no define con precisión qué se empareja. Se conserva clave y texto hasta hallar la fuente de academia o reformular el marco de referencia."
+        }
+      },
+      "pregunta_actualizada": {
+        "id": 822,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "En una red semántica representada con RDF Schema, se afirma que Roble es subclase de Árbol y que un recurso es instancia de Roble. ¿Qué se puede inferir?",
+        "opciones": [
+          "El recurso también es instancia de Árbol.",
+          "Árbol es subclase de Roble.",
+          "Toda instancia de Árbol es instancia de Roble.",
+          "Roble y Árbol son la misma clase."
+        ],
+        "respuesta_correcta": 0,
+        "comentarios": "En RDFS, declarar que una clase es subclase de otra permite inferir que cada instancia de la primera pertenece también a la segunda. Así, la instancia de Roble es también instancia de Árbol.",
+        "clasificacion": {
+          "A1": [
+            "A1-70"
+          ],
+          "A2": [
+            "A2-III-5"
+          ],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [
+          "redes semánticas",
+          "representación del conocimiento",
+          "RDF Schema",
+          "inferencia"
+        ],
+        "revision": {
+          "estado": "corregida",
+          "fecha": "2026-12-11",
+          "fuentes": [
+            {
+              "url": "https://www.w3.org/TR/rdf-schema/#ch_subclassof",
+              "referencia": "W3C, RDF Schema 1.1, apartados 3.3 y 3.4."
+            }
+          ],
+          "observaciones": "Se concreta la inferencia de pertenencia a una superclase mediante la semántica de RDFS. El registro conserva la formulación original."
+        }
+      }
+    }
+  ]
+}

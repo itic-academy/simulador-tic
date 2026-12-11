@@ -26857,3 +26857,5 @@ Se resolvió la pregunta 2185 sobre la cooperación entre cliente y servidores e
 Se resolvió la pregunta 805 sobre la gestión de fallos parciales en sistemas distribuidos. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-09.json). Inventario y verificador superados. **12.061 verificadas y 62 pendientes**.
 
 Se resolvió la pregunta 1289 sobre la introducción en el mercado de equipos contra incendios con gases fluorados. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-10.json). Inventario y verificador superados. **12.062 verificadas y 61 pendientes**.
+
+Se resolvió la pregunta 822 sobre la inferencia de pertenencia a una superclase en RDF Schema. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-11.json). Inventario y verificador superados. **12.063 verificadas y 60 pendientes**.
