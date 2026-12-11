@@ -26849,3 +26849,5 @@ Se resolvieron las preguntas 8459 y 8573 sobre fallos de enlace en una red en es
 Se resolvieron las preguntas 6329 y 8625 sobre redundancia de fuentes de alimentación y cálculo del MTBF. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-05.json). Inventario y verificador superados. **12.056 verificadas y 67 pendientes**.
 
 Se resolvieron las preguntas 6744 y 8379 sobre etiquetas de formulario y ampliación de texto según WCAG 2.2. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-06.json). Inventario y verificador superados. **12.058 verificadas y 65 pendientes**.
+
+Se resolvió la pregunta 1303 sobre la gestión de interacciones con clientes mediante CRM. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-07.json). Inventario y verificador superados. **12.059 verificadas y 64 pendientes**.
