@@ -26863,3 +26863,5 @@ Se resolvió la pregunta 822 sobre la inferencia de pertenencia a una superclase
 Se resolvió la pregunta 881 sobre la conversión de puntos de función no ajustados a líneas de código en COCOMO II. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-12.json). Inventario y verificador superados. **12.064 verificadas y 59 pendientes**.
 
 Se resolvió la pregunta 94 sobre la actividad de entrega y soporte de la cadena de valor de ITIL 4. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-13.json). Inventario y verificador superados. **12.065 verificadas y 58 pendientes**.
+
+Se resolvió la pregunta 13 sobre el crecimiento anual del PIB español en volumen. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-14.json). El verificador prueba la etiqueta de ambigüedad con un estado de revisión explícito. Inventario y verificador superados. **12.066 verificadas y 57 pendientes**.
