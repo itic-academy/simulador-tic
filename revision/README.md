@@ -26859,3 +26859,5 @@ Se resolvió la pregunta 805 sobre la gestión de fallos parciales en sistemas d
 Se resolvió la pregunta 1289 sobre la introducción en el mercado de equipos contra incendios con gases fluorados. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-10.json). Inventario y verificador superados. **12.062 verificadas y 61 pendientes**.
 
 Se resolvió la pregunta 822 sobre la inferencia de pertenencia a una superclase en RDF Schema. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-11.json). Inventario y verificador superados. **12.063 verificadas y 60 pendientes**.
+
+Se resolvió la pregunta 881 sobre la conversión de puntos de función no ajustados a líneas de código en COCOMO II. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-12.json). Inventario y verificador superados. **12.064 verificadas y 59 pendientes**.

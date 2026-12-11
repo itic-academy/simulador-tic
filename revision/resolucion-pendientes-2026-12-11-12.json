@@ -1,0 +1,87 @@
+{
+  "fecha": "2026-12-11",
+  "resoluciones": [
+    {
+      "id": 881,
+      "pregunta_anterior": {
+        "id": 881,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "¿Qué formula expresa la relación entre puntos de función y COCOMO?",
+        "opciones": [
+          "FP= DSI * 320/nivel de lenguaje",
+          "DSI= FP * 320 /nivel del lenguaje",
+          "FP= nivel de lenguaje / DSI * 320",
+          "DSI= nivel de lenguaje / FP * 320"
+        ],
+        "respuesta_correcta": 1,
+        "comentarios": "No se certifica la clave heredada. La relación DSI = FP × 320/nivel aparece en fuentes didácticas como una estimación empírica de líneas de código a partir de puntos de función y nivel del lenguaje, pero no es una ecuación propia de COCOMO. Falta verificar la fuente primaria exacta que justifique el coeficiente y la convención de «nivel» usada en el examen. Se mantiene intacta hasta resolver esta atribución y la fórmula.",
+        "clasificacion": {
+          "A1": [
+            "A1-99"
+          ],
+          "A2": [
+            "A2-III-2"
+          ],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [
+          "puntos de función",
+          "DSI",
+          "COCOMO",
+          "nivel de lenguaje"
+        ],
+        "revision": {
+          "estado": "pendiente_ambiguedad",
+          "fecha": "2026-10-22",
+          "fuentes": [],
+          "observaciones": "No se certifica la clave heredada. La relación DSI = FP × 320/nivel aparece en fuentes didácticas como una estimación empírica de líneas de código a partir de puntos de función y nivel del lenguaje, pero no es una ecuación propia de COCOMO. Falta verificar la fuente primaria exacta que justifique el coeficiente y la convención de «nivel» usada en el examen. Se mantiene intacta hasta resolver esta atribución y la fórmula."
+        }
+      },
+      "pregunta_actualizada": {
+        "id": 881,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "Según el manual de COCOMO II 2.1, ¿cómo se estiman las líneas de código fuente (SLOC) a partir de los puntos de función no ajustados (UFP) para un solo lenguaje de implementación?",
+        "opciones": [
+          "Se multiplican los UFP por el factor SLOC por UFP del lenguaje.",
+          "Se dividen los UFP por el factor SLOC por UFP del lenguaje.",
+          "Se multiplican los UFP por 320 para cualquier lenguaje.",
+          "Se emplea directamente el número de UFP como número de SLOC."
+        ],
+        "respuesta_correcta": 0,
+        "comentarios": "El manual utiliza una tabla de factores por lenguaje. Si hay 100 UFP y se aplica el factor histórico de 53 SLOC por UFP para Java, el resultado estimado es 5.300 SLOC, equivalentes a 5,3 miles de líneas.",
+        "clasificacion": {
+          "A1": [
+            "A1-99"
+          ],
+          "A2": [
+            "A2-III-2"
+          ],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [
+          "COCOMO II",
+          "puntos de función",
+          "estimación de software",
+          "SLOC"
+        ],
+        "revision": {
+          "estado": "corregida",
+          "fecha": "2026-12-11",
+          "fuentes": [
+            {
+              "url": "https://www.cs.otago.ac.nz/cosc345/resources/COCOMO-II-2000.pdf#page=10",
+              "referencia": "Center for Software Engineering, USC, COCOMO II Model Definition Manual 2.1, sección 2.3 y tabla 4."
+            }
+          ],
+          "observaciones": "Se identifica el modelo y se explicita la unidad del factor de conversión. El registro conserva las fórmulas originales."
+        }
+      }
+    }
+  ]
+}
