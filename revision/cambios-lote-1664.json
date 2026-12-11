@@ -244,15 +244,15 @@
         "id": 8625,
         "bloque": 0,
         "tema": 0,
-        "texto": "En el ámbito de ITIL, ¿cuál es otro término para el concepto tiempo de disponibilidad (Uptime)?",
+        "texto": "Un equipo reparable acumula 900 horas de funcionamiento y sufre tres fallos durante la observación. ¿Cuál es su MTBF observado?",
         "opciones": [
-          "Tiempo Medio entre Fallos (MTBF)",
-          "Tiempo Medio de Reparación (MTTR)",
-          "Tiempo Medio entre Incidentes del Sistema (MTBSI)",
-          "Relación entre MTBF y MTBSI"
+          "3 horas.",
+          "300 horas.",
+          "900 horas.",
+          "2.700 horas."
         ],
-        "respuesta_correcta": 0,
-        "comentarios": "Pendiente. El tiempo efectivo de disponibilidad y el tiempo medio entre fallos son métricas distintas en general. Falta localizar el glosario de la edición de ITIL de la que procede esa equivalencia.",
+        "respuesta_correcta": 1,
+        "comentarios": "El MTBF observado se estima dividiendo el tiempo de funcionamiento acumulado por los fallos registrados. En este caso, 900 dividido entre 3 da 300 horas.",
         "clasificacion": {
           "A1": [
             "A1-103"
@@ -263,13 +263,19 @@
           "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
         },
         "etiquetas": [
-          "ITIL"
+          "MTBF",
+          "fiabilidad"
         ],
         "revision": {
-          "estado": "pendiente_fuente",
-          "fecha": "2026-11-26",
-          "fuentes": [],
-          "observaciones": "Pendiente. El tiempo efectivo de disponibilidad y el tiempo medio entre fallos son métricas distintas en general. Falta localizar el glosario de la edición de ITIL de la que procede esa equivalencia."
+          "estado": "corregida",
+          "fecha": "2026-12-11",
+          "fuentes": [
+            {
+              "url": "https://www.ibm.com/think/topics/mtbf",
+              "referencia": "IBM, What is mean time between failure?"
+            }
+          ],
+          "observaciones": "Se sustituye la equivalencia imprecisa entre tiempo de funcionamiento y MTBF por un cálculo explícito."
         }
       }
     }

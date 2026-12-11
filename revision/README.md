@@ -26845,3 +26845,5 @@ Se resolvieron las preguntas 8393 y 8430 sobre las constelaciones históricas de
 Se resolvieron las preguntas 8424 y 8445 sobre la impedancia nominal de un cable de categoría 6A y la función del distribuidor de planta. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-03.json). Inventario y verificador superados. **12.052 verificadas y 71 pendientes**.
 
 Se resolvieron las preguntas 8459 y 8573 sobre fallos de enlace en una red en estrella e interfaces virtuales para encaminar tráfico entre VLAN. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-04.json). Inventario y verificador superados. **12.054 verificadas y 69 pendientes**.
+
+Se resolvieron las preguntas 6329 y 8625 sobre redundancia de fuentes de alimentación y cálculo del MTBF. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-05.json). Inventario y verificador superados. **12.056 verificadas y 67 pendientes**.

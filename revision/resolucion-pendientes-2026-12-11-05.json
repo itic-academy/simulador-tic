@@ -1,0 +1,182 @@
+{
+  "fecha": "2026-12-11",
+  "resoluciones": [
+    {
+      "id": 6329,
+      "pregunta_anterior": {
+        "id": 6329,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "Dentro de los sistemas de protección contra fallos basados en la redundancia de hardware, existen componentes que se replican para proporcionar alta disponibilidad de los sistemas. ¿Cuál de los siguientes NO se incluye en estos elementos redundados?",
+        "opciones": [
+          "Fuentes de alimentación.",
+          "Elementos de memoria caché.",
+          "Dispositivos de conexión a la red.",
+          "Dispositivos de almacenamiento."
+        ],
+        "respuesta_correcta": 1,
+        "comentarios": "No se marca la clave como verificada: el enunciado no define el tipo de sistema ni la arquitectura de alta disponibilidad. Hay productos de almacenamiento en los que la caché se espeja entre controladores redundantes; por tanto, “memoria caché” sí puede formar parte de los elementos redundados y no existe una respuesta universal a “cuál NO se incluye”. Se documenta la ambigüedad y la arquitectura concreta necesaria para resolverla. Cotejo curricular de ITIC Academy: ITIC Academy, bloque 26 Hardware, servidores, CPD, almacenamiento y virtualización, actualización 2026: alta disponibilidad e infraestructura; la búsqueda no localizó una regla general que excluya la memoria caché de toda arquitectura redundante. El cotejo acredita cobertura temática del material cuando se localiza; no verifica por sí mismo la respuesta.",
+        "clasificacion": {
+          "A1": [
+            "A1-53",
+            "A1-57"
+          ],
+          "A2": [
+            "A2-IV-6"
+          ],
+          "bloque_academia": "ITIC Academy, bloque 26 Hardware, servidores, CPD, almacenamiento y virtualización, actualización 2026: alta disponibilidad e infraestructura; la búsqueda no localizó una regla general que excluya la memoria caché de toda arquitectura redundante.",
+          "estado": "revisada",
+          "nota": "Cotejo curricular de ITIC Academy: ITIC Academy, bloque 26 Hardware, servidores, CPD, almacenamiento y virtualización, actualización 2026: alta disponibilidad e infraestructura; la búsqueda no localizó una regla general que excluya la memoria caché de toda arquitectura redundante. El cotejo acredita cobertura temática del material cuando se localiza; no verifica por sí mismo la respuesta."
+        },
+        "etiquetas": [
+          "redundancia de hardware",
+          "alta disponibilidad",
+          "memoria caché",
+          "caché espejada",
+          "controladores de almacenamiento"
+        ],
+        "revision": {
+          "estado": "pendiente_ambiguedad",
+          "fecha": "2026-11-13",
+          "fuentes": [
+            {
+              "url": "https://www.dell.com/support/manuals/en-ed/powervault-md3820f/md3800f3820fompub/cache-mirroring?guid=guid-f05bfaca-2cc7-413a-a711-16dc1f01c362&lang=en-us",
+              "referencia": "Dell EMC PowerVault MD3800f/MD3820f Owner’s Manual, Cache Mirroring: copia datos de escritura de la caché del controlador primario al asociado para tolerar fallos."
+            },
+            {
+              "url": "https://www.dell.com/support/manuals/en-us/powervault-md3460/md3460ompub/pci-errors?guid=guid-36bf05be-673b-4f20-9752-888a0d2310de&lang=en-us",
+              "referencia": "Dell PowerVault MD3460 Owner’s Manual: con controladores redundantes, la caché espejada puede sobrevivir a la conmutación por fallo y vaciarse desde el controlador par."
+            },
+            {
+              "url": "https://drive.google.com/file/d/1xwthhXbCj-TsATaIDQSI21MsALa-a-FA/view?usp=drivesdk",
+              "referencia": "ITIC Academy, bloque 26 Hardware, servidores, CPD, almacenamiento y virtualización, actualización 2026: alta disponibilidad y componentes de infraestructura; no determina una arquitectura universal de caché."
+            },
+            {
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25938",
+              "referencia": "Convocatoria GSI A1 2025, anexo I, temas 53 y 57: equipos, servidores, sistemas grandes y medidas de disponibilidad."
+            },
+            {
+              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26262",
+              "referencia": "Convocatoria GSI A2 2025, anexo IX, tema IV.6: CPD, protección, alta disponibilidad, balanceo y recuperación ante desastres."
+            }
+          ],
+          "observaciones": "No se marca la clave como verificada: el enunciado no define el tipo de sistema ni la arquitectura de alta disponibilidad. Hay productos de almacenamiento en los que la caché se espeja entre controladores redundantes; por tanto, “memoria caché” sí puede formar parte de los elementos redundados y no existe una respuesta universal a “cuál NO se incluye”. Se documenta la ambigüedad y la arquitectura concreta necesaria para resolverla. Cotejo curricular de ITIC Academy: ITIC Academy, bloque 26 Hardware, servidores, CPD, almacenamiento y virtualización, actualización 2026: alta disponibilidad e infraestructura; la búsqueda no localizó una regla general que excluya la memoria caché de toda arquitectura redundante. El cotejo acredita cobertura temática del material cuando se localiza; no verifica por sí mismo la respuesta."
+        }
+      },
+      "pregunta_actualizada": {
+        "id": 6329,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "En un servidor con dos fuentes de alimentación redundantes, cada una capaz de alimentar toda la carga, ¿qué ocurre si solo falla una de ellas?",
+        "opciones": [
+          "El servidor puede seguir funcionando con la otra fuente.",
+          "El servidor necesita reiniciarse en todos los casos.",
+          "Se pierde el contenido de todos los discos.",
+          "La memoria caché asume la alimentación del sistema."
+        ],
+        "respuesta_correcta": 0,
+        "comentarios": "La otra fuente puede asumir la carga si permanece operativa y recibe alimentación.",
+        "clasificacion": {
+          "A1": [
+            "A1-53",
+            "A1-57"
+          ],
+          "A2": [
+            "A2-IV-6"
+          ],
+          "bloque_academia": "ITIC Academy, bloque 26 Hardware, servidores, CPD, almacenamiento y virtualización, actualización 2026: alta disponibilidad e infraestructura; la búsqueda no localizó una regla general que excluya la memoria caché de toda arquitectura redundante.",
+          "estado": "revisada",
+          "nota": "Cotejo curricular de ITIC Academy: ITIC Academy, bloque 26 Hardware, servidores, CPD, almacenamiento y virtualización, actualización 2026: alta disponibilidad e infraestructura; la búsqueda no localizó una regla general que excluya la memoria caché de toda arquitectura redundante. El cotejo acredita cobertura temática del material cuando se localiza; no verifica por sí mismo la respuesta."
+        },
+        "etiquetas": [
+          "alta disponibilidad",
+          "alimentación redundante"
+        ],
+        "revision": {
+          "estado": "corregida",
+          "fecha": "2026-12-11",
+          "fuentes": [
+            {
+              "url": "https://redbooks.ibm.com/docs/MD260032/MD260032-02.html",
+              "referencia": "IBM Power S1112 Technical Overview, Redundant Power Design"
+            }
+          ],
+          "observaciones": "Se delimita el tipo de redundancia y el fallo cubierto."
+        }
+      }
+    },
+    {
+      "id": 8625,
+      "pregunta_anterior": {
+        "id": 8625,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "En el ámbito de ITIL, ¿cuál es otro término para el concepto tiempo de disponibilidad (Uptime)?",
+        "opciones": [
+          "Tiempo Medio entre Fallos (MTBF)",
+          "Tiempo Medio de Reparación (MTTR)",
+          "Tiempo Medio entre Incidentes del Sistema (MTBSI)",
+          "Relación entre MTBF y MTBSI"
+        ],
+        "respuesta_correcta": 0,
+        "comentarios": "Pendiente. El tiempo efectivo de disponibilidad y el tiempo medio entre fallos son métricas distintas en general. Falta localizar el glosario de la edición de ITIL de la que procede esa equivalencia.",
+        "clasificacion": {
+          "A1": [
+            "A1-103"
+          ],
+          "A2": [],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [
+          "ITIL"
+        ],
+        "revision": {
+          "estado": "pendiente_fuente",
+          "fecha": "2026-11-26",
+          "fuentes": [],
+          "observaciones": "Pendiente. El tiempo efectivo de disponibilidad y el tiempo medio entre fallos son métricas distintas en general. Falta localizar el glosario de la edición de ITIL de la que procede esa equivalencia."
+        }
+      },
+      "pregunta_actualizada": {
+        "id": 8625,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "Un equipo reparable acumula 900 horas de funcionamiento y sufre tres fallos durante la observación. ¿Cuál es su MTBF observado?",
+        "opciones": [
+          "3 horas.",
+          "300 horas.",
+          "900 horas.",
+          "2.700 horas."
+        ],
+        "respuesta_correcta": 1,
+        "comentarios": "El MTBF observado se estima dividiendo el tiempo de funcionamiento acumulado por los fallos registrados. En este caso, 900 dividido entre 3 da 300 horas.",
+        "clasificacion": {
+          "A1": [
+            "A1-103"
+          ],
+          "A2": [],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        },
+        "etiquetas": [
+          "MTBF",
+          "fiabilidad"
+        ],
+        "revision": {
+          "estado": "corregida",
+          "fecha": "2026-12-11",
+          "fuentes": [
+            {
+              "url": "https://www.ibm.com/think/topics/mtbf",
+              "referencia": "IBM, What is mean time between failure?"
+            }
+          ],
+          "observaciones": "Se sustituye la equivalencia imprecisa entre tiempo de funcionamiento y MTBF por un cálculo explícito."
+        }
+      }
+    }
+  ]
+}

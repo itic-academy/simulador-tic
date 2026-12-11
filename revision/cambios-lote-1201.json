@@ -247,15 +247,15 @@
         "id": 6329,
         "bloque": 0,
         "tema": 0,
-        "texto": "Dentro de los sistemas de protección contra fallos basados en la redundancia de hardware, existen componentes que se replican para proporcionar alta disponibilidad de los sistemas. ¿Cuál de los siguientes NO se incluye en estos elementos redundados?",
+        "texto": "En un servidor con dos fuentes de alimentación redundantes, cada una capaz de alimentar toda la carga, ¿qué ocurre si solo falla una de ellas?",
         "opciones": [
-          "Fuentes de alimentación.",
-          "Elementos de memoria caché.",
-          "Dispositivos de conexión a la red.",
-          "Dispositivos de almacenamiento."
+          "El servidor puede seguir funcionando con la otra fuente.",
+          "El servidor necesita reiniciarse en todos los casos.",
+          "Se pierde el contenido de todos los discos.",
+          "La memoria caché asume la alimentación del sistema."
         ],
-        "respuesta_correcta": 1,
-        "comentarios": "No se marca la clave como verificada: el enunciado no define el tipo de sistema ni la arquitectura de alta disponibilidad. Hay productos de almacenamiento en los que la caché se espeja entre controladores redundantes; por tanto, “memoria caché” sí puede formar parte de los elementos redundados y no existe una respuesta universal a “cuál NO se incluye”. Se documenta la ambigüedad y la arquitectura concreta necesaria para resolverla. Cotejo curricular de ITIC Academy: ITIC Academy, bloque 26 Hardware, servidores, CPD, almacenamiento y virtualización, actualización 2026: alta disponibilidad e infraestructura; la búsqueda no localizó una regla general que excluya la memoria caché de toda arquitectura redundante. El cotejo acredita cobertura temática del material cuando se localiza; no verifica por sí mismo la respuesta.",
+        "respuesta_correcta": 0,
+        "comentarios": "La otra fuente puede asumir la carga si permanece operativa y recibe alimentación.",
         "clasificacion": {
           "A1": [
             "A1-53",
@@ -269,38 +269,19 @@
           "nota": "Cotejo curricular de ITIC Academy: ITIC Academy, bloque 26 Hardware, servidores, CPD, almacenamiento y virtualización, actualización 2026: alta disponibilidad e infraestructura; la búsqueda no localizó una regla general que excluya la memoria caché de toda arquitectura redundante. El cotejo acredita cobertura temática del material cuando se localiza; no verifica por sí mismo la respuesta."
         },
         "etiquetas": [
-          "redundancia de hardware",
           "alta disponibilidad",
-          "memoria caché",
-          "caché espejada",
-          "controladores de almacenamiento"
+          "alimentación redundante"
         ],
         "revision": {
-          "estado": "pendiente_ambiguedad",
-          "fecha": "2026-11-13",
+          "estado": "corregida",
+          "fecha": "2026-12-11",
           "fuentes": [
             {
-              "url": "https://www.dell.com/support/manuals/en-ed/powervault-md3820f/md3800f3820fompub/cache-mirroring?guid=guid-f05bfaca-2cc7-413a-a711-16dc1f01c362&lang=en-us",
-              "referencia": "Dell EMC PowerVault MD3800f/MD3820f Owner’s Manual, Cache Mirroring: copia datos de escritura de la caché del controlador primario al asociado para tolerar fallos."
-            },
-            {
-              "url": "https://www.dell.com/support/manuals/en-us/powervault-md3460/md3460ompub/pci-errors?guid=guid-36bf05be-673b-4f20-9752-888a0d2310de&lang=en-us",
-              "referencia": "Dell PowerVault MD3460 Owner’s Manual: con controladores redundantes, la caché espejada puede sobrevivir a la conmutación por fallo y vaciarse desde el controlador par."
-            },
-            {
-              "url": "https://drive.google.com/file/d/1xwthhXbCj-TsATaIDQSI21MsALa-a-FA/view?usp=drivesdk",
-              "referencia": "ITIC Academy, bloque 26 Hardware, servidores, CPD, almacenamiento y virtualización, actualización 2026: alta disponibilidad y componentes de infraestructura; no determina una arquitectura universal de caché."
-            },
-            {
-              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25938",
-              "referencia": "Convocatoria GSI A1 2025, anexo I, temas 53 y 57: equipos, servidores, sistemas grandes y medidas de disponibilidad."
-            },
-            {
-              "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26262",
-              "referencia": "Convocatoria GSI A2 2025, anexo IX, tema IV.6: CPD, protección, alta disponibilidad, balanceo y recuperación ante desastres."
+              "url": "https://redbooks.ibm.com/docs/MD260032/MD260032-02.html",
+              "referencia": "IBM Power S1112 Technical Overview, Redundant Power Design"
             }
           ],
-          "observaciones": "No se marca la clave como verificada: el enunciado no define el tipo de sistema ni la arquitectura de alta disponibilidad. Hay productos de almacenamiento en los que la caché se espeja entre controladores redundantes; por tanto, “memoria caché” sí puede formar parte de los elementos redundados y no existe una respuesta universal a “cuál NO se incluye”. Se documenta la ambigüedad y la arquitectura concreta necesaria para resolverla. Cotejo curricular de ITIC Academy: ITIC Academy, bloque 26 Hardware, servidores, CPD, almacenamiento y virtualización, actualización 2026: alta disponibilidad e infraestructura; la búsqueda no localizó una regla general que excluya la memoria caché de toda arquitectura redundante. El cotejo acredita cobertura temática del material cuando se localiza; no verifica por sí mismo la respuesta."
+          "observaciones": "Se delimita el tipo de redundancia y el fallo cubierto."
         }
       }
     },
