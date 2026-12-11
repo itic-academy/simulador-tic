@@ -26877,3 +26877,5 @@ Se resolvió la pregunta 108 sobre la habilitación del cambio en ITIL 4. Véase
 Se resolvió la pregunta 99 sobre el propósito y la estrategia en la dimensión Dirección del modelo EFQM. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-19.json). Inventario y verificador superados. **12.071 verificadas y 52 pendientes**.
 
 Se resolvió la pregunta 4904 sobre la extensión de una SAN Fibre Channel mediante FCIP. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-20.json). Inventario y verificador superados. **12.072 verificadas y 51 pendientes**.
+
+Se resolvió la pregunta 1622 sobre el arbitraje circular en un controlador DMA. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-21.json). Inventario y verificador superados. **12.073 verificadas y 50 pendientes**.

@@ -1,0 +1,103 @@
+{
+  "fecha": "2026-12-11",
+  "resoluciones": [
+    {
+      "id": 1622,
+      "pregunta_anterior": {
+        "id": 1622,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "En relación con la gestión de prioridades entre periféricos para acceder a un recurso común, ¿cuál de las siguientes sentencias es correcta?",
+        "opciones": [
+          "La gestión de prioridad distribuida es la más utilizada cuando los dispositivos están conectados mediante bus al recurso común",
+          "La gestión de prioridad distribuida es la más conveniente cuando la conexión de los dispositivos es mediante multiplexor",
+          "La gestión de prioridad programada es la más conveniente cuando la conexión de los dispositivos es mediante multiplexor",
+          "La gestión de prioridad híbrida emplea simultáneamente los conceptos de gestión distribuida y programada"
+        ],
+        "respuesta_correcta": 0,
+        "comentarios": "Se conserva íntegro el reactivo original, pero no se certifica la clave. Las fuentes técnicas consultadas describen el arbitraje de bus en términos de esquemas centralizados y distribuidos y muestran variantes dependientes de la arquitectura; no permiten validar la clasificación usada aquí (“programada”, “distribuida” e “híbrida”) ni la afirmación de cuál es la más utilizada/conveniente para bus o multiplexor. Para resolverlo hace falta identificar el manual o temario concreto del que procede esa terminología y comprobar sus definiciones. Estado pendiente de ambigüedad; no contar la clave original como verificada. Cotejo curricular: ITIC Academy, bloque 26 Hardware, servidores, CPD, almacenamiento y virtualización, versión 2026.1 (31-08-2026); arbitraje de acceso al bus en arquitectura de computadores (A1-52/A2-II-1); el bloque orienta la materia, pero no confirma la taxonomía ambigua del enunciado. Correspondencia A1-52, A2-II-1 contrastada con revision/temario-oficial.json y BOE-A-2025-25938/BOE-A-2025-26262. El temario de academia orienta la clasificación; no sustituye la evidencia técnica primaria.",
+        "clasificacion": {
+          "A1": [
+            "A1-52"
+          ],
+          "A2": [],
+          "bloque_academia": "ITIC Academy, bloque 26 Hardware, servidores, CPD, almacenamiento y virtualización, versión 2026.1 (31-08-2026); arbitraje de acceso al bus en arquitectura de computadores (A1-52/A2-II-1); el bloque orienta la materia, pero no confirma la taxonomía ambigua del enunciado",
+          "estado": "revisada",
+          "nota": "Cotejo curricular: ITIC Academy, bloque 26 Hardware, servidores, CPD, almacenamiento y virtualización, versión 2026.1 (31-08-2026); arbitraje de acceso al bus en arquitectura de computadores (A1-52/A2-II-1); el bloque orienta la materia, pero no confirma la taxonomía ambigua del enunciado. Correspondencia A1-52, A2-II-1 contrastada con revision/temario-oficial.json y BOE-A-2025-25938/BOE-A-2025-26262. El temario de academia orienta la clasificación; no sustituye la evidencia técnica primaria."
+        },
+        "etiquetas": [
+          "arbitraje de bus",
+          "prioridad de periféricos",
+          "prioridad distribuida",
+          "multiplexor",
+          "periféricos"
+        ],
+        "revision": {
+          "estado": "pendiente_ambiguedad",
+          "fecha": "2026-10-27",
+          "fuentes": [
+            {
+              "url": "https://courses.csail.mit.edu/6.826/1997/html/Lec17/tsld020.htm",
+              "referencia": "MIT 6.826, material docente sobre multiplexación y arbitraje: distingue esquemas centralizados y distribuidos, y muestra que la elección depende del mecanismo de reserva/contienda; no define la taxonomía “prioridad programada/distribuida/híbrida” del reactivo."
+            },
+            {
+              "url": "https://ftp.cs.fiu.edu/cnt4713/cda4101/x-arbiter.htm",
+              "referencia": "Florida International University, notas de arquitectura sobre arbitraje de bus: separa centralizado y distribuido y ofrece implementaciones concretas, sin establecer una regla universal que vincule prioridad distribuida con conexión por bus o multiplexor."
+            },
+            {
+              "url": "https://drive.google.com/file/d/1xwthhXbCj-TsATaIDQSI21MsALa-a-FA/view?usp=drivesdk",
+              "referencia": "ITIC Academy, bloque 26 Hardware, servidores, CPD, almacenamiento y virtualización, versión 2026.1 (31-08-2026); arbitraje de acceso al bus en arquitectura de computadores (A1-52/A2-II-1); el bloque orienta la materia, pero no confirma la taxonomía ambigua del enunciado. Correspondencia oficial cotejada con revision/temario-oficial.json y BOE-A-2025-25938 (A1)/BOE-A-2025-26262 (A2)."
+            }
+          ],
+          "observaciones": "Se conserva íntegro el reactivo original, pero no se certifica la clave. Las fuentes técnicas consultadas describen el arbitraje de bus en términos de esquemas centralizados y distribuidos y muestran variantes dependientes de la arquitectura; no permiten validar la clasificación usada aquí (“programada”, “distribuida” e “híbrida”) ni la afirmación de cuál es la más utilizada/conveniente para bus o multiplexor. Para resolverlo hace falta identificar el manual o temario concreto del que procede esa terminología y comprobar sus definiciones. Estado pendiente de ambigüedad; no contar la clave original como verificada. Cotejo curricular: ITIC Academy, bloque 26 Hardware, servidores, CPD, almacenamiento y virtualización, versión 2026.1 (31-08-2026); arbitraje de acceso al bus en arquitectura de computadores (A1-52/A2-II-1); el bloque orienta la materia, pero no confirma la taxonomía ambigua del enunciado. Correspondencia A1-52, A2-II-1 contrastada con revision/temario-oficial.json y BOE-A-2025-25938/BOE-A-2025-26262. El temario de academia orienta la clasificación; no sustituye la evidencia técnica primaria."
+        }
+      },
+      "pregunta_actualizada": {
+        "id": 1622,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "En el esquema de arbitraje round robin descrito por Microchip para su controlador DMA, ¿qué sucede si el canal al que le corresponde el turno no ha solicitado una transferencia?",
+        "opciones": [
+          "El árbitro pasa al siguiente canal del ciclo.",
+          "El árbitro mantiene el bus ocioso hasta que el canal pida una transferencia.",
+          "El controlador transfiere datos de ese canal aunque no haya una solicitud.",
+          "El árbitro cambia automáticamente al esquema de prioridad fija."
+        ],
+        "respuesta_correcta": 0,
+        "comentarios": "El controlador arbitra entre canales que comparten el bus DMA. Round robin recorre los canales cíclicamente y omite los que carecen de una solicitud pendiente.",
+        "clasificacion": {
+          "A1": [
+            "A1-52"
+          ],
+          "A2": [
+            "A2-II-1"
+          ],
+          "bloque_academia": "ITIC Academy, bloque 26, Hardware, servidores, CPD, almacenamiento y virtualización, versión 2026.1",
+          "estado": "revisada",
+          "nota": "Arbitraje de acceso al bus en arquitectura de computadores. Correspondencia A1-52/A2-II-1."
+        },
+        "etiquetas": [
+          "DMA",
+          "arbitraje de bus",
+          "round robin",
+          "periféricos"
+        ],
+        "revision": {
+          "estado": "corregida",
+          "fecha": "2026-12-11",
+          "fuentes": [
+            {
+              "url": "https://onlinedocs.microchip.com/oxy/GUID-04B5982F-17EC-4A6E-B7FE-72DF0A5463B9-en-US-3/GUID-6DAE4625-A545-4E9B-B873-8C22A5F6ACDB.html",
+              "referencia": "Microchip, documentación del controlador DMA, apartado 13.4.4, Channel Priority and Priority Schemes."
+            },
+            {
+              "url": "https://drive.google.com/file/d/1xwthhXbCj-TsATaIDQSI21MsALa-a-FA/view?usp=drivesdk",
+              "referencia": "ITIC Academy, bloque 26 Hardware, servidores, CPD, almacenamiento y virtualización, versión 2026.1 (31-08-2026); arbitraje de acceso al bus en arquitectura de computadores (A1-52/A2-II-1); el bloque orienta la materia, pero no confirma la taxonomía ambigua del enunciado. Correspondencia oficial cotejada con revision/temario-oficial.json y BOE-A-2025-25938 (A1)/BOE-A-2025-26262 (A2)."
+            }
+          ],
+          "observaciones": "Se determina el comportamiento bajo un esquema de arbitraje documentado. El registro conserva la taxonomía y la clave anteriores."
+        }
+      }
+    }
+  ]
+}
