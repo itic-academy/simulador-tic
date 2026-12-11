@@ -26861,3 +26861,5 @@ Se resolvió la pregunta 1289 sobre la introducción en el mercado de equipos co
 Se resolvió la pregunta 822 sobre la inferencia de pertenencia a una superclase en RDF Schema. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-11.json). Inventario y verificador superados. **12.063 verificadas y 60 pendientes**.
 
 Se resolvió la pregunta 881 sobre la conversión de puntos de función no ajustados a líneas de código en COCOMO II. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-12.json). Inventario y verificador superados. **12.064 verificadas y 59 pendientes**.
+
+Se resolvió la pregunta 94 sobre la actividad de entrega y soporte de la cadena de valor de ITIL 4. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-13.json). Inventario y verificador superados. **12.065 verificadas y 58 pendientes**.
