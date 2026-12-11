@@ -26889,3 +26889,5 @@ Se resolvió la pregunta 1883 sobre la aprobación de actualizaciones en WSUS. V
 Se resolvió la pregunta 2583 sobre la fiabilidad en el modelo de McCall. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-25.json). Inventario y verificador superados. **12.077 verificadas y 46 pendientes**.
 
 Se resolvió la pregunta 2585 sobre el coste de corregir un defecto antes de la entrega. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-26.json). Inventario y verificador superados. **12.078 verificadas y 45 pendientes**.
+
+Se resolvió la pregunta 2591 sobre la medición de productividad del desarrollo de software según SPACE. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-27.json). Inventario y verificador superados. **12.079 verificadas y 44 pendientes**.
