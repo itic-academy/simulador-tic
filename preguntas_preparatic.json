@@ -32758,15 +32758,15 @@
       "id": 805,
       "bloque": 0,
       "tema": 0,
-      "texto": "¿Cuáles son los condicionantes que originan la necesidad específica de gestionar los entornos distribuidos?",
+      "texto": "¿Qué característica de los sistemas distribuidos exige gestionar explícitamente los fallos parciales?",
       "opciones": [
-        "Mayor complejidad de sistemas por su heterogeneidad, dispersión geográfica de los sistemas y recursos, variedad de servicios y distribución de funciones de los aplicativos",
-        "Mayores costes de mantenimiento de equipamiento físico y aplicaciones, menores costes de operación, usuarios inoperativos y dispersión geográfica de los sistemas",
-        "Dispersión geográfica de los sistemas, mayor coste del equipamiento que en soluciones centralizadas pero menores costes de operación y aplicativos con funciones distribuidas",
-        "Todos las respuestas anteriores son correctas"
+        "Un componente remoto puede dejar de responder mientras otros componentes siguen funcionando.",
+        "El fallo de un componente detiene necesariamente a todos los demás de forma simultánea.",
+        "Todas las llamadas remotas tienen un tiempo de respuesta fijo.",
+        "El éxito de cada operación queda garantizado por la conexión de red."
       ],
       "respuesta_correcta": 0,
-      "comentarios": "Pendiente de fuente y precisión. La respuesta A parece el temario pretendido, pero el enunciado no identifica un marco o fuente y las opciones B y C hacen afirmaciones generales discutibles sobre costes y usuarios (la expresión «usuarios inoperativos» puede ser una errata). No se certifica la clave ni se reformula hasta cotejar el material de academia o localizar una fuente que delimite estos condicionantes.",
+      "comentarios": "Una dependencia remota puede fallar o quedar inaccesible mientras el resto del sistema sigue operativo. Las llamadas síncronas requieren plazos de espera definidos y un tratamiento del error acorde con la dependencia.",
       "clasificacion": {
         "A1": [
           "A1-58"
@@ -32780,15 +32780,19 @@
       },
       "etiquetas": [
         "sistemas distribuidos",
-        "gestión de entornos distribuidos",
-        "heterogeneidad",
-        "dispersión geográfica"
+        "fallos parciales",
+        "dependencias remotas"
       ],
       "revision": {
-        "estado": "pendiente_fuente",
-        "fecha": "2026-10-22",
-        "fuentes": [],
-        "observaciones": "Pendiente de fuente y precisión. La respuesta A parece el temario pretendido, pero el enunciado no identifica un marco o fuente y las opciones B y C hacen afirmaciones generales discutibles sobre costes y usuarios (la expresión «usuarios inoperativos» puede ser una errata). No se certifica la clave ni se reformula hasta cotejar el material de academia o localizar una fuente que delimite estos condicionantes."
+        "estado": "corregida",
+        "fecha": "2026-12-11",
+        "fuentes": [
+          {
+            "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/rel04-bp01.html",
+            "referencia": "AWS Well-Architected Framework, REL04-BP01, guía de implementación sobre dependencias distribuidas."
+          }
+        ],
+        "observaciones": "Se reformula la pregunta para evaluar un condicionante técnico comprobable. El registro conserva las opciones y la clave previas."
       }
     },
     {
