@@ -26855,3 +26855,5 @@ Se resolvió la pregunta 1303 sobre la gestión de interacciones con clientes me
 Se resolvió la pregunta 2185 sobre la cooperación entre cliente y servidores en una transacción distribuida. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-08.json). Inventario y verificador superados. **12.060 verificadas y 63 pendientes**.
 
 Se resolvió la pregunta 805 sobre la gestión de fallos parciales en sistemas distribuidos. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-09.json). Inventario y verificador superados. **12.061 verificadas y 62 pendientes**.
+
+Se resolvió la pregunta 1289 sobre la introducción en el mercado de equipos contra incendios con gases fluorados. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-10.json). Inventario y verificador superados. **12.062 verificadas y 61 pendientes**.
