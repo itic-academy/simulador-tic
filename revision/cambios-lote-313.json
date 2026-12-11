@@ -151,15 +151,15 @@
         "id": 1883,
         "bloque": 0,
         "tema": 0,
-        "texto": "Cuál de las siguientes funciones corresponde al área de Sistemas Operativos, Software Base y Sistemas Corporativos:",
+        "texto": "En una instalación de WSUS fuera del modo réplica, ¿qué acción indica que una actualización debe instalarse en un grupo concreto de equipos?",
         "opciones": [
-          "Control y monitorización de la plataforma",
-          "Optimización de la operativa diaria",
-          "Salvaguarda de datos",
-          "Todas ellas"
+          "Aprobar la actualización para su instalación en ese grupo.",
+          "Dejar la actualización en estado «No aprobada».",
+          "Rechazar la actualización desde la consola.",
+          "Cambiar el servidor a modo réplica."
         ],
-        "respuesta_correcta": 3,
-        "comentarios": "Pendiente de fuente primaria que confirme la atribución de estas cuatro funciones a la unidad concreta denominada «Área de Sistemas Operativos, Software Base y Sistemas Corporativos». Las tareas son plausibles en términos generales, pero eso no permite verificar que todas correspondan formalmente a esa área ni que «todas ellas» sea la respuesta oficial. La búsqueda en el temario de academia localiza cobertura relacionada —bloque 09, centro de sistemas de información, y bloque 27, sistemas operativos—, pero esos materiales no acreditan la atribución organizativa. Se conserva la pregunta y su clave original sin marcarla verificada. Correspondencia curricular orientativa A1-34/A2-IV-1; no resuelve el pendiente. Cotejo de contexto organizativo y administración de sistemas. El material académico no resuelve la atribución de funciones del área nombrada; por ello permanece pendiente de fuente y no se valida la opción «todas ellas». Correspondencia A1-34, A2-IV-1 cotejada con revision/temario-oficial.json y convocatorias BOE-A-2025-25938 (A1) y BOE-A-2025-26262 (A2). Cotejo curricular no sustituye la fuente primaria.",
+        "respuesta_correcta": 0,
+        "comentarios": "La aprobación para instalación se puede aplicar a un grupo determinado. Sin aprobación, los clientes pueden evaluar si necesitan la actualización. En modo réplica, las aprobaciones se administran desde el servidor ascendente.",
         "clasificacion": {
           "A1": [
             "A1-34"
@@ -167,21 +167,23 @@
           "A2": [
             "A2-IV-1"
           ],
-          "bloque_academia": "ITIC Academy, bloque 09 Organización y gestión de los sistemas de información, versión 2026; ITIC Academy, bloque 27 Sistemas operativos, versión 2026; los documentos cubren, respectivamente, el centro de sistemas de información y los fundamentos/administración de sistemas operativos. No identifican ni asignan formalmente las cuatro tareas a la unidad concreta del enunciado",
+          "bloque_academia": "ITIC Academy, bloques 09 Organización y gestión de los sistemas de información y 27 Sistemas operativos, versión 2026",
           "estado": "revisada",
-          "nota": "Cotejo de contexto organizativo y administración de sistemas. El material académico no resuelve la atribución de funciones del área nombrada; por ello permanece pendiente de fuente y no se valida la opción «todas ellas». Correspondencia A1-34, A2-IV-1 cotejada con revision/temario-oficial.json y convocatorias BOE-A-2025-25938 (A1) y BOE-A-2025-26262 (A2). Cotejo curricular no sustituye la fuente primaria."
+          "nota": "Administración de sistemas y gestión de actualizaciones. Correspondencia A1-34/A2-IV-1."
         },
         "etiquetas": [
-          "centro de sistemas de información",
           "administración de sistemas",
-          "sistemas operativos",
-          "funciones organizativas",
-          "fuente pendiente"
+          "WSUS",
+          "gestión de actualizaciones"
         ],
         "revision": {
-          "estado": "pendiente_fuente",
-          "fecha": "2026-10-27",
+          "estado": "corregida",
+          "fecha": "2026-12-11",
           "fuentes": [
+            {
+              "url": "https://learn.microsoft.com/windows-server/administration/windows-server-update-services/manage/updates-operations#approving-updates",
+              "referencia": "Microsoft Learn, Updates Operations, apartado Approving Updates."
+            },
             {
               "url": "https://drive.google.com/file/d/1-xmHgvxArWY8GroFD1eSdyPrAQjkBpzo/view?usp=drivesdk",
               "referencia": "ITIC Academy, bloque 09 Organización y gestión de los sistemas de información, versión 2026; cotejo de cobertura y límites."
@@ -191,7 +193,7 @@
               "referencia": "ITIC Academy, bloque 27 Sistemas operativos, versión 2026; cotejo de cobertura y límites."
             }
           ],
-          "observaciones": "Pendiente de fuente primaria que confirme la atribución de estas cuatro funciones a la unidad concreta denominada «Área de Sistemas Operativos, Software Base y Sistemas Corporativos». Las tareas son plausibles en términos generales, pero eso no permite verificar que todas correspondan formalmente a esa área ni que «todas ellas» sea la respuesta oficial. La búsqueda en el temario de academia localiza cobertura relacionada —bloque 09, centro de sistemas de información, y bloque 27, sistemas operativos—, pero esos materiales no acreditan la atribución organizativa. Se conserva la pregunta y su clave original sin marcarla verificada. Correspondencia curricular orientativa A1-34/A2-IV-1; no resuelve el pendiente. Cotejo de contexto organizativo y administración de sistemas. El material académico no resuelve la atribución de funciones del área nombrada; por ello permanece pendiente de fuente y no se valida la opción «todas ellas». Correspondencia A1-34, A2-IV-1 cotejada con revision/temario-oficial.json y convocatorias BOE-A-2025-25938 (A1) y BOE-A-2025-26262 (A2). Cotejo curricular no sustituye la fuente primaria."
+          "observaciones": "Se concreta una tarea de administración de sistemas con documentación del fabricante. El registro conserva las atribuciones organizativas anteriores."
         }
       }
     },

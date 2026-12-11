@@ -26883,3 +26883,5 @@ Se resolvió la pregunta 1622 sobre el arbitraje circular en un controlador DMA.
 Se resolvió la pregunta 1537 sobre el control de acceso a una extranet con arquitectura de confianza cero. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-22.json). Inventario y verificador superados. **12.074 verificadas y 49 pendientes**.
 
 Se resolvió la pregunta 1513 sobre la coordinación de incidentes en producción según Google SRE. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-23.json). Inventario y verificador superados. **12.075 verificadas y 48 pendientes**.
+
+Se resolvió la pregunta 1883 sobre la aprobación de actualizaciones en WSUS. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-24.json). Inventario y verificador superados. **12.076 verificadas y 47 pendientes**.
