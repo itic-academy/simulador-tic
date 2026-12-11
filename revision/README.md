@@ -26873,3 +26873,5 @@ Se resolvió la pregunta 792 sobre la coordinación funcional de unidades TIC po
 Se resolvió la pregunta 959 sobre la priorización de incidentes según la guía de ITIL 4 de 2019. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-17.json). Inventario y verificador superados. **12.069 verificadas y 54 pendientes**.
 
 Se resolvió la pregunta 108 sobre la habilitación del cambio en ITIL 4. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-18.json). Inventario y verificador superados. **12.070 verificadas y 53 pendientes**.
+
+Se resolvió la pregunta 99 sobre el propósito y la estrategia en la dimensión Dirección del modelo EFQM. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-19.json). Inventario y verificador superados. **12.071 verificadas y 52 pendientes**.
