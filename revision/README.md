@@ -26867,3 +26867,5 @@ Se resolvió la pregunta 94 sobre la actividad de entrega y soporte de la cadena
 Se resolvió la pregunta 13 sobre el crecimiento anual del PIB español en volumen. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-14.json). El verificador prueba la etiqueta de ambigüedad con un estado de revisión explícito. Inventario y verificador superados. **12.066 verificadas y 57 pendientes**.
 
 Se resolvió la pregunta 635 sobre la ponderación de términos en recuperación de información. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-15.json). Inventario y verificador superados. **12.067 verificadas y 56 pendientes**.
+
+Se resolvió la pregunta 792 sobre la coordinación funcional de unidades TIC por la Agencia Estatal de Administración Digital. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-16.json). Inventario y verificador superados. **12.068 verificadas y 55 pendientes**.
