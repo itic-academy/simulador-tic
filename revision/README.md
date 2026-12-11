@@ -26879,3 +26879,5 @@ Se resolvió la pregunta 99 sobre el propósito y la estrategia en la dimensión
 Se resolvió la pregunta 4904 sobre la extensión de una SAN Fibre Channel mediante FCIP. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-20.json). Inventario y verificador superados. **12.072 verificadas y 51 pendientes**.
 
 Se resolvió la pregunta 1622 sobre el arbitraje circular en un controlador DMA. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-21.json). Inventario y verificador superados. **12.073 verificadas y 50 pendientes**.
+
+Se resolvió la pregunta 1537 sobre el control de acceso a una extranet con arquitectura de confianza cero. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-22.json). Inventario y verificador superados. **12.074 verificadas y 49 pendientes**.

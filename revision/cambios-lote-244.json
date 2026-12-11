@@ -86,15 +86,15 @@
         "id": 1537,
         "bloque": 0,
         "tema": 0,
-        "texto": "En la implantación de una Extranet, en lo relativo a la seguridad de la misma, ¿cuál de los siguientes aspectos NO es fundamental?",
+        "texto": "Una organización aplica una arquitectura de confianza cero a su extranet. Según NIST SP 800-207, ¿cómo debe decidir si un usuario puede iniciar una sesión con un recurso protegido?",
         "opciones": [
-          "Definir las tecnologías de conexión que serán permitidas a los usuarios",
-          "Definir un sistema de asignación de credenciales",
-          "Definir que equipos formarán parte de la zona desmilitarizada",
-          "Definir filtros de aplicaciones, direcciones IP y direcciones MAC"
+          "Debe autenticar y autorizar al usuario y al dispositivo antes de establecer la sesión.",
+          "Debe autorizar la sesión siempre que la solicitud proceda de una subred de la organización.",
+          "Debe autorizar la sesión siempre que el dispositivo sea propiedad de la organización.",
+          "Debe establecer primero la sesión y comprobar después si el usuario tiene acceso."
         ],
         "respuesta_correcta": 0,
-        "comentarios": "No es posible determinar objetivamente qué aspecto “NO es fundamental” sin definir el modelo de amenazas, la arquitectura de acceso ni el criterio de fundamentalidad. Las credenciales, la selección de tecnologías permitidas, la ubicación de servidores en DMZ y los filtros pueden formar parte de una política de seguridad, con alcance y eficacia distintos. NIST exige identificación/autenticación y protección de límites, describe el uso de DMZ y deja controles/configuración sujetos a la organización; no prescribe esta lista como universal ni permite elegir un único elemento prescindible. Se conserva el original y su clave en el registro, pero se deja pendiente de ambigüedad; no se presenta como verificada. Cotejo curricular: ITIC Academy, bloque 48 Seguridad en redes y nivel de aplicación, actualización 2026; seguridad perimetral, DMZ, control de accesos y seguridad de redes; el bloque 42 aporta el contexto de implantación de intranets/extranets. La correspondencia con los temas oficiales A1-119, A1-125, A2-IV-12 se contrastó con revision/temario-oficial.json y las convocatorias BOE-A-2025-25938/BOE-A-2025-26262. Para 1537 se consultó además el bloque 42 Redes, §10 (Intranet y Extranet). El material de academia se emplea para encaje curricular, no como evidencia normativa o criterio para declarar correcta la clave.",
+        "comentarios": "El modelo toma decisiones de acceso al recurso concreto. Antes de abrir una sesión se aplican los controles de autenticación y autorización del usuario y del dispositivo. La ubicación de red y la propiedad del equipo por sí solas no conceden confianza implícita.",
         "clasificacion": {
           "A1": [
             "A1-119",
@@ -109,30 +109,24 @@
         },
         "etiquetas": [
           "extranet",
-          "seguridad perimetral",
-          "DMZ",
-          "credenciales",
-          "filtrado",
-          "pendiente de precisión"
+          "confianza cero",
+          "control de acceso",
+          "NIST SP 800-207"
         ],
         "revision": {
-          "estado": "pendiente_ambiguedad",
-          "fecha": "2026-10-25",
+          "estado": "corregida",
+          "fecha": "2026-12-11",
           "fuentes": [
             {
-              "url": "https://csrc.nist.gov/pubs/sp/800/171/r3/final",
-              "referencia": "NIST SP 800-171 Rev. 3, requisitos 03.05.01–03.05.02 y 03.13.01: identificación/autenticación de usuarios y dispositivos, protección de límites y separación de componentes públicos en subredes."
-            },
-            {
-              "url": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-41r1.pdf",
-              "referencia": "NIST SP 800-41 Rev. 1, §3.2: las DMZ son interfaces/subredes protegidas por políticas de firewall; su diseño depende de la arquitectura."
+              "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+              "referencia": "NIST SP 800-207, Zero Trust Architecture, resumen y principios de acceso a recursos."
             },
             {
               "url": "https://drive.google.com/file/d/1fmk-QAA8Lz6ATA2WxXzF5_Z2N-W5oh82/view?usp=drivesdk",
               "referencia": "ITIC Academy, bloque 48 Seguridad en redes y nivel de aplicación, actualización 2026; seguridad perimetral, DMZ, control de accesos y seguridad de redes; el bloque 42 aporta el contexto de implantación de intranets/extranets; correspondencia cotejada con revision/temario-oficial.json y las convocatorias BOE-A-2025-25938/BOE-A-2025-26262."
             }
           ],
-          "observaciones": "No es posible determinar objetivamente qué aspecto “NO es fundamental” sin definir el modelo de amenazas, la arquitectura de acceso ni el criterio de fundamentalidad. Las credenciales, la selección de tecnologías permitidas, la ubicación de servidores en DMZ y los filtros pueden formar parte de una política de seguridad, con alcance y eficacia distintos. NIST exige identificación/autenticación y protección de límites, describe el uso de DMZ y deja controles/configuración sujetos a la organización; no prescribe esta lista como universal ni permite elegir un único elemento prescindible. Se conserva el original y su clave en el registro, pero se deja pendiente de ambigüedad; no se presenta como verificada. Cotejo curricular: ITIC Academy, bloque 48 Seguridad en redes y nivel de aplicación, actualización 2026; seguridad perimetral, DMZ, control de accesos y seguridad de redes; el bloque 42 aporta el contexto de implantación de intranets/extranets. La correspondencia con los temas oficiales A1-119, A1-125, A2-IV-12 se contrastó con revision/temario-oficial.json y las convocatorias BOE-A-2025-25938/BOE-A-2025-26262. Para 1537 se consultó además el bloque 42 Redes, §10 (Intranet y Extranet). El material de academia se emplea para encaje curricular, no como evidencia normativa o criterio para declarar correcta la clave."
+          "observaciones": "Se fija un modelo de seguridad explícito y se evalúa una decisión de acceso. El registro conserva las opciones y clave anteriores."
         }
       }
     },
