@@ -26905,3 +26905,5 @@ Se resolvió la pregunta 4712 sobre la numeración de actividades en MÉTRICA Ve
 Se resolvió la pregunta 4722 sobre las operaciones en el diseño de clases de MÉTRICA Versión 3. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-33.json). Inventario y verificador superados. **12.085 verificadas y 38 pendientes**.
 
 Se resolvió la pregunta 4492 sobre los costes operativos de una pasarela NAT zonal en Amazon VPC. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-34.json). Inventario y verificador superados. **12.086 verificadas y 37 pendientes**.
+
+Se resolvió la pregunta 5202 sobre la función de un LMS. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-35.json). Inventario y verificador superados. **12.087 verificadas y 36 pendientes**.
