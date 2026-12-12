@@ -26927,3 +26927,5 @@ Se resolvió la pregunta 6122 sobre el rechazo de ruido en el cable Star Quad. V
 Se resolvió la pregunta 6149 sobre igualdad de acceso y competencia en los pliegos técnicos de cableado. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-08.json). Inventario y verificador superados. **12.096 verificadas y 27 pendientes**.
 
 Se resolvió la pregunta 7952 sobre aprobaciones de despliegue en entornos de producción. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-09.json). Inventario y verificador superados. **12.097 verificadas y 26 pendientes**.
+
+Se resolvió la pregunta 8369 sobre la sustitución de componentes en UML. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-10.json). Inventario y verificador superados. **12.098 verificadas y 25 pendientes**.
