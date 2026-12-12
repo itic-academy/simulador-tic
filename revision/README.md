@@ -26915,3 +26915,5 @@ Se resolvió la pregunta 6132 sobre la longitud de onda de dispersión nula de l
 Se resolvió la pregunta 4947 sobre el análisis de impacto en el negocio y las prioridades de recuperación. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-02.json). Inventario y verificador superados. **12.090 verificadas y 33 pendientes**.
 
 Se resolvió la pregunta 5033 sobre seguimiento y control de proyectos en MÉTRICA Versión 3. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-03.json). Inventario y verificador superados. **12.091 verificadas y 32 pendientes**.
+
+Se resolvió la pregunta 5434 sobre la responsabilidad de las autoridades de certificación en la revocación. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-04.json). Inventario y verificador superados. **12.092 verificadas y 31 pendientes**.
