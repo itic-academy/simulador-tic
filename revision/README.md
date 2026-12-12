@@ -26931,3 +26931,5 @@ Se resolvió la pregunta 7952 sobre aprobaciones de despliegue en entornos de pr
 Se resolvió la pregunta 8369 sobre la sustitución de componentes en UML. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-10.json). Inventario y verificador superados. **12.098 verificadas y 25 pendientes**.
 
 Se resolvió la pregunta 7533 sobre el uso de materiales de varios proveedores en cableado genérico. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-11.json). Inventario y verificador superados. **12.099 verificadas y 24 pendientes**.
+
+Se resolvió la pregunta 8467 sobre la toma de telecomunicaciones en EN 50173-2. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-12.json). Inventario y verificador superados. **12.100 verificadas y 23 pendientes**.
