@@ -26911,3 +26911,5 @@ Se resolvió la pregunta 5202 sobre la función de un LMS. Véase el [registro d
 Se resolvió la pregunta 6010 sobre el estado de finalización en SCORM 2004. Véase el [registro de resolución](resolucion-pendientes-2026-12-11-36.json). Inventario y verificador superados. **12.088 verificadas y 35 pendientes**.
 
 Se resolvió la pregunta 6132 sobre la longitud de onda de dispersión nula de la fibra monomodo G.652. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-01.json). Inventario y verificador superados. **12.089 verificadas y 34 pendientes**.
+
+Se resolvió la pregunta 4947 sobre el análisis de impacto en el negocio y las prioridades de recuperación. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-02.json). Inventario y verificador superados. **12.090 verificadas y 33 pendientes**.
