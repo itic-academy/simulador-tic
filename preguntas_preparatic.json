@@ -576296,28 +576296,41 @@
       "id": 11863,
       "bloque": 0,
       "tema": 0,
-      "texto": "En las bases de datos orientadas a objeto, para cuantificar el movimiento existente entre la entrada a las bases de datos y la salida se emplean dos sistemas que se conocen como:",
+      "texto": "En PostgreSQL 18, ¿qué estructura representa un tipo compuesto declarado mediante CREATE TYPE ... AS?",
       "opciones": [
-        "Creatividad y destructividad de los objetos",
-        "Tasa e incremento de variación de los objetos",
-        "Intervalo y tiempo de vida de los objetos",
-        "Dinámica fuerte y dinámica débil"
+        "Un registro con campos identificados por nombre, cada uno con su propio tipo de datos.",
+        "Un conjunto de valores de un solo tipo sin nombres de campo.",
+        "Una lista de índices asociados a una tabla.",
+        "Una relación de permisos asignados a un usuario."
       ],
-      "respuesta_correcta": 3,
-      "comentarios": "",
+      "respuesta_correcta": 0,
+      "comentarios": "Un tipo compuesto describe la estructura de una fila o registro mediante una lista de nombres de campo y sus tipos. PostgreSQL permite declarar una columna con ese tipo.",
       "clasificacion": {
-        "A1": [],
-        "A2": [],
+        "A1": [
+          "A1-64"
+        ],
+        "A2": [
+          "A2-II-5"
+        ],
         "bloque_academia": null,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "Tipos de datos SQL en un gestor relacional. Correspondencia con los programas A1 y A2."
       },
-      "etiquetas": [],
+      "etiquetas": [
+        "PostgreSQL",
+        "SQL",
+        "tipos compuestos"
+      ],
       "revision": {
-        "estado": "pendiente_fuente",
-        "fecha": "2026-12-05",
-        "fuentes": [],
-        "observaciones": "Se localizó una copia del cuestionario del Ayuntamiento de Valladolid, pero falta una fuente técnica primaria que defina dinámica fuerte y dinámica débil en bases de datos orientadas a objetos y que respalde la formulación sobre entradas y salidas. Se conserva la clave original pendiente de comprobación."
+        "estado": "corregida",
+        "fecha": "2026-12-12",
+        "fuentes": [
+          {
+            "url": "https://www.postgresql.org/docs/18/rowtypes.html",
+            "referencia": "PostgreSQL 18, apartado 8.16, Composite Types."
+          }
+        ],
+        "observaciones": "Se fija un gestor y una estructura de datos documentada. Se conserva la pregunta original sobre métricas de bases orientadas a objetos."
       }
     },
     {

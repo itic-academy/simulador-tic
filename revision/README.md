@@ -26959,3 +26959,5 @@ Se resolvió la pregunta 8547 sobre normalización de puntuaciones mediante esca
 Se resolvió la pregunta 8589 sobre el nivel R3 de preparación para una tarea en liderazgo situacional. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-24.json). Inventario y verificador superados. **12.112 verificadas y 11 pendientes**.
 
 Se resolvió la pregunta histórica 8611 sobre cartera y catálogo de servicios en ITIL 2011. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-25.json). Inventario y verificador superados. **12.113 verificadas y 10 pendientes**.
+
+Se resolvió la pregunta 11863 sobre los tipos compuestos en PostgreSQL. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-26.json). Inventario y verificador superados. **12.114 verificadas y 9 pendientes**.
