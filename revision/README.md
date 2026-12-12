@@ -26963,3 +26963,5 @@ Se resolvió la pregunta histórica 8611 sobre cartera y catálogo de servicios 
 Se resolvió la pregunta 11863 sobre los tipos compuestos en PostgreSQL. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-26.json). Inventario y verificador superados. **12.114 verificadas y 9 pendientes**.
 
 Se resolvió la pregunta 9596 sobre la reversión de un Deployment en Kubernetes. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-27.json). Inventario y verificador superados. **12.115 verificadas y 8 pendientes**.
+
+Se resolvió la pregunta 9029 sobre la definición de sistema de información recogida por NIST. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-28.json). Inventario y verificador superados. **12.116 verificadas y 7 pendientes**.
