@@ -26947,3 +26947,5 @@ Se resolvió la pregunta 5559 sobre los diagramas de transición de estados en M
 Se resolvió la pregunta histórica 489 sobre la plataforma de juegos Djl para Linux. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-18.json). Inventario y verificador superados. **12.106 verificadas y 17 pendientes**.
 
 Se resolvió la pregunta histórica 67 sobre el modelo de servicio en V de ITIL v3. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-19.json). Inventario y verificador superados. **12.107 verificadas y 16 pendientes**.
+
+Se resolvió la pregunta 5325 sobre la suma ponderada en el análisis multicriterio. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-20.json). Inventario y verificador superados. **12.108 verificadas y 15 pendientes**.
