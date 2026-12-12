@@ -26929,3 +26929,5 @@ Se resolvió la pregunta 6149 sobre igualdad de acceso y competencia en los plie
 Se resolvió la pregunta 7952 sobre aprobaciones de despliegue en entornos de producción. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-09.json). Inventario y verificador superados. **12.097 verificadas y 26 pendientes**.
 
 Se resolvió la pregunta 8369 sobre la sustitución de componentes en UML. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-10.json). Inventario y verificador superados. **12.098 verificadas y 25 pendientes**.
+
+Se resolvió la pregunta 7533 sobre el uso de materiales de varios proveedores en cableado genérico. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-11.json). Inventario y verificador superados. **12.099 verificadas y 24 pendientes**.
