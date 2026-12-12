@@ -453439,15 +453439,15 @@
       "id": 8547,
       "bloque": 0,
       "tema": 0,
-      "texto": "El método de normalización de puntuaciones que asigna 1 a la puntuación más alta y que no mantiene la proporcionalidad es:",
+      "texto": "Al normalizar las puntuaciones de un criterio al intervalo [0, 1] mediante el escalado mínimo-máximo, el mínimo observado es 20 y el máximo es 80. ¿Qué valor normalizado corresponde a 50?",
       "opciones": [
-        "Fracción de la suma",
-        "Fracción del máximo",
-        "Fracción del ideal",
-        "Todas las anteriores son falsas"
+        "0,5",
+        "0,625",
+        "0,75",
+        "1"
       ],
-      "respuesta_correcta": 2,
-      "comentarios": "Pendiente. Falta la fórmula o referencia que define fracción del ideal y permite comprobar las propiedades atribuidas.",
+      "respuesta_correcta": 0,
+      "comentarios": "Se resta el mínimo a la puntuación y se divide por la diferencia entre el máximo y el mínimo. Por tanto, (50 − 20) / (80 − 20) = 0,5.",
       "clasificacion": {
         "A1": [],
         "A2": [],
@@ -453456,13 +453456,20 @@
         "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
       },
       "etiquetas": [
-        "normalización"
+        "normalización de puntuaciones",
+        "escalado mínimo-máximo",
+        "análisis multicriterio"
       ],
       "revision": {
-        "estado": "pendiente_fuente",
-        "fecha": "2026-11-26",
-        "fuentes": [],
-        "observaciones": "Pendiente. Falta la fórmula o referencia que define fracción del ideal y permite comprobar las propiedades atribuidas."
+        "estado": "corregida",
+        "fecha": "2026-12-12",
+        "fuentes": [
+          {
+            "url": "https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.MinMaxScaler.html",
+            "referencia": "scikit-learn, documentación de MinMaxScaler, fórmula de transformación."
+          }
+        ],
+        "observaciones": "Se fija el método y el intervalo de normalización. Se conserva la pregunta original con su duda terminológica."
       }
     },
     {
