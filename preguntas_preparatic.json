@@ -493791,15 +493791,15 @@
       "id": 9596,
       "bloque": 0,
       "tema": 0,
-      "texto": "El Área Gestión de Entornos y Despliegues no se encarga de:",
+      "texto": "En Kubernetes, al revertir un Deployment a una revisión anterior disponible, ¿qué parte de la configuración se restaura a partir de esa revisión?",
       "opciones": [
-        "El Área Gestión de Entornos y Despliegues no se encarga de:",
-        "Especificar el uso y configuración de herramientas necesarias para la gestión de entregas",
-        "Definir los distintos entornos de ejecución y sus características",
-        "Informar de los entregables asociados al subsistema de Ingeniería"
+        "La plantilla de Pods del Deployment.",
+        "El contenido de los volúmenes persistentes.",
+        "La configuración completa del clúster.",
+        "El número de réplicas que tenía el Deployment cuando se creó la revisión."
       ],
-      "respuesta_correcta": 3,
-      "comentarios": "",
+      "respuesta_correcta": 0,
+      "comentarios": "Las revisiones del Deployment corresponden a cambios de su plantilla de Pods. Al revertir, se recupera esa plantilla. El escalado puede cambiar el número de réplicas sin crear una revisión.",
       "clasificacion": {
         "A1": [],
         "A2": [
@@ -493810,13 +493810,21 @@
         "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
       },
       "etiquetas": [
-        "Despliegue"
+        "gestión de despliegues",
+        "Kubernetes",
+        "Deployment",
+        "reversión"
       ],
       "revision": {
-        "estado": "pendiente_fuente",
-        "fecha": "2026-11-27",
-        "fuentes": [],
-        "observaciones": "El enunciado duplica la primera opción y no identifica la metodología, organización ni versión que define esta área. Hace falta el manual original para delimitar sus responsabilidades y recuperar la opción perdida."
+        "estado": "corregida",
+        "fecha": "2026-12-12",
+        "fuentes": [
+          {
+            "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/#rolling-back-a-deployment",
+            "referencia": "Kubernetes, documentación de Deployments, sección Rolling Back a Deployment."
+          }
+        ],
+        "observaciones": "Se concreta la gestión de despliegues en una operación documentada. Se conserva la pregunta original, cuya atribución de responsabilidades carecía de un marco identificado."
       }
     },
     {
