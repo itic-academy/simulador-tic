@@ -26965,3 +26965,5 @@ Se resolvió la pregunta 11863 sobre los tipos compuestos en PostgreSQL. Véase 
 Se resolvió la pregunta 9596 sobre la reversión de un Deployment en Kubernetes. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-27.json). Inventario y verificador superados. **12.115 verificadas y 8 pendientes**.
 
 Se resolvió la pregunta 9029 sobre la definición de sistema de información recogida por NIST. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-28.json). Inventario y verificador superados. **12.116 verificadas y 7 pendientes**.
+
+Se resolvió la pregunta 3210 sobre la delegación en el modelo de liderazgo situacional. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-29.json). Inventario y verificador superados. **12.117 verificadas y 6 pendientes**.
