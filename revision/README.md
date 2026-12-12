@@ -26943,3 +26943,5 @@ Se resolvió la pregunta 6793 sobre la organización del curso selectivo del Cue
 Se resolvió la pregunta 6355 sobre el catálogo de requisitos en la planificación de sistemas de información. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-16.json). Inventario y verificador superados. **12.104 verificadas y 19 pendientes**.
 
 Se resolvió la pregunta 5559 sobre los diagramas de transición de estados en MÉTRICA Versión 3. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-17.json). Inventario y verificador superados. **12.105 verificadas y 18 pendientes**.
+
+Se resolvió la pregunta histórica 489 sobre la plataforma de juegos Djl para Linux. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-18.json). Inventario y verificador superados. **12.106 verificadas y 17 pendientes**.
