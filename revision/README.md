@@ -26933,3 +26933,5 @@ Se resolvió la pregunta 8369 sobre la sustitución de componentes en UML. Véas
 Se resolvió la pregunta 7533 sobre el uso de materiales de varios proveedores en cableado genérico. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-11.json). Inventario y verificador superados. **12.099 verificadas y 24 pendientes**.
 
 Se resolvió la pregunta 8467 sobre la toma de telecomunicaciones en EN 50173-2. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-12.json). Inventario y verificador superados. **12.100 verificadas y 23 pendientes**.
+
+Se resolvió la pregunta 6645 sobre la finalidad del manual de auditoría FISCAM. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-13.json). Inventario y verificador superados. **12.101 verificadas y 22 pendientes**.
