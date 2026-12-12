@@ -26923,3 +26923,5 @@ Se resolvió la pregunta 6140 sobre equivalencia en las prescripciones técnicas
 Se resolvió la pregunta 6151 sobre el alcance de ANSI/TIA-568.2-E. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-06.json). Inventario y verificador superados. **12.094 verificadas y 29 pendientes**.
 
 Se resolvió la pregunta 6122 sobre el rechazo de ruido en el cable Star Quad. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-07.json). Inventario y verificador superados. **12.095 verificadas y 28 pendientes**.
+
+Se resolvió la pregunta 6149 sobre igualdad de acceso y competencia en los pliegos técnicos de cableado. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-08.json). Inventario y verificador superados. **12.096 verificadas y 27 pendientes**.
