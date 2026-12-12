@@ -26951,3 +26951,5 @@ Se resolvió la pregunta histórica 67 sobre el modelo de servicio en V de ITIL 
 Se resolvió la pregunta 5325 sobre la suma ponderada en el análisis multicriterio. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-20.json). Inventario y verificador superados. **12.108 verificadas y 15 pendientes**.
 
 Se resolvió la pregunta 5464 sobre los registros parciales de tarificación de llamadas. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-21.json). Inventario y verificador superados. **12.109 verificadas y 14 pendientes**.
+
+Se resolvió la pregunta histórica 8497 sobre la banda de frecuencias de la interfaz IR-13 para LMDS/FWA. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-22.json). Inventario y verificador superados. **12.110 verificadas y 13 pendientes**.
