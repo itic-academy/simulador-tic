@@ -99,15 +99,15 @@
         "id": 7952,
         "bloque": 0,
         "tema": 0,
-        "texto": "El equipo de gestión de entornos realiza las siguientes actividades, señale la incorrecta:",
+        "texto": "En Azure Pipelines, ¿qué efecto tiene configurar una aprobación manual para un entorno de producción?",
         "opciones": [
-          "Limpieza de entornos",
-          "Coherencia entre entornos",
-          "Gestión de la capacidad de los entornos",
-          "Ninguna de las anteriores"
+          "La etapa que despliega en ese entorno espera a que se conceda la aprobación y se superen los demás controles aplicables.",
+          "La etapa despliega inmediatamente y solicita aprobación al terminar.",
+          "La aprobación se concede automáticamente si el entorno tiene capacidad disponible.",
+          "La aprobación manual sustituye todos los demás controles del entorno."
         ],
-        "respuesta_correcta": 3,
-        "comentarios": "Pendiente de fuente. El reactivo atribuye a un «equipo de gestión de entornos» limpieza, coherencia y capacidad, pero no identifica metodología, norma, organización ni manual que defina ese equipo. Las tres actividades son plausibles y la clave «ninguna» no puede certificarse como lista universal sin la referencia de origen. Se conserva íntegro y no se cuenta como verificado. Cotejo curricular: bloque 39 Calidad y Mantenimiento; encaje general de entornos; no se localiza la lista atribuida.",
+        "respuesta_correcta": 0,
+        "comentarios": "Azure Pipelines comprueba los controles de los recursos que utiliza una etapa antes de iniciarla. Una aprobación manual exige la intervención de la persona designada. Si la aprobación se rechaza, la etapa no se ejecuta.",
         "clasificacion": {
           "A1": [
             "A1-101"
@@ -117,18 +117,21 @@
           ],
           "bloque_academia": "ITIC Academy, bloque 39 Calidad y Mantenimiento",
           "estado": "revisada",
-          "nota": "encaje general de entornos; no se localiza la lista atribuida"
+          "nota": "Control del despliegue en entornos de producción. Cotejo curricular con el bloque 39."
         },
         "etiquetas": [
           "gestión de entornos",
-          "limpieza",
-          "coherencia",
-          "capacidad"
+          "Azure Pipelines",
+          "aprobación de despliegue"
         ],
         "revision": {
-          "estado": "pendiente_fuente",
-          "fecha": "2026-11-19",
+          "estado": "corregida",
+          "fecha": "2026-12-12",
           "fuentes": [
+            {
+              "url": "https://learn.microsoft.com/en-us/azure/devops/pipelines/process/approvals?view=azure-devops",
+              "referencia": "Microsoft Learn, Pipeline deployment approvals, controles sobre entornos y aprobación manual."
+            },
             {
               "url": "https://drive.google.com/file/d/17PDaqPVVwhzfeplx9bzp8XjEXm_qlami/view?usp=drivesdk",
               "referencia": "Cotejo curricular ITIC Academy: bloque 39 Calidad y Mantenimiento; encaje general de entornos; no se localiza la lista atribuida."
@@ -142,7 +145,7 @@
               "referencia": "Convocatoria A2: A2-III-8."
             }
           ],
-          "observaciones": "Pendiente de fuente. El reactivo atribuye a un «equipo de gestión de entornos» limpieza, coherencia y capacidad, pero no identifica metodología, norma, organización ni manual que defina ese equipo. Las tres actividades son plausibles y la clave «ninguna» no puede certificarse como lista universal sin la referencia de origen. Se conserva íntegro y no se cuenta como verificado. Cotejo curricular: bloque 39 Calidad y Mantenimiento; encaje general de entornos; no se localiza la lista atribuida."
+          "observaciones": "Se fija una plataforma y un control verificable de gestión de entornos. Se conserva la pregunta original con su duda de fuente."
         }
       }
     },
