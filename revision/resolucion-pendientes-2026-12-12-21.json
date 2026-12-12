@@ -1,0 +1,87 @@
+{
+  "fecha": "2026-12-12",
+  "resoluciones": [
+    {
+      "id": 5464,
+      "pregunta_anterior": {
+        "id": 5464,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "A efectos de facturación, en una red corporativa donde exista una salida/entrada directa a la red de móviles (enlace desde la red corporativa a la red de móviles directo) para todas las llamadas desde/a móviles:",
+        "opciones": [
+          "Se considerarán tres tipos de tarifas en función del origen y destino de la llamada corporativa: fijo-móvil, móvil-fijo y móvil-móvil.",
+          "Todas las llamadas corporativas fijo-móvil y móvil-fijo tendrán consideración de móvil-móvil.",
+          "Esta es un servicio que no lo dan los operadores de móviles y es preciso salir a móviles a través de la red pública de conmutación de circuitos.",
+          "Todas las llamadas corporativas fijo-móvil y móvil-fijo tendrán consideración de fijo-fijo."
+        ],
+        "respuesta_correcta": 1,
+        "comentarios": "Pendiente de resolución: el enunciado describe el encaminamiento mediante un enlace corporativo directo a una red móvil, pero no identifica operador, contrato, producto ni plan tarifario. La ruta técnica por un gateway/FCT no determina por sí sola una categoría universal de facturación; los resultados encontrados describen ofertas o contratos concretos y las tarifas dependen del plan. No hay fuente primaria general que permita verificar que todas las llamadas fijo-móvil y móvil-fijo deban considerarse móvil-móvil. Se conserva la clave original provisional (B) sin validarla. Para cerrarla se necesita identificar el contrato/operador y fecha de la pregunta o una especificación tarifaria que defina el supuesto.",
+        "clasificacion": {
+          "A1": [
+            "A1-123"
+          ],
+          "A2": [
+            "A2-IV-14"
+          ],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Se cotejó el programa oficial A1-123/A2-IV-14; no se halló material curricular que establezca una regla universal de tarificación para el supuesto descrito. Pendiente hasta identificar operador, tarifa y fecha."
+        },
+        "etiquetas": [
+          "telefonía fija-móvil",
+          "FCT",
+          "gateway GSM",
+          "tarificación"
+        ],
+        "revision": {
+          "estado": "pendiente_ambiguedad",
+          "fecha": "2026-11-12",
+          "fuentes": [],
+          "observaciones": "Pendiente de resolución: el enunciado describe el encaminamiento mediante un enlace corporativo directo a una red móvil, pero no identifica operador, contrato, producto ni plan tarifario. La ruta técnica por un gateway/FCT no determina por sí sola una categoría universal de facturación; los resultados encontrados describen ofertas o contratos concretos y las tarifas dependen del plan. No hay fuente primaria general que permita verificar que todas las llamadas fijo-móvil y móvil-fijo deban considerarse móvil-móvil. Se conserva la clave original provisional (B) sin validarla. Para cerrarla se necesita identificar el contrato/operador y fecha de la pregunta o una especificación tarifaria que defina el supuesto."
+        }
+      },
+      "pregunta_actualizada": {
+        "id": 5464,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "En el dominio de conmutación de circuitos descrito por 3GPP TS 32.250, ¿qué información recoge un registro de tarificación (CDR) parcial?",
+        "opciones": [
+          "Los datos de tarificación del tramo de llamada que cubre el registro.",
+          "La totalidad de la llamada, incluso el tramo posterior al cierre del registro.",
+          "El precio mensual de la conexión del abonado.",
+          "El importe final de la factura del abonado."
+        ],
+        "respuesta_correcta": 0,
+        "comentarios": "Un CDR parcial reúne la información de tarificación de la parte de la llamada que cubre. El registro aporta datos para procesar la tarificación, mientras que el importe depende de las condiciones del servicio.",
+        "clasificacion": {
+          "A1": [
+            "A1-123"
+          ],
+          "A2": [
+            "A2-IV-14"
+          ],
+          "bloque_academia": null,
+          "estado": "revisada",
+          "nota": "Se cotejó el programa oficial A1-123/A2-IV-14; no se halló material curricular que establezca una regla universal de tarificación para el supuesto descrito. Pendiente hasta identificar operador, tarifa y fecha."
+        },
+        "etiquetas": [
+          "telefonía móvil",
+          "tarificación",
+          "CDR",
+          "3GPP"
+        ],
+        "revision": {
+          "estado": "corregida",
+          "fecha": "2026-12-12",
+          "fuentes": [
+            {
+              "url": "https://www.etsi.org/deliver/etsi_ts/132200_132299/132250/06.07.00_60/ts_132250v060700p.pdf#page=17",
+              "referencia": "ETSI TS 132 250 V6.7.0, apartado 5.1.3, generación y contenido de CDR."
+            }
+          ],
+          "observaciones": "Se fija el dominio técnico y se pregunta por el dato de tarificación verificable. Se conserva el supuesto original, cuya facturación dependía del contrato."
+        }
+      }
+    }
+  ]
+}
