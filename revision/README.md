@@ -26939,3 +26939,5 @@ Se resolvió la pregunta 6645 sobre la finalidad del manual de auditoría FISCAM
 Se resolvió la pregunta 6649 sobre la función del diagrama de flujo de datos en MÉTRICA Versión 3. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-14.json). Inventario y verificador superados. **12.102 verificadas y 21 pendientes**.
 
 Se resolvió la pregunta 6793 sobre la organización del curso selectivo del Cuerpo Superior TIC. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-15.json). Inventario y verificador superados. **12.103 verificadas y 20 pendientes**.
+
+Se resolvió la pregunta 6355 sobre el catálogo de requisitos en la planificación de sistemas de información. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-16.json). Inventario y verificador superados. **12.104 verificadas y 19 pendientes**.
