@@ -26937,3 +26937,5 @@ Se resolvió la pregunta 8467 sobre la toma de telecomunicaciones en EN 50173-2.
 Se resolvió la pregunta 6645 sobre la finalidad del manual de auditoría FISCAM. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-13.json). Inventario y verificador superados. **12.101 verificadas y 22 pendientes**.
 
 Se resolvió la pregunta 6649 sobre la función del diagrama de flujo de datos en MÉTRICA Versión 3. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-14.json). Inventario y verificador superados. **12.102 verificadas y 21 pendientes**.
+
+Se resolvió la pregunta 6793 sobre la organización del curso selectivo del Cuerpo Superior TIC. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-15.json). Inventario y verificador superados. **12.103 verificadas y 20 pendientes**.
