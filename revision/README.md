@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.286 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.284 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27651,3 +27651,5 @@ Se cotejaron 12016, 12019 y 12021 con los bloques 8, 50 y 43 de ITIC Academy. [L
 Se cotejaron 12012 y 12020 con los bloques 30 y 39 de ITIC Academy. [Microsoft, protocolo DCOM](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-dcom/) y [Git, control de versiones distribuido](https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control).
 
 Se cotejaron 12013 y 12018 con los bloques 3 y 10 de ITIC Academy. [Real Decreto 203/2021, artículo 34](https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a34) y [Real Decreto 1125/2024, artículo 8](https://www.boe.es/buscar/act.php?id=BOE-A-2024-22935#a8).
+
+Se cotejaron 11999 y 12008 con los bloques 29 y 25 de ITIC Academy. [PostgreSQL, claves primarias](https://www.postgresql.org/docs/current/ddl-constraints.html#DDL-CONSTRAINTS-PRIMARY-KEYS) y [NIST SP 800-145](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf#page=6).
