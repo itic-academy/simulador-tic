@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.323 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.321 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27609,3 +27609,5 @@ Se cotejaron 9073 y 12075 con el bloque 38 de ITIC Academy. [Ficha bibliográfic
 Se cotejaron 12066 y 12068 con el bloque 38 de ITIC Academy y 12070 con el bloque 28. [MÉTRICA v3, diagramas de flujo de datos](https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Tecnicas.pdf#page=36) y [OASIS, WS-BPEL 2.0](https://docs.oasis-open.org/wsbpel/2.0/OS/wsbpel-v2.0-OS.html).
 
 Se cotejó 12065 con el bloque 38 de ITIC Academy. [NIST, FIPS 183, convenciones de flechas IDEF0](https://nvlpubs.nist.gov/nistpubs/Legacy/FIPS/fipspub183.pdf#page=25).
+
+Se cotejaron 12054 y 12060 con el bloque 38 de ITIC Academy. [Oracle, especificación de superclases](https://docs.oracle.com/javase/specs/jls/se25/html/jls-8.html#jls-8.1.4) y [polimorfismo](https://docs.oracle.com/javase/tutorial/java/IandI/polymorphism.html).
