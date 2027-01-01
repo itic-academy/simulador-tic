@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.307 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.305 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27627,3 +27627,5 @@ Se cotejaron 12045 y 12048 con el bloque 33 de ITIC Academy. [IDEE, Núcleo Espa
 Se cotejaron 12042 y 12043 con el bloque 30 de ITIC Academy. [Microsoft, arquitectura de N capas](https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/n-tier) y [Java Community Process, JSR 342](https://jcp.org/en/jsr/detail?id=342).
 
 Se cotejaron 12044 y 12052 con el bloque 36 de ITIC Academy. [RFC 9580, OpenPGP](https://www.rfc-editor.org/rfc/rfc9580.html) y [OASIS, especificación base PKCS #11](https://docs.oasis-open.org/pkcs11/pkcs11-base/v3.0/os/pkcs11-base-v3.0-os.html).
+
+Se cotejaron 12039 y 12046 con los bloques 35 y 7 de ITIC Academy, respectivamente. [OASIS, ebXML Messaging Service](https://docs.oasis-open.org/ebxml-msg/ebms/v3.0/core/os/ebms_core-3.0-spec-os.pdf#page=9) y [Ley 14/2013, artículo 56](https://www.boe.es/buscar/act.php?id=BOE-A-2013-10074#a56).
