@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.347 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.345 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27585,3 +27585,5 @@ Se cotejaron 12096, 12100 y 12103 con el bloque 38 de ITIC Academy. [Catálogo d
 Se cotejaron 12097, 12101, 12102, 12111, 12114 y 12117 con el bloque 38 de ITIC Academy. [MÉTRICA v3, evaluación del diseño](https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Tecnicas.pdf#page=30) y [Yourdon y Constantine, Structured Design](https://vtda.org/books/Computing/Programming/StructuredDesign_EdwardYourdonLarryConstantine.pdf).
 
 Se cotejaron 12109 y 12112 con los bloques 30 y 38 de ITIC Academy, respectivamente, siguiendo los precedentes de 4861 y 5516. [IBM, ejemplo de enfoque declarativo](https://www.ibm.com/think/topics/infrastructure-as-code) y [Eclipse AspectJ, funcionalidades transversales](https://eclipse.dev/aspectj/doc/released/faq.html).
+
+Se cotejaron 12107 y 12120 con el bloque 38 de ITIC Academy. [Digital.gov, Wireframing](https://digital.gov/guides/research-collaboration/designing/wireframing) y [NISTIR 4843, catálogo de herramientas CASE](https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir4843.pdf#page=133).
