@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.338 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.336 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27593,3 +27593,5 @@ Se cotejaron 12113 y 12122 por encaje temático con el bloque 38 de ITIC Academy
 Se cotejó 12071 con el bloque 15 y 12072 y 12083 con el bloque 38 de ITIC Academy. [Guía Scrum](https://scrumguides.org/scrum-guide.html), [OMG UML](https://www.omg.org/spec/UML/ISO/19505-2/PDF#page=545) y [MÉTRICA v3](https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Tecnicas.pdf#page=34).
 
 Se cotejaron 12076 y 12081 con el bloque 28 de ITIC Academy. [OASIS, introducción a WS-BPEL](https://docs.oasis-open.org/wsbpel/2.0/Primer/wsbpel-v2.0-Primer.html) y [especificación WS-BPEL 2.0](https://docs.oasis-open.org/wsbpel/2.0/OS/wsbpel-v2.0-OS.html).
+
+Se cotejaron 12088 y 12089 con el bloque 30 de ITIC Academy. [W3C, alternativas para contenido no textual](https://www.w3.org/WAI/WCAG22/Understanding/non-text-content) y [W3C, CSS Flexible Box Layout](https://www.w3.org/TR/css-flexbox-1/).
