@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.288 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.286 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27649,3 +27649,5 @@ Se cotejó 12022 con el bloque 48 de ITIC Academy. [RFC 8551, sección 2.4.3](ht
 Se cotejaron 12016, 12019 y 12021 con los bloques 8, 50 y 43 de ITIC Academy. [LOPDGDD, artículo 49](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a4-11), [ISO, ANSI](https://www.iso.org/member/2188.html) y [RFC 2131, DHCP](https://www.rfc-editor.org/rfc/rfc2131.html).
 
 Se cotejaron 12012 y 12020 con los bloques 30 y 39 de ITIC Academy. [Microsoft, protocolo DCOM](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-dcom/) y [Git, control de versiones distribuido](https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control).
+
+Se cotejaron 12013 y 12018 con los bloques 3 y 10 de ITIC Academy. [Real Decreto 203/2021, artículo 34](https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a34) y [Real Decreto 1125/2024, artículo 8](https://www.boe.es/buscar/act.php?id=BOE-A-2024-22935#a8).
