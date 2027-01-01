@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.324 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.323 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27607,3 +27607,5 @@ Se cotejaron 12073 y 12119 con el bloque 38 de ITIC Academy. [Yourdon, Modern St
 Se cotejaron 9073 y 12075 con el bloque 38 de ITIC Academy. [Ficha bibliográfica de Object-Oriented Analysis](https://library.kaist.ac.kr/search/ctlgSearch/posesn/view.do?bibctrlno=28603&se=b0&ty=B) y [documentación de SSADM](https://www.jipdec.or.jp/archives/publications/J0002600.pdf#page=147).
 
 Se cotejaron 12066 y 12068 con el bloque 38 de ITIC Academy y 12070 con el bloque 28. [MÉTRICA v3, diagramas de flujo de datos](https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Tecnicas.pdf#page=36) y [OASIS, WS-BPEL 2.0](https://docs.oasis-open.org/wsbpel/2.0/OS/wsbpel-v2.0-OS.html).
+
+Se cotejó 12065 con el bloque 38 de ITIC Academy. [NIST, FIPS 183, convenciones de flechas IDEF0](https://nvlpubs.nist.gov/nistpubs/Legacy/FIPS/fipspub183.pdf#page=25).
