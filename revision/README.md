@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.277 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.275 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27663,3 +27663,5 @@ Se cotejó 12002 con el bloque 36 de ITIC Academy. [Reglamento eIDAS, anexos I, 
 Se cotejó 12003 con el bloque 34 de ITIC Academy. [Microsoft Learn, modos de almacenamiento de Analysis Services](https://learn.microsoft.com/en-us/analysis-services/multidimensional-models-olap-logical-cube-objects/partitions-partition-storage-modes-and-processing#rolap).
 
 Se cotejaron 11998 y 12007 con el bloque 26 de ITIC Academy. [Proyecto SANE, descripción de la interfaz](https://www.sane-project.org/intro.html) y [MIT, organización de cachés](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c14/c14s1/).
+
+Se cotejaron 11995 y 11996 con los bloques 30 y 18 de ITIC Academy. [WHATWG, elemento video](https://html.spec.whatwg.org/multipage/media.html#the-video-element) y [Free Software Foundation, historia del movimiento](https://static.fsf.org/common/what-is-fs-new.pdf#page=1).
