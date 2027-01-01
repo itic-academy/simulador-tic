@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.281 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.280 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27657,3 +27657,5 @@ Se cotejaron 11999 y 12008 con los bloques 29 y 25 de ITIC Academy. [PostgreSQL,
 Se cotejaron 12009 y 12010 con el bloque 30 de ITIC Academy. [Manual de PHP, enteros](https://www.php.net/manual/en/language.types.integer.php) y [W3C, especificación XML 1.0](https://www.w3.org/TR/REC-xml/).
 
 Se cotejó 12005 por encaje temático con el bloque 33 de ITIC Academy. [OGC, Web Map Tile Service](https://www.ogc.org/standards/wmts/).
+
+Se cotejó 12002 con el bloque 36 de ITIC Academy. [Reglamento eIDAS, anexos I, III y IV](https://eur-lex.europa.eu/eli/reg/2014/910/oj/eng).
