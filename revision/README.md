@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.272 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.271 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27667,3 +27667,5 @@ Se cotejaron 11998 y 12007 con el bloque 26 de ITIC Academy. [Proyecto SANE, des
 Se cotejaron 11995 y 11996 con los bloques 30 y 18 de ITIC Academy. [WHATWG, elemento video](https://html.spec.whatwg.org/multipage/media.html#the-video-element) y [Free Software Foundation, historia del movimiento](https://static.fsf.org/common/what-is-fs-new.pdf#page=1).
 
 Se cotejó 11980 con el bloque 20 y 11981 y 11982 con el bloque 38 de ITIC Academy. [NTI de Documento Electrónico, anexo I](https://www.boe.es/buscar/act.php?id=BOE-A-2011-13169), [SEI, prototipado evolutivo](https://insights.sei.cmu.edu/documents/885/2012_005_001_15443.pdf#page=29) y [catálogo de patrones de diseño](https://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-9780321770462).
+
+Se cotejó 11985 con el bloque 43 de ITIC Academy. [RFC 1812, funciones del encaminador IPv4](https://www.rfc-editor.org/rfc/rfc1812).
