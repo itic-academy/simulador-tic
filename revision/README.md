@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.296 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.295 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27639,3 +27639,5 @@ Se cotejaron 12033 y 12034 con el bloque 29 de ITIC Academy. [NIST, evolución d
 Se cotejaron 12035 y 12038 con el bloque 30 de ITIC Academy. [Oracle, Java Web Start](https://docs.oracle.com/javase/8/docs/technotes/guides/javaws/developersguide/faq.html) y [Oracle, interfaz List](https://docs.oracle.com/en/java/javase/26/docs/api/java.base/java/util/List.html).
 
 Se cotejó 12028 por encaje temático con el bloque 30 de ITIC Academy. [CERN, historia de la Web](https://home.cern/science/computing/the-birth-of-the-web/short-history-web/).
+
+Se cotejó 12026 con el bloque 42 de ITIC Academy. [ETSI, interfaz de acceso primario RDSI a 2.048 kbit/s](https://www.etsi.org/deliver/etsi_i_ets/300200_300299/300233/01_60/ets_300233e01p.pdf#page=13).
