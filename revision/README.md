@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.360 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.358 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27577,3 +27577,5 @@ Se cotejaron 8666 y 9923 con los bloques 8 y 3 de ITIC Academy, respectivamente,
 Se cotejaron 12098, 12104, 12116 y 12123 con el bloque 38 de ITIC Academy. [Catálogo original de patrones](https://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-9780321770462) y [descripción de Fachada](https://www.informit.com/articles/article.aspx?p=347700&seqNum=7).
 
 Se cotejaron 12110, 12115 y 12121 con el bloque 38 de ITIC Academy. [Oracle, conceptos de programación orientada a objetos](https://docs.oracle.com/javase/tutorial/java/concepts/).
+
+Se cotejaron 12095 y 12108 con los bloques 38 y 32 de ITIC Academy, respectivamente. [Oracle, conceptos de orientación a objetos](https://docs.oracle.com/javase/tutorial/java/concepts/) y [Barbara Liskov, A History of CLU](https://publications.csail.mit.edu/lcs/pubs/pdf/MIT-LCS-TR-561.pdf).
