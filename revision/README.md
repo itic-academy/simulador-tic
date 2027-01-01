@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.329 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.327 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27603,3 +27603,5 @@ Se cotejó 12094 con el bloque 30 de ITIC Academy, tema de blockchain. [Hyperled
 Se cotejaron 8817, 8820 y 9593 con el bloque 38 de ITIC Academy. [Yourdon y Constantine, Structured Design](https://vtda.org/books/Computing/Programming/StructuredDesign_EdwardYourdonLarryConstantine.pdf) y [MÉTRICA v3, evaluación del diseño](https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Tecnicas.pdf#page=30).
 
 Se cotejaron 12073 y 12119 con el bloque 38 de ITIC Academy. [Yourdon, Modern Structured Analysis](https://www.informit.com/store/modern-structured-analysis-9780135986240) y [recopilación del National Bureau of Standards sobre diseño de datos](https://www.govinfo.gov/content/pkg/GOVPUB-C13-3419464af35c7eff104fd797580cc188/pdf/GOVPUB-C13-3419464af35c7eff104fd797580cc188.pdf#page=84).
+
+Se cotejaron 9073 y 12075 con el bloque 38 de ITIC Academy. [Ficha bibliográfica de Object-Oriented Analysis](https://library.kaist.ac.kr/search/ctlgSearch/posesn/view.do?bibctrlno=28603&se=b0&ty=B) y [documentación de SSADM](https://www.jipdec.or.jp/archives/publications/J0002600.pdf#page=147).
