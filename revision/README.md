@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.293 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.290 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27645,3 +27645,5 @@ Se cotejó 12026 con el bloque 42 de ITIC Academy. [ETSI, interfaz de acceso pri
 Se cotejó 12031 con el bloque 27 de ITIC Academy. [Arpaci-Dusseau y Arpaci-Dusseau, Operating Systems: Three Easy Pieces, segmentación](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-segmentation.pdf).
 
 Se cotejó 12022 con el bloque 48 de ITIC Academy. [RFC 8551, sección 2.4.3](https://www.rfc-editor.org/rfc/rfc8551.html#section-2.4.3).
+
+Se cotejaron 12016, 12019 y 12021 con los bloques 8, 50 y 43 de ITIC Academy. [LOPDGDD, artículo 49](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a4-11), [ISO, ANSI](https://www.iso.org/member/2188.html) y [RFC 2131, DHCP](https://www.rfc-editor.org/rfc/rfc2131.html).
