@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.311 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.309 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27623,3 +27623,5 @@ Se cotejaron 12061 y 12063 con el bloque 38 de ITIC Academy. [OMG, especificaci�
 Se cotejaron 12047 y 12051 con el bloque 23 de ITIC Academy. [Reúnete](https://administracionelectronica.gob.es/ctt/reunete) y [Mi Carpeta Ciudadana, Mis Expedientes](https://masinformacioncarpeta.carpetaciudadana.gob.es/infocc/masInformacion/mis-expedientes).
 
 Se cotejaron 12045 y 12048 con el bloque 33 de ITIC Academy. [IDEE, Núcleo Español de Metadatos](https://www.idee.es/resources/presentaciones/JIDEE05/sesion_04_02.pdf#page=10) e [IGN, Guía de producción cartográfica](https://www.ign.es/web/resources/acercaDe/libDigPub/Guia_de_Produccion_Cartografica.pdf#page=236).
+
+Se cotejaron 12042 y 12043 con el bloque 30 de ITIC Academy. [Microsoft, arquitectura de N capas](https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/n-tier) y [Java Community Process, JSR 342](https://jcp.org/en/jsr/detail?id=342).
