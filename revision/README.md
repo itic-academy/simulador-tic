@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.269 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.267 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27671,3 +27671,5 @@ Se cotejó 11980 con el bloque 20 y 11981 y 11982 con el bloque 38 de ITIC Acade
 Se cotejó 11985 con el bloque 43 de ITIC Academy. [RFC 1812, funciones del encaminador IPv4](https://www.rfc-editor.org/rfc/rfc1812).
 
 Se cotejaron 11990 y 11991 con los bloques 26 y 37 de ITIC Academy. [NIST SP 800-125, virtualización completa](https://csrc.nist.gov/pubs/sp/800/125/final) y [Comité JPEG, familia de estándares JPEG](https://jpeg.org/jpeg/index.html).
+
+Se cotejaron 11992 y 11997 con los bloques 34 y 32 de ITIC Academy. [Microsoft Learn, conjuntos de datos compartidos](https://learn.microsoft.com/en-us/sql/reporting-services/report-builder/shared-dataset-design-view-report-builder) y [NIST, ordenación por burbuja](https://xlinux.nist.gov/dads/HTML/bubblesort.html).
