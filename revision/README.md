@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.334 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.331 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27599,3 +27599,5 @@ Se cotejaron 12088 y 12089 con el bloque 30 de ITIC Academy. [W3C, alternativas 
 Se cotejó 12086 con el bloque 1 de ITIC Academy. [Constitución Española, artículo 113](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a113).
 
 Se cotejó 12094 con el bloque 30 de ITIC Academy, tema de blockchain. [Hyperledger Fabric, canales](https://hyperledger-fabric.readthedocs.io/en/latest/channels.html).
+
+Se cotejaron 8817, 8820 y 9593 con el bloque 38 de ITIC Academy. [Yourdon y Constantine, Structured Design](https://vtda.org/books/Computing/Programming/StructuredDesign_EdwardYourdonLarryConstantine.pdf) y [MÉTRICA v3, evaluación del diseño](https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Tecnicas.pdf#page=30).
