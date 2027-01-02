@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.256 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.254 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27687,3 +27687,5 @@ Se cotejaron 11966 y 11973 con los bloques 38 y 30. [OMG, UML](https://www.omg.o
 Se cotejaron 11971 y 11978 con los bloques 42 y 38 de ITIC Academy. [Reglamento histórico 2887/2000](https://eur-lex.europa.eu/eli/reg/2000/2887/oj/eng) y [Microsoft Learn, infraestructura como código](https://learn.microsoft.com/en-us/devops/deliver/what-is-infrastructure-as-code).
 
 Se cotejó 11970 con el bloque 41 de ITIC Academy. [Glosario de ITIL 2011, entrada SKMS](https://s3.amazonaws.com/Quint.Redwood/Foundation/ITIL_2011_English_glossary_v1.0.pdf#page=69).
+
+Se cotejaron 11960 y 11962 con los bloques 28 y 29 de ITIC Academy. [Apache Axis, guía de Java](https://axis.apache.org/axis/java/user-guide.html) y [Oracle, sentencias DML](https://docs.oracle.com/en/database/oracle/oracle-database/26/tdddg/data-manipulation-language-dml-statements.html).
