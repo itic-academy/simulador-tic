@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.236 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.234 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27721,3 +27721,5 @@ Se cotejó 11944 con el bloque 26 de ITIC Academy por encaje temático. [MIDI As
 Se cotejó 11942 con el bloque 36 de ITIC Academy. [RFC 9180, funciones AEAD](https://www.rfc-editor.org/rfc/rfc9180.html#section-7.3).
 
 Se cotejó 11943 con el bloque 36 de ITIC Academy. [NIST SP 800-57, gestión de claves](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-57pt1r5.pdf).
+
+Se cotejaron 11936 y 11937 con los bloques 43 y 30 de ITIC Academy. [RFC 768, UDP](https://www.rfc-editor.org/rfc/rfc768) y [W3C, WCAG 2.1](https://www.w3.org/TR/WCAG21/#compatible).
