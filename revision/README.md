@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.229 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.228 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27733,3 +27733,5 @@ Se cotejó 11929 con el bloque 42 de ITIC Academy. [IEEE 802.3ah-2004, definicio
 Se cotejó 11928 con el bloque 42 de ITIC Academy. [UIT-T, modos de transmisión](https://www.itu.int/rec/dologin_pub.asp?id=T-REC-R.140-198811-I%21%21PDF-E&lang=e&type=items#page=20).
 
 Se cotejó 11925 con el bloque 15 de ITIC Academy. [Boehm CSSE, submodelos de COCOMO II](https://boehmcsse.org/tools/cocomo-ii/).
+
+Se cotejó 11922 con el bloque 30 de ITIC Academy. [Oracle, interfaz Remote](https://docs.oracle.com/en/java/javase/25/docs/api/java.rmi/java/rmi/Remote.html).
