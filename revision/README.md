@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.252 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.251 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27693,3 +27693,5 @@ Se cotejaron 11960 y 11962 con los bloques 28 y 29 de ITIC Academy. [Apache Axis
 Se cotejó 11955 con el bloque 10 de ITIC Academy. [Real Decreto 1125/2024, artículo 3](https://www.boe.es/buscar/act.php?id=BOE-A-2024-22935#a3).
 
 Se cotejó 11963 por encaje temático con el bloque 33 de ITIC Academy. [USGS, proyección cónica conforme de Lambert](https://pubs.usgs.gov/pp/1395/report.pdf#page=116).
+
+Se cotejó 11959 con el bloque 50 de ITIC Academy. [ISO, ficha de la Asociación Española de Normalización](https://www.iso.org/member/1717.html).
