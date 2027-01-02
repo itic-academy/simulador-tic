@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.238 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.237 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27717,3 +27717,5 @@ Se cotejó 11948 con el bloque 32 de ITIC Academy por encaje temático. [NIST, c
 Se cotejó 11945 con el bloque 38 de ITIC Academy por encaje temático. [Aalto, síntesis de voz concatenativa](https://research.spa.aalto.fi/publications/theses/lemmetty_mst/chap5.html).
 
 Se cotejó 11944 con el bloque 26 de ITIC Academy por encaje temático. [MIDI Association, Standard MIDI Files](https://midi.org/standard-midi-files).
+
+Se cotejó 11942 con el bloque 36 de ITIC Academy. [RFC 9180, funciones AEAD](https://www.rfc-editor.org/rfc/rfc9180.html#section-7.3).
