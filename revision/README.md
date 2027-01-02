@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.263 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.261 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27679,3 +27679,5 @@ Se cotejaron 11986 y 11994 con los bloques 42 y 30 de ITIC Academy. [RFC 2225, I
 Se cotejó 12027 por encaje temático con el bloque 32 de ITIC Academy. [Rabiner, modelos ocultos de Markov y algoritmo de Viterbi](https://www.ee.columbia.edu/~sfchang/course/spr/papers/rabiner-hmm-tutorial-89.pdf#page=8).
 
 Se cotejó 12006 por encaje temático con el bloque 27 de ITIC Academy. [Microsoft, guía de Windows Vista](https://download.microsoft.com/documents/uk/press/product/windowsvista/windowsvista_revgd_lr.pdf#page=31).
+
+Se cotejaron 11967 y 11969 con los bloques 15 y 39 de ITIC Academy. [Manifiesto Ágil](https://agilemanifesto.org/iso/es/manifesto.html) y [manual de git merge](https://git-scm.com/docs/git-merge).
