@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.264 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.263 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27677,3 +27677,5 @@ Se cotejaron 11992 y 11997 con los bloques 34 y 32 de ITIC Academy. [Microsoft L
 Se cotejaron 11986 y 11994 con los bloques 42 y 30 de ITIC Academy. [RFC 2225, IP sobre ATM](https://www.rfc-editor.org/rfc/rfc2225.html) y [NISTIR 8202, modelos de consenso](https://nvlpubs.nist.gov/nistpubs/ir/2018/NIST.IR.8202.pdf#page=30).
 
 Se cotejó 12027 por encaje temático con el bloque 32 de ITIC Academy. [Rabiner, modelos ocultos de Markov y algoritmo de Viterbi](https://www.ee.columbia.edu/~sfchang/course/spr/papers/rabiner-hmm-tutorial-89.pdf#page=8).
+
+Se cotejó 12006 por encaje temático con el bloque 27 de ITIC Academy. [Microsoft, guía de Windows Vista](https://download.microsoft.com/documents/uk/press/product/windowsvista/windowsvista_revgd_lr.pdf#page=31).
