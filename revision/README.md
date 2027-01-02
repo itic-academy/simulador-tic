@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.250 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.249 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27697,3 +27697,5 @@ Se cotejó 11963 por encaje temático con el bloque 33 de ITIC Academy. [USGS, p
 Se cotejó 11959 con el bloque 50 de ITIC Academy. [ISO, ficha de la Asociación Española de Normalización](https://www.iso.org/member/1717.html).
 
 Se cotejó 11953 con el bloque 8 de ITIC Academy. [RGPD, artículo 39](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng).
+
+Se cotejó 11956 con el bloque 12 de ITIC Academy. [PMI, léxico de dirección de proyectos](https://www.pmi.org/-/media/pmi/documents/registered/pdf/pmbok-standards/pmi-lexicon-pm-terms.pdf#page=32).
