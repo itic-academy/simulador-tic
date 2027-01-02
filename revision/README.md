@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.241 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.240 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27711,3 +27711,5 @@ Se cotejaron 11951 y 11952 con los bloques 23 y 36 de ITIC Academy. [Real Decret
 Se cotejaron 11941 y 11947 con los bloques 30 y 38 de ITIC Academy. [WHATWG, XMLHttpRequest](https://xhr.spec.whatwg.org/) y [Robert C. Martin, The Open-Closed Principle](https://d3s.mff.cuni.cz/f/teaching/nprg043/extras/martin96-open_closed_principle.pdf).
 
 Se cotejó 11939 con el bloque 26 de ITIC Academy. [Intel, Hyper-Threading](https://www.intel.com/content/www/us/en/gaming/resources/hyper-threading.html).
+
+Se cotejó 11948 con el bloque 32 de ITIC Academy por encaje temático. [NIST, complejidad temporal asintótica](https://xlinux.nist.gov/dads/HTML/asymptoticTimeComplexity.html).
