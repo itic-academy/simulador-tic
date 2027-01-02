@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.232 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.231 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27727,3 +27727,5 @@ Se cotejaron 11936 y 11937 con los bloques 43 y 30 de ITIC Academy. [RFC 768, UD
 Se cotejó 11938 con el bloque 22 de ITIC Academy. [CCN-CERT, series CCN-STIC](https://www.ccn-cert.cni.es/es/series-ccn-stic.html).
 
 Se cotejó 11927 con el bloque 43 de ITIC Academy. [RFC 4271, BGP-4](https://www.rfc-editor.org/rfc/rfc4271.html#section-3).
+
+Se cotejó 11929 con el bloque 42 de ITIC Academy. [IEEE 802.3ah-2004, definiciones](https://grouper.ieee.org/groups/802/21/doctree/2006_Meeting_Docs/2006-11_meeting_docs/802.3ah-2004.pdf#page=20).
